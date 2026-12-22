@@ -70,7 +70,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 
 ## License
 
-Repository-level license: [MITNC-1.0](../../LICENSE) (MIT + NO CLAUDE; **source-available, not OSI
+Repository-level license: [MITNC-1.0](../LICENSE) (MIT + NO CLAUDE; **source-available, not OSI
 open source**). Third-party portions keep their original notices:
-[MIT, Cua AI](../../LICENSE.cua-driver) and [ISC, Lucide](../../LICENSE.computer-use-icon);
+[MIT, Cua AI](../LICENSE.cua-driver) and [ISC, Lucide](../LICENSE.computer-use-icon);
 see `upstream.json`.
