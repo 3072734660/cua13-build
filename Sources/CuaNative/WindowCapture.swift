@@ -83,65 +83,67 @@ final class WindowCapture: @unchecked Sendable {
             completion.cancel()
         }
     }
+    private static let legacyCaptureQueue = DispatchQueue(label: "dsh.cua.capture.legacy")
+
+    /// macOS 13 backport: SCScreenshotManager and the desktop-independent ContentFilter
+    /// geometry additions are macOS 14. CGWindowList's window snapshot API is present on
+    /// the deployment target and gives the same point-coordinate window geometry that
+    /// NativePlatform obtains from CGWindowListCopyWindowInfo.
     private static func startSystemCapture(_ target: CaptureTarget, _ cancellation: CancellationLatch,
         _ trace: ScreenshotTrace?, _ isCancelled: @escaping @Sendable () -> Bool,
         _ finish: @escaping @Sendable (Result<CapturedPNG, NativeFailure>) -> Void) {
-        trace?.mark("shareable-content.begin")
-        SCShareableContent.getExcludingDesktopWindows(false, onScreenWindowsOnly: false) { content, error in
-            trace?.mark("shareable-content.end")
+        legacyCaptureQueue.async {
+            trace?.mark("legacy-capture.begin")
             if isCancelled() { finish(.failure(Self.cancelled())); return }
-            guard let content else { finish(.failure(Self.captureFailure(error))); return }
-            guard let window = content.windows.first(where: { $0.windowID == target.window.windowID && $0.owningApplication?.processID == target.process.pid }) else {
-                finish(.failure(NativeFailure(code: "WINDOW_UNAVAILABLE", message: "Selected window is not available for capture"))); return
-            }
             do { try cancellation.check(); try NativePlatform.verify(target.process) }
             catch let error as NativeFailure { finish(.failure(error)); return }
             catch { finish(.failure(Self.captureFailure(error))); return }
-            trace?.mark("capture-config.begin")
-            let filter = SCContentFilter(desktopIndependentWindow: window)
-            let expected = target.window.bounds
-            guard window.frame.origin.x == expected.x, window.frame.origin.y == expected.y,
-                  window.frame.width == expected.width, window.frame.height == expected.height,
-                  filter.contentRect.width == expected.width, filter.contentRect.height == expected.height else {
+
+            let windowID = CGWindowID(target.window.windowID)
+            let rows = CGWindowListCopyWindowInfo(.optionIncludingWindow, windowID) as? [[String: Any]] ?? []
+            guard let row = rows.first(where: {
+                ($0[kCGWindowNumber as String] as? NSNumber)?.uint32Value == target.window.windowID
+            }) else {
+                finish(.failure(NativeFailure(code: "WINDOW_UNAVAILABLE", message: "Selected window is not available for capture"))); return
+            }
+            guard (row[kCGWindowOwnerPID as String] as? NSNumber)?.int32Value == target.process.pid else {
+                finish(.failure(NativeFailure(code: "STALE_APP", message: "Capture process identity changed"))); return
+            }
+            let raw = row[kCGWindowBounds as String] as? [String: NSNumber] ?? [:]
+            let bounds = WindowBounds(x: raw["X"]?.doubleValue ?? 0, y: raw["Y"]?.doubleValue ?? 0,
+                                      width: raw["Width"]?.doubleValue ?? 0, height: raw["Height"]?.doubleValue ?? 0)
+            guard bounds == target.window.bounds, bounds.width > 0, bounds.height > 0 else {
                 finish(.failure(NativeFailure(code: "WINDOW_CHANGED", message: "Capture surface does not match the selected window point geometry"))); return
             }
-            let configuration = SCStreamConfiguration()
-            let scale = Double(filter.pointPixelScale)
-            let width = (filter.contentRect.width * scale).rounded(.up)
-            let height = (filter.contentRect.height * scale).rounded(.up)
-            guard let pixelsWide = Int(exactly: width), let pixelsHigh = Int(exactly: height), pixelsWide > 0, pixelsHigh > 0 else {
+            trace?.mark("legacy-capture-image.begin")
+            let image = autoreleasepool {
+                CGWindowListCreateImage(.null, .optionIncludingWindow, windowID,
+                                        [.boundsIgnoreFraming, .bestResolution])
+            }
+            trace?.mark("legacy-capture-image.end")
+            guard let image else { finish(.failure(Self.captureFailure(nil))); return }
+            guard image.width > 0, image.height > 0 else {
                 finish(.failure(NativeFailure(code: "NATIVE_ERROR", message: "Capture reported invalid pixel dimensions"))); return
             }
-            configuration.width = pixelsWide
-            configuration.height = pixelsHigh
-            configuration.showsCursor = false
-            // Attached sheets can otherwise capture the entire document window scaled to the sheet's dimensions.
-            if #available(macOS 14.2, *) { configuration.includeChildWindows = false }
-            configuration.ignoreShadowsSingleWindow = true
-            configuration.ignoreGlobalClipSingleWindow = true
-            trace?.mark("capture-config.end")
-            trace?.mark("capture-image.begin")
-            SCScreenshotManager.captureImage(contentFilter: filter, configuration: configuration) { image, error in
-                trace?.mark("capture-image.end")
-                if isCancelled() { finish(.failure(Self.cancelled())); return }
-                guard let image else { finish(.failure(Self.captureFailure(error))); return }
-                guard image.width == pixelsWide, image.height == pixelsHigh else {
-                    finish(.failure(NativeFailure(code: "WINDOW_CHANGED", message: "Capture pixel dimensions changed from the selected window geometry"))); return
-                }
-                trace?.mark("png-encode.queued")
-                encoder.async {
-                    do {
-                        if isCancelled() { finish(.failure(Self.cancelled())); return }
-                        try cancellation.check()
-                        trace?.mark("png-encode.begin")
-                        let png = try autoreleasepool { try Self.encode(image) }
-                        trace?.mark("png-encode.end")
-                        if isCancelled() { finish(.failure(Self.cancelled())); return }
-                        try cancellation.check()
-                        finish(.success(png))
-                    } catch let error as NativeFailure { finish(.failure(error)) }
-                    catch { finish(.failure(Self.captureFailure(error))) }
-                }
+            let aspect = Double(image.width) / Double(image.height)
+            let expectedAspect = bounds.width / bounds.height
+            guard abs(aspect - expectedAspect) <= max(0.01, expectedAspect * 0.01) else {
+                finish(.failure(NativeFailure(code: "WINDOW_CHANGED", message: "Capture pixel dimensions changed from the selected window geometry"))); return
+            }
+            guard !isCancelled() else { finish(.failure(Self.cancelled())); return }
+            trace?.mark("png-encode.queued")
+            encoder.async {
+                do {
+                    if isCancelled() { finish(.failure(Self.cancelled())); return }
+                    try cancellation.check()
+                    trace?.mark("png-encode.begin")
+                    let png = try autoreleasepool { try Self.encode(image) }
+                    trace?.mark("png-encode.end")
+                    if isCancelled() { finish(.failure(Self.cancelled())); return }
+                    try cancellation.check()
+                    finish(.success(png))
+                } catch let error as NativeFailure { finish(.failure(error)) }
+                catch { finish(.failure(Self.captureFailure(error))) }
             }
         }
     }

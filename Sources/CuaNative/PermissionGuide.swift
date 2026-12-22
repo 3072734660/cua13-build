@@ -85,27 +85,35 @@ enum PermissionGuidePlacement {
     let windowID: CGWindowID
     private(set) var isDragging = false
     private let align: () -> Void
-    private var link: CADisplayLink?
+    private var frameTimer: Timer?
     private var monitor: Any?
 
     init(windowID: CGWindowID, panel: NSPanel, align: @escaping () -> Void) {
         self.windowID = windowID
         self.align = align
         super.init()
-        let link = panel.displayLink(target: self, selector: #selector(displayFrame))
-        link.isPaused = true
-        link.add(to: .main, forMode: .common)
-        self.link = link
         monitor = NSEvent.addGlobalMonitorForEvents(matching: [.leftMouseDragged, .leftMouseUp]) { [weak self] event in
             self?.receive(event.type, windowNumber: event.windowNumber)
         }
     }
 
+    private func startFrameTimer() {
+        guard frameTimer == nil else { return }
+        let timer = Timer(timeInterval: 1.0 / 60.0, target: self,
+                          selector: #selector(displayFrame), userInfo: nil, repeats: true)
+        RunLoop.main.add(timer, forMode: .common)
+        frameTimer = timer
+    }
+
+    private func stopFrameTimer() {
+        frameTimer?.invalidate()
+        frameTimer = nil
+    }
+
     func receive(_ type: NSEvent.EventType, windowNumber: Int) {
-        guard let link else { return }
         if type == .leftMouseDragged && windowNumber == Int(windowID) {
             isDragging = true
-            link.isPaused = false
+            startFrameTimer()
         } else if type == .leftMouseUp {
             finishDrag()
         }
@@ -114,21 +122,20 @@ enum PermissionGuidePlacement {
     func finishDrag() {
         guard isDragging else { return }
         isDragging = false
-        link?.isPaused = true
+        stopFrameTimer()
         align()
     }
 
     @objc func displayFrame() {
-        guard let link, !link.isPaused else { return }
-        link.isPaused = true
+        guard isDragging else { return }
+        stopFrameTimer()
         align()
     }
 
     func invalidate() {
         if let monitor { NSEvent.removeMonitor(monitor) }
         monitor = nil
-        link?.invalidate()
-        link = nil
+        stopFrameTimer()
         isDragging = false
     }
 }
