@@ -5,6 +5,12 @@ kind: "package-reference"
 
 # dsh-cua native helper
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+**License:** this repository is licensed under [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE) — source-available, not OSI open source. Third-party Cua Driver and Lucide notices are preserved in `LICENSE.cua-driver` and `LICENSE.computer-use-icon`.
+
+**macOS 13 / padmac runtime fixes (Settings white screen, Accessibility / Screen Recording TCC):** see [padmac-tcc-fix/README.md](padmac-tcc-fix/README.md).
+
 English | [中文](README.zh.md)
 
 ## Summary

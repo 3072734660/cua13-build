@@ -5,6 +5,12 @@ kind: "package-reference"
 
 # dsh-cua 原生辅助程序
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+**许可证：** 本仓库采用 [MITNC-1.0（MIT + NO CLAUDE）](LICENSE)，属于 source-available，不是 OSI 开源许可证。Cua Driver 与 Lucide 的第三方声明仍保留在 `LICENSE.cua-driver`、`LICENSE.computer-use-icon`。
+
+**macOS 13 / padmac 运行修复（Settings 白屏、Accessibility / Screen Recording TCC）：** 见 [padmac-tcc-fix/README.md](padmac-tcc-fix/README.md)。
+
 [English](README.md) | 中文
 
 ## 摘要
