@@ -23,6 +23,12 @@ Screen Recording grants actually work on that device. They are not part of the n
   Evidence: [cua_real_ax_state.json](evidence/cua_real_ax_state.json),
   [cua_real_ax_shot.png](evidence/cua_real_ax_shot.png).
 
+**Follow-up (2026-12-23) — the two items from the 3d session's notes:** AppleScript's component now loads
+after its two CDHashes were added to trustcache (`osascript -e 'return 1+1'` → 2; Finder scripting works),
+and the CUA app-directed `pressKey`/`typeText` were verified to type into a real Finder search field.
+`useSystemInput:true` (global `CGEventPost` HID tap) still does not deliver on padmac — use the default
+app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md).
+
 ## What was needed for TCC
 
 1. `com.apple.tccd.system` was not running. A `launchdchrootexec` LaunchDaemon wrapper starts the
