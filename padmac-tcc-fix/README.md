@@ -66,6 +66,12 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   `MacWSIORegistryEntrySearchCFProperty` → `MediaKit MKMediaCreateWithPath` stack; `hdiutil create`
   still fails with "设备未配置". Not a completed diskutil/hdiutil fix. See
   [docs/DISKMANAGEMENTD_PARTIAL_20261223.md](docs/DISKMANAGEMENTD_PARTIAL_20261223.md).
+- **Spotlight partial: mds + mds_stores run, but indexing state is unknown.** Added
+  `com.macwsguide.macos-mds` and `...-mds-index` wrappers. `mdutil -s` no longer says
+  "Spotlight server is disabled", but reports unknown indexing state; `mdutil -i on`
+  fails (-400 on `/`, invalid operation on `/private/var`) and no `.Spotlight-V100` is
+  created. Also confirmed system_profiler runs but lists no data types. See
+  [docs/SPOTLIGHT_MDS_PARTIAL_20261223.md](docs/SPOTLIGHT_MDS_PARTIAL_20261223.md).
 
 ## What was needed for TCC
 
@@ -103,11 +109,13 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [scripts/files_mapping/](scripts/files_mapping) | original `macws_shared_folders.sh`, `build_padmac_script.py`, final `macws_shared_folders.padmac.sh` (padmac rename + six mirrors + reverse upload) |
 | [scripts/run_bash/](scripts/run_bash) | `run_bash.sh` before/after PATH fix (`before-pathfix-20261223` / `after-pathfix-20261223`) |
 | [scripts/diskmanagementd/](scripts/diskmanagementd) | partial macOS `diskmanagementd` wrapper plist |
+| [scripts/mds/](scripts/mds) | partial macOS mds / mds_stores wrappers for Spotlight |
 | [docs/3D_WORKSPACE_AMFI_FIX_20261223.md](docs/3D_WORKSPACE_AMFI_FIX_20261223.md) | AMFI 0x20 fix for the 3d workspace's five apps |
 | [docs/FILES_MAPPING_PADMAC_FIX_20261223.md](docs/FILES_MAPPING_PADMAC_FIX_20261223.md) | Files ⇄ Desktop mapping, padmac rename, reverse folder upload |
 | [docs/ORCASLICER_CONFIG_WIZARD_FIX_20261223.md](docs/ORCASLICER_CONFIG_WIZARD_FIX_20261223.md) | blank/uncloseable OrcaSlicer configuration wizard |
 | [docs/RUN_BASH_PATH_FIX_20261223.md](docs/RUN_BASH_PATH_FIX_20261223.md) | default `run_bash.sh` PATH missing `/usr/local/bin` (sudo/git/open) |
 | [docs/DISKMANAGEMENTD_PARTIAL_20261223.md](docs/DISKMANAGEMENTD_PARTIAL_20261223.md) | partial `diskutil list` recovery; daemon SIGTRAP and hdiutil gap remain |
+| [docs/SPOTLIGHT_MDS_PARTIAL_20261223.md](docs/SPOTLIGHT_MDS_PARTIAL_20261223.md) | Spotlights mds services now run; indexing still unknown |
 
 ## Caveats
 

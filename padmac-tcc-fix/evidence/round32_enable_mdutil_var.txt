@@ -1,0 +1,18 @@
+﻿=== ENABLE MDUTIL ON /private/var ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/private/var:
+Error: invalid operation.
+	Error: unknown indexing state.
+[mdutil enable var rc=1]
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/private/var:
+	Error: unknown indexing state.
+[mdutil status var rc=0]
+--- dirs ---
+ls: 无法访问 '/var/mnt/rootfs/private/var/db/Spotlight-V100': No such file or directory
+ls: 无法访问 '/var/mnt/rootfs/private/var/.Spotlight-V100': No such file or directory
+--- processes ---
+34055 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Support/mds
+34268 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mds_stores

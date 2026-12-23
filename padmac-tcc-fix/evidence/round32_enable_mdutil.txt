@@ -1,0 +1,31 @@
+﻿=== ENABLE MDUTIL ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/:
+Error: unable to perform operation.  (-400)
+	Error: unknown indexing state.
+[mdutil enable rc=1]
+--- status right after ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/:
+	Error: unknown indexing state.
+[mdutil status rc=0]
+--- processes ---
+34055 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Support/mds
+34268 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+--- dirs ---
+ls: 无法访问 '/var/mnt/rootfs/.Spotlight-V100': No such file or directory
+ls: 无法访问 '/var/mnt/rootfs/System/Volumes/Data/.Spotlight-V100': No such file or directory
+ls: 无法访问 '/var/mnt/rootfs/private/var/db/Spotlight-V100': No such file or directory
+--- mds log tail ---
+[launchdchrootexec] target=/System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Support/mds arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-mds
+objc[34055]: Class MDSObjectToken is implemented in both /System/Library/PrivateFrameworks/SpotlightServerKit.framework/Versions/A/SpotlightServerKit (0x1e06c6cd0) and /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds (0x100e0b778). One of the two will be used. Which one is undefined.
+objc[34055]: Class MDSToken is implemented in both /System/Library/PrivateFrameworks/SpotlightServerKit.framework/Versions/A/SpotlightServerKit (0x1e06c6d70) and /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds (0x100e0bd18). One of the two will be used. Which one is undefined.
+objc[34055]: Class _MDSPathFilter is implemented in both /System/Library/PrivateFrameworks/SpotlightIndex.framework/Versions/A/SpotlightIndex (0x1e0694438) and /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds (0x100e0c8d0). One of the two will be used. Which one is undefined.
+objc[34055]: Class MDSReadCopyUpdate is implemented in both /System/Library/PrivateFrameworks/SpotlightServerKit.framework/Versions/A/SpotlightServerKit (0x1e06c6d20) and /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds (0x100e0c998). One of the two will be used. Which one is undefined.
+objc[34055]: Class MDSInternalToken is implemented in both /System/Library/PrivateFrameworks/SpotlightServerKit.framework/Versions/A/SpotlightServerKit (0x1e06c6c30) and /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds (0x100e0da78). One of the two will be used. Which one is undefined.
+--- mds-index log tail ---
+[launchdchrootexec] target=/System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mds_stores arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-mds-index

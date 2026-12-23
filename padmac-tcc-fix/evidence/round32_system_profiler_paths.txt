@@ -1,0 +1,58 @@
+﻿=== SYSTEM_PROFILER PATHS ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+---/System/Library/SystemProfiler---
+drwxr-xr-x  54 root  wheel  1728 May 13  2023 /System/Library/SystemProfiler
+total 0
+drwxr-xr-x   54 root  wheel  1728 May 13  2023 .
+drwxr-xr-x  145 root  wheel  4640 May 13  2023 ..
+drwxr-xr-x    3 root  wheel    96 May 13  2023 SPAirPortReporter.spreporter
+drwxr-xr-x    3 root  wheel    96 May 13  2023 SPApplicationsReporter.spreporter
+drwxr-xr-x    3 root  wheel    96 May 13  2023 SPAudioReporter.spreporter
+drwxr-xr-x    3 root  wheel    96 May 13  2023 SPBluetoothReporter.spreporter
+drwxr-xr-x    3 root  wheel    96 May 13  2023 SPCameraReporter.spreporter
+drwxr-xr-x    3 root  wheel    96 May 13  2023 SPCardReaderReporter.spreporter
+drwxr-xr-x    3 root  wheel    96 May 13  2023 SPConfigurationProfileReporter.spreporter
+drwxr-xr-x    3 root  wheel    96 May 13  2023 SPCtkReporter.spreporter
+drwxr-xr-x    3 root  wheel    96 May 13  2023 SPDeveloperToolsReporter.spreporter
+drwxr-xr-x    3 root  wheel    96 May 13  2023 SPDiagnosticsReporter.spreporter
+drwxr-xr-x    3 root  wheel    96 May 13  2023 SPDisabledApplicationsReporter.spreporter
+drwxr-xr-x    3 root  wheel    96 May 13  2023 SPDiscBurningReporter.spreporter
+drwxr-xr-x    3 root  wheel    96 May 13  2023 SPDisplaysReporter.spreporter
+drwxr-xr-x    3 root  wheel    96 May 13  2023 SPEthernetReporter.spreporter
+drwxr-xr-x    3 root  wheel    96 May 13  2023 SPExtensionsReporter.spreporter
+drwxr-xr-x    3 root  wheel    96 May 13  2023 SPFibreChannelReporter.spreporter
+drwxr-xr-x    3 root  wheel    96 May 13  2023 SPFireWireReporter.spreporter
+drwxr-xr-x    3 root  wheel    96 May 13  2023 SPFirewallReporter.spreporter
+drwxr-xr-x    3 root  wheel    96 May 13  2023 SPFontReporter.spreporter
+drwxr-xr-x    3 root  wheel    96 May 13  2023 SPFrameworksReporter.spreporter
+drwxr-xr-x    3 root  wheel    96 May 13  2023 SPInstallHistoryReporter.spreporter
+drwxr-xr-x    3 root  wheel    96 May 13  2023 SPInternationalReporter.spreporter
+drwxr-xr-x    3 root  wheel    96 May 13  2023 SPLegacySoftwareReporter.spreporter
+drwxr-xr-x    3 root  wheel    96 May 13  2023 SPLogsReporter.spreporter
+drwxr-xr-x    3 root  wheel    96 May 13  2023 SPManagedClientReporter.spreporter
+drwxr-xr-x    3 root  wheel    96 May 13  2023 SPMemoryReporter.spreporter
+drwxr-xr-x    3 root  wheel    96 May 13  2023 SPNVMeReporter.spreporter
+---/Library/SystemProfiler---
+drwxr-xr-x  2 root  wheel  64 May 13  2023 /Library/SystemProfiler
+total 0
+drwxr-xr-x   2 root  wheel    64 May 13  2023 .
+drwxr-xr-x  63 root  wheel  2016 Dec 18 22:53 ..
+---/System/Library/PrivateFrameworks/SystemProfiler.framework---
+ls: /System/Library/PrivateFrameworks/SystemProfiler.framework: No such file or directory
+ls: /System/Library/PrivateFrameworks/SystemProfiler.framework: No such file or directory
+---/usr/libexec/system_profiler---
+ls: /usr/libexec/system_profiler: No such file or directory
+ls: /usr/libexec/system_profiler: No such file or directory
+---/usr/sbin/system_profiler---
+-rwxr-xr-x  1 root  wheel  202144 Dec 16 22:25 /usr/sbin/system_profiler
+-rwxr-xr-x  1 root  wheel  202144 Dec 16 22:25 /usr/sbin/system_profiler
+---find-spbundle---
+/System/Library/SystemProfiler
+/System/Library/Templates/Data/Library/SystemProfiler
+/System/Library/LaunchAgents/com.apple.systemprofiler.plist
+/System/Library/Accessibility/BundlesBase/com.apple.SystemProfiler.axbundle
+/System/Library/Accessibility/BundlesBase/com.apple.SystemProfiler.axbundle/com.apple.SystemProfiler
+/Library/SystemProfiler
+---system_profiler strings refs---
+[paths rc=0]

@@ -1,0 +1,22 @@
+﻿=== TRY MACOS MDS INDEX ===
+before:
+34055	0	com.macwsguide.macos-mds
+ls: 无法访问 '/var/jb/usr/macOS/LaunchDaemons/com.macwsguide.macos-mds-index.plist': No such file or directory
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+-rwxr-xr-x  1 root  wheel  903920 Dec 10 20:59 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+load_rc=0
+--- job after ---
+34268	0	com.macwsguide.macos-mds-index
+34055	0	com.macwsguide.macos-mds
+34055 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Support/mds
+34268 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+--- err log ---
+[launchdchrootexec] target=/System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mds_stores arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-mds-index
+--- mdutil -s / ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/:
+	Error: unknown indexing state.
+[mdutil rc=0]

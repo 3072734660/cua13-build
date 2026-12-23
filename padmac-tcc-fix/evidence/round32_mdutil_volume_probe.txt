@@ -1,0 +1,60 @@
+﻿=== MDUTIL VOLUME PROBE ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+---df---
+df: getattrlist failed: No such file or directory
+df: getattrlist failed: No such file or directory
+df: getattrlist failed: No such file or directory
+df: getattrlist failed: No such file or directory
+df: getattrlist failed: No such file or directory
+df: getattrlist failed: No such file or directory
+df: getattrlist failed: No such file or directory
+df: getattrlist failed: No such file or directory
+df: getattrlist failed: No such file or directory
+df: getattrlist failed: No such file or directory
+df: getattrlist failed: No such file or directory
+df: getattrlist failed: No such file or directory
+df: getattrlist failed: No such file or directory
+df: getattrlist failed: No such file or directory
+df: getattrlist failed: No such file or directory
+df: getattrlist failed: No such file or directory
+df: getattrlist failed: No such file or directory
+df: getattrlist failed: No such file or directory
+Filesystem                                                                                                                                                     Size   Used  Avail Capacity iused      ifree %iused  Mounted on
+/dev/disk1s2                                                                                                                                                  932Gi  233Gi  687Gi    26% 1274306 7206400800    0%   /
+---lsvol---
+drwxr-xr-x  14 root  wheel  448 Dec 10 20:38 /System/Volumes
+lrwxr-xr-x   1 root  wheel    5 Dec 10 20:38 /System/Volumes/Data -> ../..
+---statfs---
+/ / 0 0
+/System/Volumes/Data @ 0 0
+---mdutil data---
+/:
+	Error: unknown indexing state.
+rc=0
+---mdutil var---
+/private/var:
+	Error: unknown indexing state.
+rc=0
+---mount---
+com.apple.os.update-33BD8D54127CB9B0FFF331B6F8EB7E3FAA750C6A6C1D09628DE3948BBD81EFF74F51C6A70430CD06E276E4A85E73CB54@/dev/disk1s1 on / (apfs, local, nosuid, read-only, journaled, noatime)
+devfs on /dev (devfs, local, nosuid, nobrowse)
+/dev/disk1s5 on /private/preboot (apfs, local, nosuid, journaled, noatime)
+/dev/disk1s3 on /private/xarts (apfs, local, nodev, nosuid, journaled, noatime, nobrowse)
+/private/preboot/33BD8D54127CB9B0FFF331B6F8EB7E3FAA750C6A6C1D09628DE3948BBD81EFF74F51C6A70430CD06E276E4A85E73CB54/usr/standalone/firmware on /usr/standalone/firmware (bindfs, local, nodev, nosuid, read-only, nobrowse)
+/dev/disk1s2 on /private/var (apfs, local, nodev, nosuid, journaled, noatime, protect)
+/dev/disk1s6 on /private/var/MobileSoftwareUpdate (apfs, local, nodev, nosuid, journaled, noatime, nobrowse)
+/dev/disk1s4 on /private/var/hardware (apfs, local, nodev, nosuid, journaled, noatime, nobrowse)
+/private/var/hardware/Pearl/System/Library/Pearl/ReferenceFrames on /System/Library/Pearl/ReferenceFrames (bindfs, local, nodev, nosuid, read-only, nobrowse)
+/private/var/hardware/FactoryData/System/Library/Caches/com.apple.factorydata on /System/Library/Caches/com.apple.factorydata (bindfs, local, nodev, nosuid, read-only, nobrowse)
+/private/preboot/33BD8D54127CB9B0FFF331B6F8EB7E3FAA750C6A6C1D09628DE3948BBD81EFF74F51C6A70430CD06E276E4A85E73CB54/System on /private/preboot/33BD8D54127CB9B0FFF331B6F8EB7E3FAA750C6A6C1D09628DE3948BBD81EFF74F51C6A70430CD06E276E4A85E73CB54/System (bindfs, local, nosuid, read-only, nobrowse)
+/private/preboot/33BD8D54127CB9B0FFF331B6F8EB7E3FAA750C6A6C1D09628DE3948BBD81EFF74F51C6A70430CD06E276E4A85E73CB54/usr on /private/preboot/33BD8D54127CB9B0FFF331B6F8EB7E3FAA750C6A6C1D09628DE3948BBD81EFF74F51C6A70430CD06E276E4A85E73CB54/usr (bindfs, local, nosuid, read-only, nobrowse)
+/private/preboot/33BD8D54127CB9B0FFF331B6F8EB7E3FAA750C6A6C1D09628DE3948BBD81EFF74F51C6A70430CD06E276E4A85E73CB54/dopamine-CgBejT/procursus/basebin/.fakelib on /usr/lib (bindfs, local, nosuid, read-only, nobrowse)
+devfs on /private/var/mnt/rootfs/dev (devfs, local, nosuid)
+/private/var/mobile/Media/DCIM on /private/var/mnt/rootfs/private/var/root/Pictures/.iPad 照片原图/DCIM (bindfs, local, nodev, nosuid, read-only, nobrowse)
+/private/var/mobile/Media/PhotoData/CPLAssets on /private/var/mnt/rootfs/private/var/root/Pictures/.iPad 照片原图/CPLAssets (bindfs, local, nodev, nosuid, read-only, nobrowse)
+/private/var/mnt/rootfs/private/var/root/Desktop/stellaros-tools/llvm-18.1.8 on /private/var/mnt/rootfs/usr/local/opt/llvm-18.1.8 (bindfs, local, nodev, nosuid, read-only, nobrowse)
+/private/var/mnt/rootfs/private/var/root/Desktop/stellaros-tools/CommandLineTools on /private/var/mnt/rootfs/Library/Developer/CommandLineTools (bindfs, local, nodev, nosuid, read-only, nobrowse)
+/private/var/mnt/rootfs/private/var/root/Desktop/stellaros-tools/macpad-python on /private/var/mnt/rootfs/private/tmp/macpad-python.KQV8LeXw (bindfs, local, nodev, nosuid, read-only, nobrowse)
+/private/var/mnt/rootfs/private/var/root/Desktop/stellaros-tools/utm454-extract on /private/var/mnt/rootfs/private/tmp/utm454-extract (bindfs, local, nodev, nosuid, read-only, nobrowse)
+[probe rc=0]

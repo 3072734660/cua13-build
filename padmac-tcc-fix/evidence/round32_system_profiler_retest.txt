@@ -1,0 +1,13 @@
+﻿=== SYSTEM_PROFILER RETEST (host timeout) ===
+--- listDataTypes ---
+146 /var/mobile/round32_sp_types.out
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+Available Datatypes:
+
+[types rc=0]
+--- SPSoftwareDataType ---
+124 /var/mobile/round32_sp_soft.out
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+[software rc=0]
