@@ -1,0 +1,9 @@
+﻿=== CLEANUP RUBY DEP TARBALLS ===
+-rw-r--r-- 1 mobile mobile 192059 Dec 23 23:53 /var/mobile/zlib-1.4_0.darwin_22.arm64.tbz2
+ls: 无法访问 '/var/mobile/zlib-1.4_0.darwin_22.arm64.tbz2': No such file or directory
+-rw-r--r-- 1 mobile mobile 80299 Dec 23 23:53 /var/mobile/libyaml-0.2.5_0.darwin_22.arm64.tbz2
+ls: 无法访问 '/var/mobile/libyaml-0.2.5_0.darwin_22.arm64.tbz2': No such file or directory
+-rw-r--r-- 1 mobile mobile 35962 Dec 23 23:53 /var/mobile/libffi-3.6.0_0.darwin_22.arm64.tbz2
+ls: 无法访问 '/var/mobile/libffi-3.6.0_0.darwin_22.arm64.tbz2': No such file or directory
+-rw-r--r-- 1 mobile mobile 9414288 Dec 23 23:53 /var/mobile/openssl3-3.6.5_1.darwin_22.arm64.tbz2
+ls: 无法访问 '/var/mobile/openssl3-3.6.5_1.darwin_22.arm64.tbz2': No such file or directory

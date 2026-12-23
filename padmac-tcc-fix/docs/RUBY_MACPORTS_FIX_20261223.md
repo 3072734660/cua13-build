@@ -49,7 +49,7 @@ $ gem --version                                                  → 3.5.22
 `gem`、`bundle`、`erb`、`irb` 都解析到 `/usr/local/bin/*`；boottime 未变
 （Dec 10 19:26:53 2026）。上传的 Ruby tarball 已从设备删除。
 
-## 仍缺：可选扩展的外部 MacPorts 库
+## 可选扩展的外部 MacPorts 库（round 21 已补齐）
 
 扫描 98 个 `.bundle` 的 LC_LOAD_DYLIB 后，只有 5 个扩展需要 MacPorts 提供的外部库：
 
@@ -58,8 +58,8 @@ $ gem --version                                                  → 3.5.22
 - `libz.1.dylib`（zlib）
 - `/opt/local/libexec/openssl3/lib/libcrypto.3.dylib`、`libssl.3.dylib`（openssl）
 
-这些库本轮没有安装。`ruby -e 'require "openssl"'` 目前会失败；Ruby 语言、stringio、JSON、
-RubyGems 和 gem 命令已经通过。下一步装对应 MacPorts 库后可补这些扩展。
+这些库在 round 21 已安装并签名；`require "openssl"/"zlib"/"psych"/"fiddle"` 均通过。
+详见 [RUBY_OPTIONAL_EXTS_FIX_20261223.md](RUBY_OPTIONAL_EXTS_FIX_20261223.md)。
 
 ## 回滚
 

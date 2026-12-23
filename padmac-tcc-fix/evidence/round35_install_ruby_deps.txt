@@ -1,0 +1,53 @@
+﻿=== INSTALL RUBY OPTIONAL DEPS INTO /opt/local ===
+before:
+ls: 无法访问 '/var/mnt/rootfs/opt/local/lib/libz.1.dylib': No such file or directory
+ls: 无法访问 '/var/mnt/rootfs/opt/local/lib/libyaml-0.2.dylib': No such file or directory
+ls: 无法访问 '/var/mnt/rootfs/opt/local/lib/libffi.8.dylib': No such file or directory
+ls: 无法访问 '/var/mnt/rootfs/opt/local/libexec/openssl3/lib/libcrypto.3.dylib': No such file or directory
+--- zlib-1.4_0.darwin_22.arm64.tbz2 ---
+-rw-r--r-- 1 mobile mobile 192059 Dec 23 23:53 /var/mobile/zlib-1.4_0.darwin_22.arm64.tbz2
+eaef5812a5167fc9e0bc0e83f439fd6832ff1a8aa9db9d6da6351ae227f07126  /var/mobile/zlib-1.4_0.darwin_22.arm64.tbz2
+--- libyaml-0.2.5_0.darwin_22.arm64.tbz2 ---
+-rw-r--r-- 1 mobile mobile 80299 Dec 23 23:53 /var/mobile/libyaml-0.2.5_0.darwin_22.arm64.tbz2
+7f0d2597551ab1d90c5d4b206e218c86b393dfa0abd165c8ac7deb4dc43d7ad2  /var/mobile/libyaml-0.2.5_0.darwin_22.arm64.tbz2
+--- libffi-3.6.0_0.darwin_22.arm64.tbz2 ---
+-rw-r--r-- 1 mobile mobile 35962 Dec 23 23:53 /var/mobile/libffi-3.6.0_0.darwin_22.arm64.tbz2
+50eb798c71d052a5255448e6b606cb4569c0edf003ceb5f237c988ad797a3ef7  /var/mobile/libffi-3.6.0_0.darwin_22.arm64.tbz2
+--- openssl3-3.6.5_1.darwin_22.arm64.tbz2 ---
+-rw-r--r-- 1 mobile mobile 9414288 Dec 23 23:53 /var/mobile/openssl3-3.6.5_1.darwin_22.arm64.tbz2
+1343b0e33776f64e9fb733aa5ced853651afe82e200da264c1f0c9dd81c95607  /var/mobile/openssl3-3.6.5_1.darwin_22.arm64.tbz2
+conflicts:
+0 /var/mobile/round35_dep_conflicts.txt
+extract zlib-1.4_0.darwin_22.arm64.tbz2
+tar_rc=0 errlines=28
+extract libyaml-0.2.5_0.darwin_22.arm64.tbz2
+tar_rc=0 errlines=0
+extract libffi-3.6.0_0.darwin_22.arm64.tbz2
+tar_rc=0 errlines=15
+extract openssl3-3.6.5_1.darwin_22.arm64.tbz2
+tar_rc=0 errlines=1982
+--- installed dylibs ---
+-rwxr-xr-x 1 root wheel  120091 Nov  9 13:10 /var/mnt/rootfs/opt/local/lib/libffi.8.dylib
+-rwxr-xr-x 1 root admin  128046 Feb 24  2023 /var/mnt/rootfs/opt/local/lib/libyaml-0.2.dylib
+lrwxrwxrwx 1 root wheel      14 Nov 19 12:50 /var/mnt/rootfs/opt/local/lib/libz.1.dylib -> libz.1.4.dylib
+-rwxr-xr-x 1 root wheel 4763710 Dec 10 03:28 /var/mnt/rootfs/opt/local/libexec/openssl3/lib/libcrypto.3.dylib
+-rwxr-xr-x 1 root wheel  902219 Dec 10 03:28 /var/mnt/rootfs/opt/local/libexec/openssl3/lib/libssl.3.dylib
+--- sign ---
+sign_rc=0
+  keep    parser.bundle
+  keep    sizeof.bundle
+  keep    escape.bundle
+  keep    debug.bundle
+  keep    rbs_extension.bundle
+  keep    cparse.bundle
+
+Done. newly-trusted=10  already-trusted=154  skipped(non-Mach-O)=11  no-cdhash=0
+--- ruby optional extensions ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+all_ok
+OpenSSL 3.6.5 29 Sep 2026
+3.1.2
+5.1.2
+1.1.2
+[ruby optional rc=0]

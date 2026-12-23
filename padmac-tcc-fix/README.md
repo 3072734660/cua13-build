@@ -83,7 +83,10 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   (only `./opt`; Perl files preserved), signed 98 new bundles, and symlinked
   `ruby/gem/bundle/erb/irb` in `/usr/local/bin`. Verified default `ruby` 3.3.14,
   stringio, JSON, RubyGems and gem 3.5.22. Optional openssl/zlib/psych/fiddle still need
-  MacPorts libs. See [docs/RUBY_MACPORTS_FIX_20261223.md](docs/RUBY_MACPORTS_FIX_20261223.md).
+  MacPorts libs; these were filled in round 21 (zlib 1.4.0, libyaml 0.2.5, libffi 3.6.0,
+  openssl3 3.6.5_1), and all four extensions now load. See
+  [docs/RUBY_MACPORTS_FIX_20261223.md](docs/RUBY_MACPORTS_FIX_20261223.md) and
+  [docs/RUBY_OPTIONAL_EXTS_FIX_20261223.md](docs/RUBY_OPTIONAL_EXTS_FIX_20261223.md).
 
 ## What was needed for TCC
 
@@ -132,6 +135,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/SPOTLIGHT_MDS_PARTIAL_20261223.md](docs/SPOTLIGHT_MDS_PARTIAL_20261223.md) | Spotlights mds services now run; indexing still unknown |
 | [docs/PERL_MACPORTS_FIX_20261223.md](docs/PERL_MACPORTS_FIX_20261223.md) | system Perl arm64e load failure → working MacPorts Perl 5.34 |
 | [docs/RUBY_MACPORTS_FIX_20261223.md](docs/RUBY_MACPORTS_FIX_20261223.md) | system Ruby arm64e stringio failure → working MacPorts Ruby 3.3 |
+| [docs/RUBY_OPTIONAL_EXTS_FIX_20261223.md](docs/RUBY_OPTIONAL_EXTS_FIX_20261223.md) | MacPorts libs completing Ruby openssl/zlib/psych/fiddle |
 
 ## Caveats
 

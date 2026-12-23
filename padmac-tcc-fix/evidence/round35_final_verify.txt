@@ -1,0 +1,11 @@
+﻿=== RUBY OPTIONAL FINAL VERIFY ===
+{ sec = 1796902013, usec = 935002 } Thu Dec 10 19:26:53 2026
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+ruby 3.3.14 (2026-11-19 revision f4c37f481b) [arm64-darwin22]
+all_ok
+OpenSSL 3.6.5 29 Sep 2026
+3.1.2
+5.1.2
+1.1.2
+[final verify rc=0]
