@@ -1,0 +1,4 @@
+﻿=== GUI DOMAIN CHECK ===
+---procinfo-finder---
+---procinfo-ppid1?---
+60321 22343     0 /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder -ApplePersistenceIgnoreState YES

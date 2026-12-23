@@ -147,6 +147,13 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   process) still return -600. Launching via the `open -a` hostd wrapper started PID 75072
   (no window, UIElement) with the same -600 result. JXA cannot load its component. See
   [docs/SYSTEM_EVENTS_PROCESS_QUERIES_20261223.md](docs/SYSTEM_EVENTS_PROCESS_QUERIES_20261223.md).
+- **System Events process internals probe (round 33).** Its arm64e imports are the old
+  Process Manager APIs (GetProcessForPID/CopyProcessName/SameProcess), LSCopyApplicationArray,
+  NSRunningApplication and AXIsProcessTrusted. `launchctl asuser` is not permitted in this
+  environment (`Failed to get user context: Operation not permitted`), and gui domain/procinfo
+  produced no output, so the Aqua-session theory remains unverified. Process queries still
+  -600. See
+  [docs/SYSTEM_EVENTS_PROCESS_INTERNALS_20261223.md](docs/SYSTEM_EVENTS_PROCESS_INTERNALS_20261223.md).
 - **Keychain write still hangs and aborts securityd.** Default/list keychains read normally, but
   `security add-generic-password` blocks (an orphan security client was left behind until killed
   by PID) and two securityd crashes show main-thread SIGABRT through `_dispatch_once_callout`.
@@ -214,6 +221,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/OPENDIRECTORYD_ABORT_ANALYSIS_20261223.md](docs/OPENDIRECTORYD_ABORT_ANALYSIS_20261223.md) | round-30 opendirectoryd SIGABRT stack and nodeconfig fatal-path analysis |
 | [docs/SYSTEM_EVENTS_DIRECT_LAUNCH_20261223.md](docs/SYSTEM_EVENTS_DIRECT_LAUNCH_20261223.md) | round-31 System Events lsregister/direct launch and -600 investigation |
 | [docs/SYSTEM_EVENTS_PROCESS_QUERIES_20261223.md](docs/SYSTEM_EVENTS_PROCESS_QUERIES_20261223.md) | round-32 System Events connects; process collection queries still -600 |
+| [docs/SYSTEM_EVENTS_PROCESS_INTERNALS_20261223.md](docs/SYSTEM_EVENTS_PROCESS_INTERNALS_20261223.md) | round-33 System Events process imports and launchd session probe |
 | [docs/KEYCHAIN_WRITE_HANG_20261223.md](docs/KEYCHAIN_WRITE_HANG_20261223.md) | Keychain write hang, orphan cleanup and securityd SIGABRT crashes |
 
 ## Caveats

@@ -1,0 +1,41 @@
+﻿=== SYSTEM EVENTS IMPORTS (PROCESS-RELATED) ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+0x0007  0x00E  _AESendMessage 
+0x0008  0x004  _AXIsProcessTrusted 
+0x0043  0x00C  _CFURLSetResourcePropertyForKey 
+0x0048  0x004  _CopyProcessName 
+0x0055  0x004  _GetProcessForPID 
+0x0056  0x004  _IsProcessVisible 
+0x0058  0x00E  _LSCopyItemInfoForRef 
+0x0059  0x00E  _LSCopyItemInfoForURL 
+0x005A  0x00E  _LSCopyKindStringForURL 
+0x005B  0x00E  _LSGetApplicationForURL 
+0x005C  0x00E  _LSOpenCFURLRef 
+0x0060  0x004  _SameProcess 
+0x0061  0x004  _SetFrontProcess 
+0x0062  0x004  _ShowHideProcess 
+0x006A  0x004  __GetFrontUIProcess 
+0x006B  0x00E  __LSASNExtractHighAndLowParts 
+0x006C  0x00E  __LSCopyApplicationArray 
+0x006D  0x00E  __LSCopyApplicationInformation 
+0x006E  0x00E  __LSFindApplicationsItem 
+0x00A2  0x00B  _NSWorkspaceLaunchConfigurationArchitecture 
+0x00A7  0x00C  __kCFURLStrongBindingKey 
+0x00A8  0x00E  __kLSApplicationForegroundTypeKey 
+0x00A9  0x00E  __kLSApplicationTypeKey 
+0x00AA  0x00E  __kLSBundlePathKey 
+0x00AB  0x00E  __kLSDisplayNameKey 
+0x00AC  0x00E  __kLSExecutablePathKey 
+0x00AD  0x00E  __kLSPIDKey 
+0x00B0  0x00C  _kCFBooleanFalse 
+0x00C2  0x00B  _OBJC_CLASS_$_NSWorkspace 
+0x00C5  0x00B  _OBJC_CLASS_$_NSRunningApplication 
+0x00D7  0x008  _OBJC_CLASS_$_NSPositionalSpecifier 
+--- arches ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/System/Library/CoreServices/System Events.app/Contents/MacOS/System Events [arm64e]:
+    -platform:
+        platform     minOS      sdk
+           macOS     13.4      13.4   
