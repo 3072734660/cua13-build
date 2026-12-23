@@ -134,6 +134,13 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   error logging is enabled (1), so this is a fatal nodeconfig validation failure. OpenDirectory
   config dirs partially exist; exact missing condition still unknown. dscl stays rc70. See
   [docs/OPENDIRECTORYD_ABORT_ANALYSIS_20261223.md](docs/OPENDIRECTORYD_ABORT_ANALYSIS_20261223.md).
+- **System Events direct-launch investigation (round 31).** The app exists and
+  lsregister -f registers it, but LS `open` fails on RunningBoard attribute
+  "Could not find attribute name in domain plist" (-10810). Launching its binary directly
+  creates a live UIElement PID 74010 (lsappinfo sees it; sample shows normal main runloop),
+  but osascript then reports -600 "not running" by name, bundle id and localized name.
+  After killing it, osascript returns to -10810. See
+  [docs/SYSTEM_EVENTS_DIRECT_LAUNCH_20261223.md](docs/SYSTEM_EVENTS_DIRECT_LAUNCH_20261223.md).
 - **Keychain write still hangs and aborts securityd.** Default/list keychains read normally, but
   `security add-generic-password` blocks (an orphan security client was left behind until killed
   by PID) and two securityd crashes show main-thread SIGABRT through `_dispatch_once_callout`.
@@ -199,6 +206,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/SPOTLIGHT_POST_FIX_RETRY_20261223.md](docs/SPOTLIGHT_POST_FIX_RETRY_20261223.md) | round-28 mds restart retry and nonstandard Data volume layout finding |
 | [docs/HDIUTIL_DISKIMAGESIOD_ATTEMPT_20261223.md](docs/HDIUTIL_DISKIMAGESIOD_ATTEMPT_20261223.md) | round-29 diskimagesiod wrapper attempt, OS_REASON_EXEC and rollback |
 | [docs/OPENDIRECTORYD_ABORT_ANALYSIS_20261223.md](docs/OPENDIRECTORYD_ABORT_ANALYSIS_20261223.md) | round-30 opendirectoryd SIGABRT stack and nodeconfig fatal-path analysis |
+| [docs/SYSTEM_EVENTS_DIRECT_LAUNCH_20261223.md](docs/SYSTEM_EVENTS_DIRECT_LAUNCH_20261223.md) | round-31 System Events lsregister/direct launch and -600 investigation |
 | [docs/KEYCHAIN_WRITE_HANG_20261223.md](docs/KEYCHAIN_WRITE_HANG_20261223.md) | Keychain write hang, orphan cleanup and securityd SIGABRT crashes |
 
 ## Caveats

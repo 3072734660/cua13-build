@@ -1,0 +1,5 @@
+﻿chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+-rwxr-xr-x  1 root  wheel  205264 Dec 19 13:46 /usr/bin/sample
+/bin/bash: timeout: command not found
+head: /private/tmp/r45_se_sample.txt: No such file or directory

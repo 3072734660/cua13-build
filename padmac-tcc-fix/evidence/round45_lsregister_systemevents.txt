@@ -1,0 +1,13 @@
+﻿=== LSREGISTER SYSTEM EVENTS ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+lsr_rc=0
+identifier:                 com.apple.systemevents
+                                CFBundleIdentifier = "com.apple.systemevents";
+activityTypes:              pv-f3321e4719a7f2, NOTIFICATION#:com.apple.systemevents
+--- osascript System Events after register ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+40:44: execution error: 发生“-10810”类型错误。 (-10810)
+rc=1
+--- System Events process? ---

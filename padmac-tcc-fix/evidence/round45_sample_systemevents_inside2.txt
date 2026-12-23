@@ -1,0 +1,107 @@
+﻿chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+Sampling process 74010 for 1 second with 1 millisecond of run time between samples
+Sampling completed, processing symbols...
+Sample analysis of process 74010 written to file /private/tmp/r45_se_sample.txt
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+Analysis of sampling System Events (pid 74010) every 1 millisecond
+Process:         System Events [74010]
+Path:            /System/Library/CoreServices/System Events.app/Contents/MacOS/System Events
+Load Address:    0x102164000
+Identifier:      System Events
+Version:         ???
+Code Type:       ARM64E
+Platform:        macOS
+Parent Process:  launchd [1]
+
+Date/Time:       2026-12-24 00:46:49.365 +0800
+Launch Time:     2026-12-24 00:45:48.949 +0800
+OS Version:      macOS 13.4 (22F66)
+Report Version:  7
+Analysis Tool:   /usr/bin/sample
+
+Physical footprint:         12.8M
+Physical footprint (peak):  12.9M
+Idle exit:                  untracked
+----
+
+Call graph:
+    852 Thread_11022584   DispatchQueue_1: com.apple.main-thread  (serial)
+    + 852 start  (in dyld) + 2236  [0x1851bff28]
+    +   852 NSApplicationMain  (in AppKit) + 880  [0x1887e0794]
+    +     852 -[NSApplication run]  (in AppKit) + 464  [0x188809344]
+    +       852 -[NSApplication(NSEvent) _nextEventMatchingEventMask:untilDate:inMode:dequeue:]  (in AppKit) + 716  [0x188814ee0]
+    +         852 _DPSNextEvent  (in AppKit) + 636  [0x188815d44]
+    +           852 ???  (in HIToolbox)  load address 0x18ee0e000 + 0x307d4  [0x18ee3e7d4]
+    +             852 ???  (in HIToolbox)  load address 0x18ee0e000 + 0x30a7c  [0x18ee3ea7c]
+    +               852 ???  (in HIToolbox)  load address 0x18ee0e000 + 0x30c40  [0x18ee3ec40]
+    +                 852 CFRunLoopRunSpecific  (in CoreFoundation) + 612  [0x1855f44b8]
+    +                   851 __CFRunLoopRun  (in CoreFoundation) + 1208  [0x1855f50c4]
+    +                   ! 851 __CFRunLoopServiceMachPort  (in CoreFoundation) + 160  [0x1855f67e4]
+    +                   !   851 mach_msg_new  (in libmachook.dylib) + 872  [0x1024fa86c]
+    +                   !     851 mach_msg  (in libsystem_kernel.dylib) + 24  [0x1854d8290]
+    +                   !       851 mach_msg_overwrite  (in libsystem_kernel.dylib) + 604  [0x1854e0b78]
+    +                   !         851 mach_msg2_internal  (in libsystem_kernel.dylib) + 80  [0x1854ea240]
+    +                   !           851 mach_msg2_trap  (in libsystem_kernel.dylib) + 8  [0x1854d7f14]
+    +                   1 __CFRunLoopRun  (in CoreFoundation) + 1992  [0x1855f53d4]
+    +                     1 __CFRUNLOOP_IS_SERVICING_THE_MAIN_DISPATCH_QUEUE__  (in CoreFoundation) + 16  [0x185637c54]
+    +                       1 _dispatch_main_queue_callback_4CF  (in libdispatch.dylib) + 44  [0x185376848]
+    +                         1 _dispatch_main_queue_drain  (in libdispatch.dylib) + 756  [0x185376b4c]
+    +                           1 _dispatch_source_invoke  (in libdispatch.dylib) + 1588  [0x18537ee7c]
+    +                             1 _dispatch_continuation_pop  (in libdispatch.dylib) + 504  [0x18536b884]
+    +                               1 _dispatch_client_callout  (in libdispatch.dylib) + 20  [0x185368400]
+    +                                 1 __MacWSScheduleWindowMetricsPublish_block_invoke  (in libmachook.dylib) + 28  [0x10254bf90]
+    +                                   1 MacWSPublishWindowMetrics  (in libmachook.dylib) + 864  [0x10252d54c]
+    +                                     1 -[NSFileManager fileExistsAtPath:]  (in Foundation) + 92  [0x1865431d8]
+    +                                       1 MacWSDiagnosticStat  (in libmachook.dylib) + 44  [0x10255c884]
+    +                                         1 stat  (in libsystem_kernel.dylib) + 8  [0x1854e3a20]
+    852 Thread_11022621
+    + 852 thread_start  (in libsystem_pthread.dylib) + 8  [0x185512da0]
+    +   852 _pthread_start  (in libsystem_pthread.dylib) + 148  [0x185517fa8]
+    +     852 MacWSAppInputThread  (in libmachook.dylib) + 748  [0x102529084]
+    +       852 __recvfrom  (in libsystem_kernel.dylib) + 8  [0x1854dc4a4]
+    852 Thread_11022624
+    + 852 start_wqthread  (in libsystem_pthread.dylib) + 8  [0x185512d94]
+    +   852 _pthread_wqthread  (in libsystem_pthread.dylib) + 364  [0x1855140c0]
+    +     852 __workq_kernreturn  (in libsystem_kernel.dylib) + 8  [0x1854d9bc8]
+    852 Thread_11022634
+    + 852 thread_start  (in libsystem_pthread.dylib) + 8  [0x185512da0]
+    +   852 _pthread_start  (in libsystem_pthread.dylib) + 148  [0x185517fa8]
+    +     852 macws_core_services_map_bridge_thread  (in libmachook.dylib) + 200  [0x10251e604]
+    +       852 mach_msg  (in libsystem_kernel.dylib) + 24  [0x1854d8290]
+    +         852 mach_msg_overwrite  (in libsystem_kernel.dylib) + 604  [0x1854e0b78]
+    +           852 mach_msg2_internal  (in libsystem_kernel.dylib) + 80  [0x1854ea240]
+    +             852 mach_msg2_trap  (in libsystem_kernel.dylib) + 8  [0x1854d7f14]
+    852 Thread_11022642: com.apple.NSEventThread
+      852 thread_start  (in libsystem_pthread.dylib) + 8  [0x185512da0]
+        852 _pthread_start  (in libsystem_pthread.dylib) + 148  [0x185517fa8]
+          852 _NSEventThread  (in AppKit) + 172  [0x188940334]
+            852 CFRunLoopRunSpecific  (in CoreFoundation) + 612  [0x1855f44b8]
+              852 __CFRunLoopRun  (in CoreFoundation) + 1208  [0x1855f50c4]
+                852 __CFRunLoopServiceMachPort  (in CoreFoundation) + 160  [0x1855f67e4]
+                  852 mach_msg_new  (in libmachook.dylib) + 872  [0x1024fa86c]
+                    852 mach_msg  (in libsystem_kernel.dylib) + 24  [0x1854d8290]
+                      852 mach_msg_overwrite  (in libsystem_kernel.dylib) + 604  [0x1854e0b78]
+                        852 mach_msg2_internal  (in libsystem_kernel.dylib) + 80  [0x1854ea240]
+                          852 mach_msg2_trap  (in libsystem_kernel.dylib) + 8  [0x1854d7f14]
+
+Total number in stack (recursive counted multiple, when >=5):
+
+Sort by top of stack, same collapsed (when >= 5):
+        mach_msg2_trap  (in libsystem_kernel.dylib)        2555
+        __recvfrom  (in libsystem_kernel.dylib)        852
+        __workq_kernreturn  (in libsystem_kernel.dylib)        852
+
+Binary Images:
+       0x102164000 -        0x102187ff7  com.apple.systemevents (1.3.6 - 1.3.6) <2B9EF655-1500-35E8-887F-59C213ED77D1> /System/Library/CoreServices/System Events.app/Contents/MacOS/System Events
+       0x102378000 -        0x10239c123 +CydiaSubstrate (0) <9B464A88-091D-37FC-AFB8-4ACA381E76F9> /var/jb/*/CydiaSubstrate.framework/CydiaSubstrate
+       0x1024e8000 -        0x1025cfff7 +libmachook.dylib (0) <366D1EDD-7B2B-36B6-82F2-4BDC86A15668> /usr/local/lib/libmachook.dylib
+       0x185174000 -        0x1851b9f3f  libobjc.A.dylib (876) <5BEAFA2B-3AF4-3ED2-B054-1F58A7C851EF> /usr/lib/libobjc.A.dylib
+       0x1851ba000 -        0x185248553  dyld (1.0.0 - 1066.8) <BD993F39-C902-37D6-8BD8-6D827C7F121E> /usr/lib/dyld
+       0x185249000 -        0x18524dffc  libsystem_blocks.dylib (87) <5541DF62-A795-3F57-A54C-1AEC4DD3E44C> /usr/lib/system/libsystem_blocks.dylib
+       0x18524e000 -        0x185291fff  libxpc.dylib (2462.121.1) <F3F19227-FF8F-389C-A094-6F4C16E458AF> /usr/lib/system/libxpc.dylib
+       0x185292000 -        0x1852acfff  libsystem_trace.dylib (1431.100.13) <3F3E75B7-F0A7-30BB-9FD7-FD1307FE6055> /usr/lib/system/libsystem_trace.dylib
+       0x1852ad000 -        0x185337fff  libcorecrypto.dylib (1387.120.3) <4A9F9101-A1B1-3FB7-89EA-746CFCE95099> /usr/lib/system/libcorecrypto.dylib
+       0x185338000 -        0x185363ffb  libsystem_malloc.dylib (425.100.7) <0AC99C6E-CB01-30E5-AB10-65AB990652A5> /usr/lib/system/libsystem_malloc.dylib
+       0x185364000 -        0x1853abfff  libdispatch.dylib (1415.120.2) <C2FD3094-B465-39A4-B774-16583FF53C4B> /usr/lib/system/libdispatch.dylib

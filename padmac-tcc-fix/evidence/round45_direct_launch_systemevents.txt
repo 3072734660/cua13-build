@@ -1,0 +1,15 @@
+﻿=== DIRECT LAUNCH SYSTEM EVENTS ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+started=73924
+--- process after direct launch ---
+--- stderr ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+nohup: can't detach from console: Inappropriate ioctl for device
+--- osascript after direct launch ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+40:44: execution error: 发生“-10810”类型错误。 (-10810)
+rc=1
+--- process after osascript ---

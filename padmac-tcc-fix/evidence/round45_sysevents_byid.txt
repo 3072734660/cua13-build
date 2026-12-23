@@ -1,0 +1,13 @@
+﻿=== OSASCRIPT SYSTEM EVENTS BY ID ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+52:56: execution error: “System Events”遇到一个错误：应用程序没有运行。 (-600)
+byid_rc=1
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+31:35: execution error: “System Events”遇到一个错误：应用程序没有运行。 (-600)
+zh_rc=1
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+40:44: execution error: “System Events”遇到一个错误：应用程序没有运行。 (-600)
+en_rc=1

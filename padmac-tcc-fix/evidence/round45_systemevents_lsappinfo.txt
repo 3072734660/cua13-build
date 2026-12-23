@@ -1,0 +1,12 @@
+﻿=== LSAPPINFO SYSTEM EVENTS ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+    bundle path="/System/Library/CoreServices/System Events.app"
+    executable path="/System/Library/CoreServices/System Events.app/Contents/MacOS/System Events"
+---
+--- osascript retry ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+40:44: execution error: “System Events”遇到一个错误：应用程序没有运行。 (-600)
+rc=1
+74010       00:20 /System/Library/CoreServices/System Events.app/Contents/MacOS/System Events

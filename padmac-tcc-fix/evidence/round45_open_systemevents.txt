@@ -1,0 +1,17 @@
+﻿=== OPEN SYSTEM EVENTS ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+The application cannot be opened for an unexpected reason, error=Error Domain=RBSRequestErrorDomain Code=5 "Unable to execute launch request" UserInfo={NSLocalizedFailureReason=Unable to execute launch request, NSUnderlyingError=0x12762fc10 {Error Domain=RBSAssertionErrorDomain Code=2 "Could not find attribute name in domain plist" UserInfo={NSLocalizedFailureReason=Could not find attribute name in domain plist}}}
+open_rc=1
+--- process after open ---
+--- osascript after open ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+40:44: execution error: 发生“-10810”类型错误。 (-10810)
+rc=1
+--- after osascript process ---
+/private/var/mobile/Library/Logs/CrashReporter/SystemMemoryReset-2026-12-23-030349.ips
+/private/var/mobile/Library/Logs/CrashReporter/System Settings-2026-12-23-003408.ips
+/private/var/mobile/Library/Logs/CrashReporter/ExcUserFault_System Settings-2026-12-23-000300.ips
+/private/var/mobile/Library/Logs/CrashReporter/ExcUserFault_System Settings-2026-12-22-231415.ips
+/private/var/mobile/Library/Logs/CrashReporter/System Settings-2026-12-22-231356.ips

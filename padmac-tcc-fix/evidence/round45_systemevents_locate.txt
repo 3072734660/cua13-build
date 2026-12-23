@@ -1,0 +1,8 @@
+﻿=== SYSTEM EVENTS LOCATE ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/System/Library/CoreServices/System Events.app
+/System/Library/CoreServices/System Events.app/Contents/MacOS/System Events
+---
+ls: /System/Applications/Utilities/System Events.app: No such file or directory
+drwxr-xr-x  3 root  wheel  96 May 13  2023 /System/Library/CoreServices/System Events.app

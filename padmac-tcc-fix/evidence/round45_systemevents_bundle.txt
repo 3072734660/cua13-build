@@ -1,0 +1,50 @@
+﻿=== SYSTEM EVENTS BUNDLE ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+total 24
+drwxr-xr-x   8 root  wheel   256 May 13  2023 .
+drwxr-xr-x   3 root  wheel    96 May 13  2023 ..
+-rw-r--r--   1 root  wheel  2325 May 13  2023 Info.plist
+drwxr-xr-x   3 root  wheel    96 Dec 10 20:57 MacOS
+-rw-r--r--   1 root  wheel     8 May 13  2023 PkgInfo
+drwxr-xr-x  61 root  wheel  1952 May 13  2023 Resources
+drwxr-xr-x   3 root  wheel    96 May 13  2023 _CodeSignature
+-rw-r--r--   1 root  wheel   466 May 13  2023 version.plist
+---
+{'BuildMachineOSBuild': '22A380007',
+ 'CFBundleDevelopmentRegion': 'English',
+ 'CFBundleDocumentTypes': [{'CFBundleTypeExtensions': ['osax'],
+                            'CFBundleTypeIconFile': 'ScriptingAddition',
+                            'CFBundleTypeName': 'scripting addition',
+                            'CFBundleTypeOSTypes': ['osax'],
+                            'CFBundleTypeRole': 'None',
+                            'LSTypeIsPackage': True}],
+ 'CFBundleExecutable': 'System Events',
+ 'CFBundleIdentifier': 'com.apple.systemevents',
+ 'CFBundleInfoDictionaryVersion': '6.0',
+ 'CFBundleName': 'System Events',
+ 'CFBundlePackageType': 'APPL',
+ 'CFBundleShortVersionString': '1.3.6',
+ 'CFBundleSignature': 'sevs',
+ 'CFBundleSupportedPlatforms': ['MacOSX'],
+ 'CFBundleVersion': '1.3.6',
+ 'DTCompiler': 'com.apple.compilers.llvm.clang.1_0',
+ 'DTPlatformBuild': '14E6097d',
+ 'DTPlatformName': 'macosx',
+ 'DTPlatformVersion': '13.4',
+ 'DTSDKBuild': '22F47',
+ 'DTSDKName': 'macosx13.4.internal',
+ 'DTXcode': '1430',
+ 'DTXcodeBuild': '14E6097d',
+ 'LSBackgroundOnly': '0',
+ 'LSMinimumSystemVersion': '13.4',
+ 'LSUIElement': '1',
+ 'LSVisibleInClassic': '1',
+ 'NSAppleScriptEnabled': True,
+ 'NSMainNibFile': 'MainMenu',
+ 'NSPrincipalClass': 'NSApplication',
+ 'NSSupportsSuddenTermination': True,
+ 'OSAExportAdditions': 'All',
+ 'OSAScriptingDefinition': 'SystemEvents.sdef'}
+---
+-rwxr-xr-x  1 root  wheel  190880 Dec 20 21:53 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/LaunchServices.framework/Versions/A/Support/lsregister

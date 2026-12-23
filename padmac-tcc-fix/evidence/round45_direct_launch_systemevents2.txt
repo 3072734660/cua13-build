@@ -1,0 +1,16 @@
+﻿=== DIRECT LAUNCH SYSTEM EVENTS (NO NOHUP) ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+started=74010
+--- process after direct launch ---
+74010       00:06 /System/Library/CoreServices/System Events.app/Contents/MacOS/System Events
+--- stderr ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+--- osascript after direct launch ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+40:44: execution error: “System Events”遇到一个错误：应用程序没有运行。 (-600)
+rc=1
+--- process after osascript ---
+74010       00:09 /System/Library/CoreServices/System Events.app/Contents/MacOS/System Events
