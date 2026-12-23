@@ -128,6 +128,12 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   into trustcache and manual execution did not help; hdiutil create still fails "设备未配置".
   Wrapper unloaded/removed, binary sha unchanged. See
   [docs/HDIUTIL_DISKIMAGESIOD_ATTEMPT_20261223.md](docs/HDIUTIL_DISKIMAGESIOD_ATTEMPT_20261223.md).
+- **dscl / opendirectoryd abort analysis (round 30, wrapper rolled back).** A
+  launchdchrootexec wrapper for opendirectoryd loaded then SIGABRT'd. Crash lands in
+  `_update_nodeconfig_from_config` at `_abort` after an os_log path; an os_log test shows
+  error logging is enabled (1), so this is a fatal nodeconfig validation failure. OpenDirectory
+  config dirs partially exist; exact missing condition still unknown. dscl stays rc70. See
+  [docs/OPENDIRECTORYD_ABORT_ANALYSIS_20261223.md](docs/OPENDIRECTORYD_ABORT_ANALYSIS_20261223.md).
 - **Keychain write still hangs and aborts securityd.** Default/list keychains read normally, but
   `security add-generic-password` blocks (an orphan security client was left behind until killed
   by PID) and two securityd crashes show main-thread SIGABRT through `_dispatch_once_callout`.
@@ -192,6 +198,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/SAY_SYSTEM_PROFILER_FOLLOWUP_20261223.md](docs/SAY_SYSTEM_PROFILER_FOLLOWUP_20261223.md) | round-27 say timeout and system_profiler reporter investigation |
 | [docs/SPOTLIGHT_POST_FIX_RETRY_20261223.md](docs/SPOTLIGHT_POST_FIX_RETRY_20261223.md) | round-28 mds restart retry and nonstandard Data volume layout finding |
 | [docs/HDIUTIL_DISKIMAGESIOD_ATTEMPT_20261223.md](docs/HDIUTIL_DISKIMAGESIOD_ATTEMPT_20261223.md) | round-29 diskimagesiod wrapper attempt, OS_REASON_EXEC and rollback |
+| [docs/OPENDIRECTORYD_ABORT_ANALYSIS_20261223.md](docs/OPENDIRECTORYD_ABORT_ANALYSIS_20261223.md) | round-30 opendirectoryd SIGABRT stack and nodeconfig fatal-path analysis |
 | [docs/KEYCHAIN_WRITE_HANG_20261223.md](docs/KEYCHAIN_WRITE_HANG_20261223.md) | Keychain write hang, orphan cleanup and securityd SIGABRT crashes |
 
 ## Caveats

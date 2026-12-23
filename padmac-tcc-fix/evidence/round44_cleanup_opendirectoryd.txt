@@ -1,0 +1,16 @@
+﻿=== CLEANUP OPENDIRECTORYD WRAPPER ===
+unload_rc=0
+--- launchctl after ---
+--- remaining dscl ---
+--- newest opendirectoryd crashes ---
+/private/var/mobile/Library/Logs/CrashReporter/opendirectoryd-2026-12-24-003927.ips
+/private/var/mobile/Library/Logs/CrashReporter/opendirectoryd-2026-12-24-003917.ips
+/private/var/mobile/Library/Logs/CrashReporter/opendirectoryd-2026-12-24-003906.ips
+/private/var/mobile/Library/Logs/CrashReporter/opendirectoryd-2026-12-24-003856.ips
+/private/var/mobile/Library/Logs/CrashReporter/opendirectoryd-2026-12-24-003845.ips
+--- our log tail ---
+launchd service = com.macwsguide.macos-opendirectoryd
+[launchdchrootexec] target=/usr/libexec/opendirectoryd arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-opendirectoryd
+[launchdchrootexec] target=/usr/libexec/opendirectoryd arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-opendirectoryd

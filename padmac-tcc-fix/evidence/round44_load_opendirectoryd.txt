@@ -1,0 +1,16 @@
+﻿=== LOAD OPENDIRECTORYD WRAPPER ===
+-rw-r--r-- 1 root wheel 1538 Dec 24 00:37 /var/jb/usr/macOS/LaunchDaemons/com.macwsguide.macos-opendirectoryd.plist
+--- before ---
+load_rc=0
+--- after load ---
+-	-6	com.macwsguide.macos-opendirectoryd
+71319       00:01 grep -i opendirectory
+--- err tail ---
+[launchdchrootexec] target=/usr/libexec/opendirectoryd arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-opendirectoryd
+--- dscl . -list /Users ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+Operation failed with error: eServerError
+--- after dscl state ---
+72152       00:00 grep -i opendirectory

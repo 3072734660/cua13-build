@@ -1,0 +1,19 @@
+﻿=== DSLOCAL TREE ===
+drwxr-xr-x 3 root wheel  96 May 13  2023 /var/mnt/rootfs/private/var/db/dslocal
+drwxr-xr-x 3 root wheel  96 May 13  2023 /var/mnt/rootfs/private/var/db/dslocal/nodes
+drw------- 7 root wheel 224 May 13  2023 /var/mnt/rootfs/private/var/db/dslocal/nodes/Default
+   844993      0 drwxr-xr-x   3 root     wheel          96 May 13  2023 /var/mnt/rootfs/private/var/db/dslocal
+   844994      0 drwxr-xr-x   3 root     wheel          96 May 13  2023 /var/mnt/rootfs/private/var/db/dslocal/nodes
+   844995      0 drw-------   7 root     wheel         224 May 13  2023 /var/mnt/rootfs/private/var/db/dslocal/nodes/Default
+---inside---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+drwxr-xr-x  3 root  wheel   96 May 13  2023 /var/db/dslocal
+drwxr-xr-x  3 root  wheel   96 May 13  2023 /var/db/dslocal/nodes
+drw-------  7 root  wheel  224 May 13  2023 /var/db/dslocal/nodes/Default
+total 0
+drwx------   10 root  wheel   320 May 13  2023 aliases
+drwx------    3 root  wheel    96 May 13  2023 computers
+drwx------  147 root  wheel  4704 May 13  2023 groups
+drwx------    3 root  wheel    96 May 13  2023 networks
+drwx------  119 root  wheel  3808 May 13  2023 users

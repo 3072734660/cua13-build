@@ -1,0 +1,5 @@
+﻿=== CLEANUP OSLOG TEST/TEMP ===
+--- launchctl opendir after ---
+--- leftover dscl ---
+--- opendir sha ---
+42f365946f7b5a6fef8294dd1a7b959083312f99e6334c7fbd3cbf041e7e7a61  /var/mnt/rootfs/usr/libexec/opendirectoryd

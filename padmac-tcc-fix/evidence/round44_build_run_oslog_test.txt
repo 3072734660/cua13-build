@@ -1,0 +1,18 @@
+﻿=== BUILD/RUN OSLOG TEST ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+SDK=/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk
+cc_rc=0
+-rwxr-xr-x  1 root  wheel  33679 Dec 24 00:43 round44_oslog_test
+Loaded 10112 existing trustcache entries.
+=== Signing custom path: /var/mnt/rootfs/private/tmp/round44_ostest_sign (profile=system) ===
+
+==> /var/mnt/rootfs/private/tmp/round44_ostest_sign
+  +trust  round44_oslog_test
+
+Done. newly-trusted=1  already-trusted=0  skipped(non-Mach-O)=0  no-cdhash=0
+--- run ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+log=0x14461bf20 error=1 default=1 info=1 debug=0 fault=1
+rc=0

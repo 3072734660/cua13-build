@@ -1,0 +1,4 @@
+﻿=== OPENDIR LOGSHOW ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/usr/bin/log

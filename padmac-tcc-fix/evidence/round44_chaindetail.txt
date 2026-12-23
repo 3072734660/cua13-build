@@ -1,0 +1,4 @@
+﻿=== OPENDIR FIXUP CHAIN DETAIL 800b78 ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+--- local bytes at got ---

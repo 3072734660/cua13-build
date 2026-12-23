@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.macwsguide.macos-opendirectoryd</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/var/jb/usr/macOS/bin/launchdchrootexec</string>
+		<string>0</string>
+		<string>0</string>
+		<string>/var/mnt/rootfs</string>
+		<string>/usr/libexec/opendirectoryd</string>
+	</array>
+	<key>MachServices</key>
+	<dict>
+		<key>com.apple.opendirectoryd.osWatchdog</key>
+		<true/>
+		<key>com.apple.private.opendirectoryd.rpc</key>
+		<dict>
+			<key>HideUntilCheckIn</key>
+			<true/>
+		</dict>
+		<key>com.apple.system.DirectoryService.libinfo_v1</key>
+		<true/>
+		<key>com.apple.system.DirectoryService.membership_v1</key>
+		<true/>
+		<key>com.apple.system.opendirectoryd.api</key>
+		<true/>
+		<key>com.apple.system.opendirectoryd.libinfo</key>
+		<true/>
+		<key>com.apple.system.opendirectoryd.membership</key>
+		<true/>
+	</dict>
+	<key>KeepAlive</key>
+	<true/>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>POSIXSpawnType</key>
+	<string>Interactive</string>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>__CF_USER_TEXT_ENCODING</key>
+		<string>0x0:0:0</string>
+		<key>__CFPREFERENCES_AVOID_DAEMON</key>
+		<string>1</string>
+	</dict>
+	<key>StandardErrorPath</key>
+	<string>/var/jb/var/mobile/com.macwsguide.macos-opendirectoryd.err</string>
+	<key>StandardOutPath</key>
+	<string>/var/jb/var/mobile/com.macwsguide.macos-opendirectoryd.out</string>
+</dict>
+</plist>

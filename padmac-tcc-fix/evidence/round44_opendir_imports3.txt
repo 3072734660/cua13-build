@@ -1,0 +1,19 @@
+﻿=== OPENDIR IMPORT 0x016F ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+0x0160  0x008  _nw_path_create_evaluator_for_endpoint 
+0x0161  0x008  _nw_path_evaluator_copy_path 
+0x0162  0x008  _nw_path_get_status 
+0x0163  0x008  _nw_release 
+0x0164  0x008  _nw_resolver_cancel 
+0x0165  0x008  _nw_resolver_create_srv_weighted_variant 
+0x0166  0x008  _nw_resolver_create_with_path 
+0x0167  0x008  _nw_resolver_set_cancel_handler 
+0x0168  0x008  _nw_resolver_set_update_handler 
+0x0169  0x011  _objc_msgSendSuper2 
+0x016A  0x012  _open 
+0x016B  0x012  _opendir 
+0x016C  0x012  _os_activity_scope_enter 
+0x016D  0x012  _os_activity_scope_leave 
+0x016E  0x012  _os_log_create 
+0x016F  0x012  _os_log_type_enabled 

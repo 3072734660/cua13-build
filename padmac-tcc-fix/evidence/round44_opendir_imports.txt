@@ -1,0 +1,68 @@
+﻿=== OPENDIR IMPORTS/STUB 0x80598 ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/usr/libexec/opendirectoryd [arm64e]:
+0x0000  0x00B  _APCategoryAndIdentifierForLegacyPolicyName 
+0x0001  0x00B  _APLegacyPoliciesWithPolicySet 
+0x0002  0x00B  _APPolicySetWithLegacyPolicies 
+0x0003  0x005  _AuthorizationCopyRights 
+0x0004  0x005  _AuthorizationCreateFromExternalForm 
+0x0005  0x005  _AuthorizationFree 
+0x0006  0x005  _AuthorizationFreeItemSet 
+0x0007  0x012  _CC_SHA1_Final 
+0x0008  0x012  _CC_SHA1_Init 
+0x0009  0x012  _CC_SHA1_Update 
+0x000A  0x002  _CFArrayAppendArray 
+0x000B  0x002  _CFArrayAppendValue 
+0x000C  0x002  _CFArrayApplyFunction 
+0x000D  0x002  _CFArrayContainsValue 
+0x000E  0x002  _CFArrayCreate 
+0x000F  0x002  _CFArrayCreateCopy 
+0x0010  0x002  _CFArrayCreateMutable 
+0x0011  0x002  _CFArrayCreateMutableCopy 
+0x0012  0x002  _CFArrayGetCount 
+--- grep cands ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+0x0053  0x002  _CFStringAppend 
+0x0054  0x002  _CFStringAppendCString 
+0x0055  0x002  _CFStringAppendFormat 
+0x0056  0x002  _CFStringCompare 
+0x0057  0x002  _CFStringCreateArrayBySeparatingStrings 
+0x0058  0x002  _CFStringCreateArrayWithFindResults 
+0x0059  0x002  _CFStringCreateByCombiningStrings 
+0x005A  0x002  _CFStringCreateCopy 
+0x005B  0x002  _CFStringCreateExternalRepresentation 
+0x005C  0x002  _CFStringCreateFromExternalRepresentation 
+0x005D  0x002  _CFStringCreateMutable 
+0x005E  0x002  _CFStringCreateMutableCopy 
+0x005F  0x002  _CFStringCreateWithBytes 
+0x0060  0x002  _CFStringCreateWithCString 
+0x0061  0x002  _CFStringCreateWithFormat 
+0x0062  0x002  _CFStringCreateWithSubstring 
+0x0063  0x002  _CFStringDelete 
+0x0064  0x002  _CFStringFind 
+0x0065  0x002  _CFStringFindAndReplace 
+0x0066  0x002  _CFStringFindWithOptions 
+0x0067  0x002  _CFStringGetCString 
+0x0068  0x002  _CFStringGetCStringPtr 
+0x0069  0x002  _CFStringGetIntValue 
+0x006A  0x002  _CFStringGetLength 
+0x006B  0x002  _CFStringGetMaximumSizeForEncoding 
+0x006C  0x002  _CFStringGetTypeID 
+0x006D  0x002  _CFStringHasPrefix 
+0x006E  0x002  _CFStringHasSuffix 
+0x006F  0x002  _CFStringInsert 
+0x0070  0x002  _CFStringTrim 
+0x0071  0x002  _CFStringTrimWhitespace 
+0x0072  0x002  _CFStringUppercase 
+0x00A3  0x012  ___assert_rtn 
+0x00B3  0x012  _abort 
+0x00CD  0x012  _dispatch_assert_queue$V2 
+0x019A  0x012  _strcmp 
+--- fixups grep 0x80598 ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+        __DATA_CONST __auth_got       0x100080518              bind  libSystem.B.dylib/___assert_rtn (div=0x0000 ad=1 key=IA)
+        __DATA_CONST __auth_got       0x100080598              bind  libSystem.B.dylib/_abort (div=0x0000 ad=1 key=IA)
+        __DATA_CONST __auth_got       0x100080668              bind  libSystem.B.dylib/_dispatch_assert_queue$V2 (div=0x0000 ad=1 key=IA)

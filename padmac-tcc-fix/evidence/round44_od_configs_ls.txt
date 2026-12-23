@@ -1,0 +1,26 @@
+﻿=== OD CONFIGS ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+ls: /Library/OpenDirectory/Configurations: No such file or directory
+drwxr-xr-x   5 root  wheel  160 May 13  2023 /Library/OpenDirectory
+drwxr-xr-x   5 root  wheel  160 Dec 20 21:56 /Library/Preferences/OpenDirectory
+drwxr-xr-x  12 root  wheel  384 May 13  2023 /System/Library/OpenDirectory
+drwxr-xr-x   8 root  wheel  256 May 13  2023 /System/Library/OpenDirectory/Configurations
+---
+total 64
+drwxr-xr-x   8 root  wheel    256 May 13  2023 .
+drwxr-xr-x  12 root  wheel    384 May 13  2023 ..
+-rw-r--r--   1 root  wheel    348 May 13  2023 Active Directory.plist
+-rw-r--r--   1 root  wheel    379 May 13  2023 Configure.plist
+-rw-r--r--   1 root  wheel    439 May 13  2023 Contacts.plist
+-rw-r--r--   1 root  wheel    278 May 13  2023 LDAPv3.plist
+-rw-r--r--   1 root  wheel  12054 May 13  2023 Local.plist
+-rw-r--r--   1 root  wheel    487 May 13  2023 Search.plist
+---
+ls: /Library/OpenDirectory/Configurations: No such file or directory
+---
+total 16
+drwxr-xr-x  4 root  wheel  128 Dec 20 21:56 .
+drwxr-xr-x  5 root  wheel  160 Dec 20 21:56 ..
+-rw-------  1 root  wheel  479 Dec 20 21:56 Contacts.plist
+-rw-------  1 root  wheel  561 Dec 20 21:56 Search.plist

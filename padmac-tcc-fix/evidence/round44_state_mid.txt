@@ -1,0 +1,30 @@
+﻿===MID===
+71335     1 S          02:00 dscl . -list /Users
+72063 72061 ?          00:01 grep -Ei opendirectory|dscl|ipad_usb_run
+-	-6	com.macwsguide.macos-opendirectoryd
+---err---
+[launchdchrootexec] target=/usr/libexec/opendirectoryd arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-opendirectoryd
+[launchdchrootexec] target=/usr/libexec/opendirectoryd arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-opendirectoryd
+[launchdchrootexec] target=/usr/libexec/opendirectoryd arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-opendirectoryd
+[launchdchrootexec] target=/usr/libexec/opendirectoryd arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-opendirectoryd
+[launchdchrootexec] target=/usr/libexec/opendirectoryd arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-opendirectoryd
+[launchdchrootexec] target=/usr/libexec/opendirectoryd arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-opendirectoryd
+[launchdchrootexec] target=/usr/libexec/opendirectoryd arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-opendirectoryd
+[launchdchrootexec] target=/usr/libexec/opendirectoryd arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-opendirectoryd
+[launchdchrootexec] target=/usr/libexec/opendirectoryd arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-opendirectoryd
+[launchdchrootexec] target=/usr/libexec/opendirectoryd arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-opendirectoryd
+[launchdchrootexec] target=/usr/libexec/opendirectoryd arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-opendirectoryd
+[launchdchrootexec] target=/usr/libexec/opendirectoryd arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-opendirectoryd
+---out---
