@@ -1,0 +1,46 @@
+﻿=== TRY MACOS DISKMANAGEMENTD ===
+before:
+18546	0	com.macwsguide.macos-diskarbitrationd
+-	0	com.apple.diskarbitrationd
+ls: 无法访问 '/var/jb/usr/macOS/LaunchDaemons/com.macwsguide.diskmanagementd.plist': No such file or directory
+--- installed plist ---
+-rw-r--r-- 1 root wheel 1007 Dec 23 22:52 /var/jb/usr/macOS/LaunchDaemons/com.macwsguide.diskmanagementd.plist
+--- load ---
+[load rc=0]
+--- job state ---
+18546	0	com.macwsguide.macos-diskarbitrationd
+32634	0	com.macwsguide.macos-diskmanagementd
+-	0	com.apple.diskarbitrationd
+32634 /usr/libexec/diskmanagementd
+--- err log ---
+[launchdchrootexec] target=/usr/libexec/diskmanagementd arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-diskmanagementd
+--- diskutil list ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/dev/disk0 (internal, physical):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      GUID_partition_scheme                        *1.0 TB     disk0
+   1:                 Apple_APFS Container disk1         1.0 TB     disk0s1
+
+/dev/disk1 (synthesized):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      APFS Container Scheme -                      +1.0 TB     disk1
+                                 Physical Store disk0s1
+   1:                APFS Volume System                  4.9 GB     disk1s1
+   2:                APFS Volume Data                    250.6 GB   disk1s2
+   3:                APFS Volume xART                    10.5 MB    disk1s3
+   4:                APFS Volume Hardware                47.2 MB    disk1s4
+   5:                APFS Volume Preboot                 6.8 GB     disk1s5
+
+/dev/disk2 (internal, physical):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:                                                   *8.4 MB     disk2
+
+[diskutil rc=0]
+--- hdiutil info ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+framework       : 628.100.8
+driver          : 628.40.2
+[hdiutil rc=0]

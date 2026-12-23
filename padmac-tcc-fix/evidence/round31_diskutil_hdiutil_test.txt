@@ -1,0 +1,18 @@
+﻿=== ROUND31 DISKUTIL / HDITUIL TEST ===
+--- diskutil list rc ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+diskutil_list_rc=0
+--- diskutil info disk0 ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+rc=0
+--- hdiutil create ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+hdiutil: create failed - 设备未配置
+hdiutil_create_rc=1
+ls: /private/tmp/cua13_r31_hdiutil_test.dmg: No such file or directory
+hdiutil: imageinfo failed - 设备未配置
+imageinfo_rc=0
+[script rc=0]

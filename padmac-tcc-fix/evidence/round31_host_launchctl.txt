@@ -1,0 +1,69 @@
+﻿=== HOST LAUNCHCTL MATCH ===
+boot:
+{ sec = 1796902013, usec = 935002 } Thu Dec 10 19:26:53 2026
+/var/jb/usr/bin/launchctl
+16722	0	com.macwsguide.watchdog
+18817	0	com.macwsguide.pboard
+20827	0	com.macwsguide.safebrowsing
+18546	0	com.macwsguide.macos-diskarbitrationd
+18878	0	com.macwsguide.geod
+18856	0	com.macwsguide.macos-locationd
+22413	0	com.apple.securityd
+22363	0	com.macwsguide.alloc
+18260	0	com.macwsguide.quicklook-thumbnails
+-	0	com.macwsguide.trustd.agent
+18219	0	com.macwsguide.audio-output
+18998	0	com.macwsguide.hiservices
+18277	0	com.macwsguide.coreservicesd
+18238	0	com.macwsguide.lsd
+22350	0	com.macwsguide.keychain
+18308	0	com.macwsguide.trustd
+37110	-6	com.macwsguide.securityd
+18892	0	com.macwsguide.finder-desktop
+18899	0	com.macwsguide.controlcenter
+18846	0	com.macwsguide.locationbridge
+22343	0	com.macwsguide.hostd
+18137	0	com.macwsguide.cfprefsd-agent
+18234	0	com.macwsguide.lsd-system
+18269	0	com.macwsguide.quicklook-satellite
+18851	0	com.macwsguide.pbs
+31757	0	UIKitApplication:com.macwsguide.app.Visual-Studio-Code[46f7][rb-legacy]
+18979	0	UIKitApplication:com.macwsguide.osxvnc
+27226	0	UIKitApplication:com.macwsguide.host[8b0f][rb-legacy]
+18630	0	com.macwsguide.filecoordination
+18475	0	com.macwsguide.authd
+18249	0	com.macwsguide.iconservicesd
+-	0	com.macwsguide.extensionkit
+-	0	com.macwsguide.quicklookd
+-	0	com.apple.speechmodeltrainingd
+-	0	com.macwsguide.desktopserviceshelper
+18958	0	com.macwsguide.dock
+18254	0	com.macwsguide.pluginkit-pkd
+18135	0	com.macwsguide.cfprefsd-daemon
+18942	0	com.macwsguide.viewbridge
+18844	0	UIKitApplication:com.macwsguide.interop
+18897	0	com.macwsguide.systemuiserver
+18650	0	UIKitApplication:com.macwsguide.windowserver
+18139	0	com.macwsguide.cfprefsd-mobile-agent
+18634	0	UIKitApplication:com.macwsguide.input
+22456	0	com.apple.corespeechd
+18855	0	com.macwsguide.corelocationagent
+23274	-6	com.macwsguide.iconservicesagent
+-	0	com.apple.diskarbitrationd
+18814	0	UIKitApplication:com.macwsguide.display
+18274	0	com.macwsguide.csnameddatad
+--- host launchd plists ---
+-rw-r--r--  1 root wheel  601 Dec 16 00:22 com.macwsguide.macos-diskarbitrationd.plist
+-rw-r--r--  1 root wheel  586 Dec 16 00:22 com.macwsguide.securityd.plist
+--- logs tail ---
+### /var/jb/var/mobile/macos-diskarbitrationd.err
+[launchdchrootexec] target=/usr/libexec/diskarbitrationd arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-diskarbitrationd
+udf.util: open /dev/rdisk2 failed, Operation not permitted
+error: container /dev/rdisk1 is mounted with write access; please re-run with -l.
+error: container /dev/rdisk1 is mounted with write access; please re-run with -l.
+error: container /dev/rdisk1 is mounted with write access; please re-run with -l.
+error: container /dev/rdisk1 is mounted with write access; please re-run with -l.
+error: container /dev/rdisk1 is mounted with write access; please re-run with -l.
+### /var/jb/var/mobile/macos-diskarbitrationd.out
+** QUICKCHECK ONLY; FILESYSTEM CLEAN

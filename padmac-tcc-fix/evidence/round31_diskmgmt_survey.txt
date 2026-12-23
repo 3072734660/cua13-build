@@ -1,0 +1,28 @@
+﻿=== ROUND31 DISKMANAGEMENT SURVEY ===
+--- host launchctl disk labels ---
+18546	0	com.macwsguide.macos-diskarbitrationd
+-	0	com.apple.diskimagesiod
+-	0	com.apple.diskimagesiod.ram
+-	0	com.apple.diskarbitrationd
+--- host processes disk ---
+18546 /usr/libexec/diskarbitrationd
+--- gui-launchd disk entries ---
+--- host mobile logs disk ---
+-rw-r--r--  1 root   mobile      633 Dec 23 19:15 macos-diskarbitrationd.err
+-rw-r--r--  1 root   mobile       37 Dec 23 19:15 macos-diskarbitrationd.out
+--- host filesystem plists ---
+-rw-r--r-- 1 root wheel  494 May 13  2023 /var/mnt/rootfs/System/Library/LaunchDaemons/com.apple.diskmanagementd.plist
+-rw-r--r-- 1 root wheel 2109 May 13  2023 /var/mnt/rootfs/System/Library/LaunchDaemons/com.apple.diskmanagementstartup.plist
+drwxr-xr-x 5 root wheel 160 May 13  2023 /var/mnt/rootfs/System/Library/PrivateFrameworks/DiskManagement.framework
+总计 0
+drwxr-xr-x 8 root wheel 256 May 13  2023 Contents
+--- chroot diskmanagement probe ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/usr/sbin/diskutil
+/usr/bin/hdiutil
+---
+18546 /usr/libexec/diskarbitrationd
+---
+-rwxr-xr-x  1 root  wheel   423600 Dec 10 20:49 /usr/libexec/diskarbitrationd
+-rwxr-xr-x  1 root  wheel  4583968 Dec 10 20:56 /usr/libexec/diskmanagementd

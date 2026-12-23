@@ -1,0 +1,146 @@
+{"app_name":"diskmanagementd","timestamp":"2026-12-23 22:53:14.00 +0800","app_version":"","slice_uuid":"d0b4fd5e-91d3-38d7-ae31-99dd6973e05f","build_version":"","platform":1,"share_with_app_devs":0,"is_first_party":1,"bug_type":"309","os_version":"iPhone OS 16.3.1 (20D67)","roots_installed":0,"incident_id":"084E184D-D2AC-4A45-9FE5-C93681B174AE","name":"diskmanagementd"}
+{
+  "uptime" : 670000,
+  "procRole" : "Unspecified",
+  "version" : 2,
+  "userID" : 0,
+  "deployVersion" : 210,
+  "modelCode" : "iPad13,5",
+  "coalitionID" : 27227,
+  "osVersion" : {
+    "isEmbedded" : true,
+    "train" : "iPhone OS 16.3.1",
+    "releaseType" : "User",
+    "build" : "20D67"
+  },
+  "captureTime" : "2026-12-23 22:53:11.9400 +0800",
+  "incident" : "084E184D-D2AC-4A45-9FE5-C93681B174AE",
+  "pid" : 32721,
+  "cpuType" : "ARM-64",
+  "roots_installed" : 0,
+  "bug_type" : "309",
+  "procLaunch" : "2026-12-23 22:53:06.1146 +0800",
+  "procStartAbsTime" : 16088269869053,
+  "procExitAbsTime" : 16088409669847,
+  "procName" : "diskmanagementd",
+  "procPath" : "\/usr\/libexec\/diskmanagementd",
+  "parentProc" : "launchd",
+  "parentPid" : 1,
+  "coalitionName" : "com.macwsguide.macos-diskmanagementd",
+  "crashReporterKey" : "6a555109887ebf228b3712952c688938eee973a6",
+  "wasUnlockedSinceBoot" : 1,
+  "isLocked" : 0,
+  "exception" : {"codes":"0x0000000000000001, 0x00000001855819e0","rawCodes":[1,6532110816],"type":"EXC_BREAKPOINT","signal":"SIGTRAP"},
+  "termination" : {"flags":0,"code":5,"namespace":"SIGNAL","indicator":"Trace\/BPT trap: 5","byProc":"exc handler","byPid":32721},
+  "os_fault" : {"process":"diskmanagementd"},
+  "faultingThread" : 2,
+  "threads" : [{"id":10878943,"queue":"com.apple.main-thread","frames":[{"imageOffset":3860,"symbol":"mach_msg2_trap","symbolLocation":8,"imageIndex":0},{"imageOffset":78400,"symbol":"mach_msg2_internal","symbolLocation":80,"imageIndex":0},{"imageOffset":39800,"symbol":"mach_msg_overwrite","symbolLocation":604,"imageIndex":0},{"imageOffset":4752,"symbol":"mach_msg","symbolLocation":24,"imageIndex":0},{"imageOffset":76188,"symbol":"mach_msg_new","symbolLocation":872,"imageIndex":1},{"imageOffset":522212,"symbol":"__CFRunLoopServiceMachPort","symbolLocation":160,"imageIndex":2},{"imageOffset":516292,"symbol":"__CFRunLoopRun","symbolLocation":1208,"imageIndex":2},{"imageOffset":513208,"symbol":"CFRunLoopRunSpecific","symbolLocation":612,"imageIndex":2},{"imageOffset":1058172,"symbol":"CFRunLoopRun","symbolLocation":64,"imageIndex":2},{"imageOffset":22964,"imageIndex":3},{"imageOffset":24360,"symbol":"start","symbolLocation":2236,"imageIndex":4}]},{"id":10878953,"frames":[{"imageOffset":7564,"symbol":"start_wqthread","symbolLocation":0,"imageIndex":5}]},{"triggered":true,"id":10879104,"threadState":{"x":[{"value":8101641784},{"value":4341565600},{"value":5165346016},{"value":52},{"value":74},{"value":32},{"value":0},{"value":0},{"value":36028797018963960},{"value":0},{"value":1992},{"value":8058504664,"symbolLocation":0,"symbol":"__CFConstantStringClassReference"},{"value":4},{"value":51},{"value":5165285376},{"value":2147483648},{"value":9007207313245656,"symbolLocation":9007199254740992,"symbol":"__CFConstantStringClassReference"},{"value":8058504664,"symbolLocation":0,"symbol":"__CFConstantStringClassReference"},{"value":0},{"value":4341565600},{"value":8101641784},{"value":8101641784},{"value":7},{"value":0},{"value":14607},{"value":4294897488},{"value":6132653832},{"value":9731},{"value":5186274352}],"flavor":"ARM_THREAD_STATE64","lr":{"value":3775142391984350324},"cpsr":{"value":536875008},"fp":{"value":6132648064},"sp":{"value":6132648048},"esr":{"value":4060136562,"description":"(Breakpoint) pointer authentication trap DA"},"pc":{"value":6532110816,"matchesCrashFrame":1},"far":{"value":7981310840}},"frames":[{"imageOffset":43488,"symbol":"CFEqual","symbolLocation":764,"imageIndex":2},{"imageOffset":435316,"symbol":"MacWSIORegistryEntrySearchCFProperty","symbolLocation":112,"imageIndex":1},{"imageOffset":435316,"symbol":"MacWSIORegistryEntrySearchCFProperty","symbolLocation":112,"imageIndex":1},{"imageOffset":9440,"symbol":"MKMediaCreateWithPath","symbolLocation":444,"imageIndex":6},{"imageOffset":374216,"imageIndex":3},{"imageOffset":414412,"imageIndex":3},{"imageOffset":1055664,"imageIndex":3},{"imageOffset":1075864,"imageIndex":3},{"imageOffset":30128,"imageIndex":3},{"imageOffset":717396,"symbol":"__CFMachPortPerform","symbolLocation":248,"imageIndex":2},{"imageOffset":523212,"symbol":"__CFRUNLOOP_IS_CALLING_OUT_TO_A_SOURCE1_PERFORM_FUNCTION__","symbolLocation":60,"imageIndex":2},{"imageOffset":522988,"symbol":"__CFRunLoopDoSource1","symbolLocation":520,"imageIndex":2},{"imageOffset":517324,"symbol":"__CFRunLoopRun","symbolLocation":2240,"imageIndex":2},{"imageOffset":513208,"symbol":"CFRunLoopRunSpecific","symbolLocation":612,"imageIndex":2},{"imageOffset":1058172,"symbol":"CFRunLoopRun","symbolLocation":64,"imageIndex":2},{"imageOffset":40072,"imageIndex":3},{"imageOffset":353612,"symbol":"__NSThread__start__","symbolLocation":716,"imageIndex":7},{"imageOffset":28584,"symbol":"_pthread_start","symbolLocation":148,"imageIndex":5},{"imageOffset":7584,"symbol":"thread_start","symbolLocation":8,"imageIndex":5}]},{"id":10879105,"frames":[{"imageOffset":7564,"symbol":"start_wqthread","symbolLocation":0,"imageIndex":5}]}],
+  "usedImages" : [
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6531411968,
+    "size" : 237544,
+    "uuid" : "42f503e2-9273-360a-a086-c1b19bbd3962",
+    "path" : "\/usr\/lib\/system\/libsystem_kernel.dylib",
+    "name" : "libsystem_kernel.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 4340596736,
+    "size" : 950272,
+    "uuid" : "231c33c5-ef44-3512-ab33-86e72f82da31",
+    "path" : "\/usr\/local\/lib\/libmachook.dylib",
+    "name" : "libmachook.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6532067328,
+    "size" : 5087232,
+    "uuid" : "203e4401-8c2e-3157-a24b-92f52551d43e",
+    "path" : "\/System\/Library\/Frameworks\/CoreFoundation.framework\/Versions\/A\/CoreFoundation",
+    "name" : "CoreFoundation"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 4334780416,
+    "size" : 1753088,
+    "uuid" : "d0b4fd5e-91d3-38d7-ae31-99dd6973e05f",
+    "path" : "\/usr\/libexec\/diskmanagementd",
+    "name" : "diskmanagementd"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6528147456,
+    "size" : 582996,
+    "uuid" : "bd993f39-c902-37d6-8bd8-6d827c7f121e",
+    "path" : "\/usr\/lib\/dyld",
+    "name" : "dyld"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6531649536,
+    "size" : 53248,
+    "uuid" : "46d35233-a051-3f4f-bba4-ba56dddc4d1a",
+    "path" : "\/usr\/lib\/system\/libsystem_pthread.dylib",
+    "name" : "libsystem_pthread.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6861066240,
+    "size" : 212980,
+    "uuid" : "0da4e80c-9330-3431-ba43-7cfe4e6f4e3a",
+    "path" : "\/System\/Library\/PrivateFrameworks\/MediaKit.framework\/Versions\/A\/MediaKit",
+    "name" : "MediaKit"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6548426752,
+    "size" : 10248192,
+    "uuid" : "d5337cc6-a075-3ca0-b5bf-b49da8878337",
+    "path" : "\/System\/Library\/Frameworks\/Foundation.framework\/Versions\/C\/Foundation",
+    "name" : "Foundation"
+  }
+],
+  "vmSummary" : "ReadOnly portion of Libraries: Total=804.2M resident=0K(0%) swapped_out_or_unallocated=804.2M(100%)\nWritable regions: Total=283.0M written=0K(0%) resident=0K(0%) swapped_out=0K(0%) unallocated=283.0M(100%)\n\n                                VIRTUAL   REGION \nREGION TYPE                        SIZE    COUNT (non-coalesced) \n===========                     =======  ======= \nActivity Tracing                   256K        1 \nDispatch continuations            64.0M        1 \nKernel Alloc Once                   32K        1 \nMALLOC                           173.1M       17 \nMALLOC guard page                   96K        6 \nMach message                       512K       32 \nSTACK GUARD                         64K        4 \nStack                             2640K        4 \nVM_ALLOCATE                        256K       16 \n__AUTH                             3360        1 \n__AUTH_CONST                         5K        3 \n__DATA                            42.3M        6 \n__DATA_CONST                        54K        5 \n__DATA_DIRTY                        14K        3 \n__LINKEDIT                       802.5M        3 \n__TEXT                            1664K        8 \ndyld private memory                272K        2 \nmapped file                       2208K        5 \nshared memory                       32K        2 \n===========                     =======  ======= \nTOTAL                              1.1G      120 \n",
+  "legacyInfo" : {
+  "threadTriggered" : {
+
+  }
+},
+  "trialInfo" : {
+  "rollouts" : [
+    {
+      "rolloutId" : "616061f15c43822edc9b3b70",
+      "factorPackIds" : {
+
+      },
+      "deploymentId" : 250000035
+    },
+    {
+      "rolloutId" : "610d52e1fc54bc3389840408",
+      "factorPackIds" : {
+        "SIRI_UNDERSTANDING_ATTENTION_ASSETS" : "63dc7341da7f61285b063e1b",
+        "SIRI_UNDERSTANDING_ASR_ASSISTANT" : "6489075a6da52c5116eebf07",
+        "SIRI_UNDERSTANDING_NL" : "6373e6f80509d9519e750bef",
+        "SIRI_EXPERIENCE_CAM" : "636bbe27bce21e387fd20633",
+        "SIRI_UNDERSTANDING_MORPHUN" : "62ec7220c682040ba94e6a20"
+      },
+      "deploymentId" : 250000718
+    }
+  ],
+  "experiments" : [
+
+  ]
+},
+  "reportNotes" : [
+  "dyld_process_snapshot_create_for_process failed with 5"
+]
+}

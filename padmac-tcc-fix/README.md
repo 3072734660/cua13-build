@@ -58,6 +58,14 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   `/var/jb/usr/macOS/bin/run_bash.sh.pre-pathfix-20261223`; with the default invocation restored:
   `sudo -n id -u` → 0, `git 2.39.2`, `xcrun`, and `open -a Calculator` → rc 0 (Calculator appeared).
   See [docs/RUN_BASH_PATH_FIX_20261223.md](docs/RUN_BASH_PATH_FIX_20261223.md).
+- **`diskmanagementd` partial: `diskutil list` returns data, but daemon then SIGTRAPs.**
+  Added a launchdchrootexec job (`com.macwsguide.macos-diskmanagementd`, Mach service
+  `com.apple.diskmanagementd`) after the baseline `diskutil list` failed with
+  "Could not start up a DiskManagement session". `diskutil list` now returns rc 0, but
+  diskmanagementd crashes after the reply in a `CFEqual` → libmachook
+  `MacWSIORegistryEntrySearchCFProperty` → `MediaKit MKMediaCreateWithPath` stack; `hdiutil create`
+  still fails with "设备未配置". Not a completed diskutil/hdiutil fix. See
+  [docs/DISKMANAGEMENTD_PARTIAL_20261223.md](docs/DISKMANAGEMENTD_PARTIAL_20261223.md).
 
 ## What was needed for TCC
 
@@ -94,10 +102,12 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [scripts/test_cua13_getcaps.py](scripts/test_cua13_getcaps.py), [scripts/start_cua13_server.py](scripts/start_cua13_server.py) | helpers used by the test |
 | [scripts/files_mapping/](scripts/files_mapping) | original `macws_shared_folders.sh`, `build_padmac_script.py`, final `macws_shared_folders.padmac.sh` (padmac rename + six mirrors + reverse upload) |
 | [scripts/run_bash/](scripts/run_bash) | `run_bash.sh` before/after PATH fix (`before-pathfix-20261223` / `after-pathfix-20261223`) |
+| [scripts/diskmanagementd/](scripts/diskmanagementd) | partial macOS `diskmanagementd` wrapper plist |
 | [docs/3D_WORKSPACE_AMFI_FIX_20261223.md](docs/3D_WORKSPACE_AMFI_FIX_20261223.md) | AMFI 0x20 fix for the 3d workspace's five apps |
 | [docs/FILES_MAPPING_PADMAC_FIX_20261223.md](docs/FILES_MAPPING_PADMAC_FIX_20261223.md) | Files ⇄ Desktop mapping, padmac rename, reverse folder upload |
 | [docs/ORCASLICER_CONFIG_WIZARD_FIX_20261223.md](docs/ORCASLICER_CONFIG_WIZARD_FIX_20261223.md) | blank/uncloseable OrcaSlicer configuration wizard |
 | [docs/RUN_BASH_PATH_FIX_20261223.md](docs/RUN_BASH_PATH_FIX_20261223.md) | default `run_bash.sh` PATH missing `/usr/local/bin` (sudo/git/open) |
+| [docs/DISKMANAGEMENTD_PARTIAL_20261223.md](docs/DISKMANAGEMENTD_PARTIAL_20261223.md) | partial `diskutil list` recovery; daemon SIGTRAP and hdiutil gap remain |
 
 ## Caveats
 

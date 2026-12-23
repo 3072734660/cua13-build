@@ -1,0 +1,90 @@
+﻿=== DISKMANAGEMENTD HEALTH ===
+18546	0	com.macwsguide.macos-diskarbitrationd
+32938	-5	com.macwsguide.macos-diskmanagementd
+32665	0	com.apple.diskarbitrationd
+--- launchctl print ---
+Warning: Please switch to user/foreground/com.macwsguide.macos-diskmanagementd service identifier
+user/501/com.macwsguide.macos-diskmanagementd = {
+	active count = 2
+	path = /private/preboot/33BD8D54127CB9B0FFF331B6F8EB7E3FAA750C6A6C1D09628DE3948BBD81EFF74F51C6A70430CD06E276E4A85E73CB54/dopamine-CgBejT/procursus/usr/macOS/LaunchDaemons/com.macwsguide.diskmanagementd.plist
+	type = LaunchDaemon
+	state = running
+
+	program = /var/jb/usr/macOS/bin/launchdchrootexec
+	arguments = {
+		/var/jb/usr/macOS/bin/launchdchrootexec
+		0
+		0
+		/var/mnt/rootfs
+		/usr/libexec/diskmanagementd
+	}
+
+	stdout path = /var/jb/var/mobile/macos-diskmanagementd.out
+	stderr path = /var/jb/var/mobile/macos-diskmanagementd.err
+	default environment = {
+		PATH => /usr/bin:/bin:/usr/sbin:/sbin
+	}
+
+	environment = {
+		__CFPREFERENCES_AVOID_DAEMON => 1
+		__CF_USER_TEXT_ENCODING => 0x0:0:0
+		XPC_SERVICE_NAME => com.macwsguide.macos-diskmanagementd
+	}
+
+	domain = user/501
+	minimum runtime = 10
+	base minimum runtime = 10
+	exit timeout = 3
+	runs = 4
+	successive crashes = 3
+	pid = 32938
+	immediate reason = inefficient
+	forks = 0
+	execs = 2
+	initialized = 1
+	trampolined = 1
+	started suspended = 0
+	proxy started suspended = 0
+	uses proxy = 1
+	last terminating signal = Trace/BPT trap: 5
+
+	endpoints = {
+		"com.apple.diskmanagementd" = {
+			port = 0xbc887
+			active = 1
+			managed = 1
+			reset = 0
+			hide = 0
+			watching = 0
+		}
+	}
+
+	spawn type = adaptive (6)
+	jetsam priority = 40
+	jetsam memory limit (active, soft) = 6 MB
+	jetsam memory limit (inactive, hard) = 6 MB
+	jetsamproperties category = daemon
+	submitted job. ignore execute allowed
+	jetsam thread limit = 32
+	jetsam soft port limit = 32768
+	jetsam hard port limit = 65536
+	cpumon = default
+	probabilistic guard malloc policy = {
+		activation rate = 1/1000
+		sample rate = 1/0
+	}
+
+	properties = keepalive | runatload | supports transactions | inferred program | exponential throttling | needs proxy
+}
+--- ps ---
+32938 /usr/libexec/diskmanagementd
+--- crash logs candidates ---
+/var/jb/var/mobile/macos-diskmanagementd.out
+/var/jb/var/mobile/macos-diskmanagementd.err
+/private/var/mobile/com.macwsguide.diskmanagementd.plist
+/private/var/mobile/Library/Logs/CrashReporter/diskmanagementd-2026-12-23-225300.ips
+/private/var/mobile/Library/Logs/CrashReporter/diskmanagementd-2026-12-23-225314.ips
+/private/var/mobile/Library/Logs/CrashReporter/diskmanagementd-2026-12-23-225340.ips
+--- host log show hdiutil/diskmanagementd ---
+sudo: log: command not found
+[health rc=0]

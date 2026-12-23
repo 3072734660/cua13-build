@@ -1,0 +1,18 @@
+﻿=== RELOAD DISKMANAGEMENTD (POSIXSpawnType) ===
+32938	-5	com.macwsguide.macos-diskmanagementd
+load_rc=0
+33245	0	com.macwsguide.macos-diskmanagementd
+--- after diskutil list ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+diskutil_list_rc=0
+--- job after list ---
+-	-5	com.macwsguide.macos-diskmanagementd
+	state = spawn scheduled
+	runs = 1
+	successive crashes = 1
+	last terminating signal = Trace/BPT trap: 5
+--- latest crash ---
+/private/var/mobile/Library/Logs/CrashReporter/diskmanagementd-2026-12-23-225340.ips
+/private/var/mobile/Library/Logs/CrashReporter/diskmanagementd-2026-12-23-225314.ips
+/private/var/mobile/Library/Logs/CrashReporter/diskmanagementd-2026-12-23-225300.ips

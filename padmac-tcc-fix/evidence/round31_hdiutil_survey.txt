@@ -1,0 +1,82 @@
+﻿=== ROUND31 HDITUIL SURVEY ===
+--- host launchctl disk* ---
+18546	0	com.macwsguide.macos-diskarbitrationd
+32817	-5	com.macwsguide.macos-diskmanagementd
+-	0	com.apple.diskimagesiod
+-	0	com.apple.diskimagesiod.ram
+32665	0	com.apple.diskarbitrationd
+--- host ps disk* ---
+18546 /usr/libexec/diskarbitrationd
+22359 /System/Library/PrivateFrameworks/IMCore.framework/imagent.app/imagent
+27304 com.apple.photos.ImageConversionService
+32665 /usr/libexec/diskarbitrationd
+32817 /usr/libexec/diskmanagementd
+--- rootfs disk* plists and executables ---
+com.apple.diskarbitrationd.plist
+com.apple.diskimagesiod.plist
+com.apple.diskimagesiod.ram.plist
+com.apple.diskimagesiod.spb.plist
+com.apple.diskmanagementd.plist
+com.apple.diskmanagementstartup.plist
+com.apple.startupdiskhelper.plist
+com.apple.DiskArbitrationAgent.plist
+com.apple.diskspaced.plist
+com.apple.imagent.plist
+com.apple.security.DiskUnmountWatcher.plist
+attach_automation_image
+create_automation_image_overlay
+diskarbitrationd
+diskimagesiod
+diskmanagementd
+diskmanagementstartup
+netbootdisk
+startupdiskhelper
+--- chroot diskutil info variants ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/bin/bash: line 1: 32922 Trace/BPT trap: 5       diskutil info disk0
+info_disk0_rc=133
+info_dev_rc=0
+/dev/disk0 (internal, physical):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      GUID_partition_scheme                        *1.0 TB     disk0
+   1:                 Apple_APFS Container disk1         1.0 TB     disk0s1
+list_disk0_rc=0
+--- hdiutil help snippets ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+hdiutil create: create a disk image image
+Usage:	hdiutil create <sizespec> <imagepath>
+	Size specifiers:
+	    -size < ?? | ??b | ??k | ??m | ??g | ??t | ??p | ??e >
+	    -sectors <count>
+	    -megabytes <count>
+
+	Image options:
+	    -library <MKDrivers>
+	    -layout <layout>			[GPTSPUD or per -fs]
+		MBRSPUD - 单个分区 - 主引导记录分区图
+		SPUD - 单个分区 - Apple分区图
+		UNIVERSAL CD - CD/DVD
+		NONE - 无分区图
+		GPTSPUD - 单个分区 - GUID分区图
+		SPCD - 单个分区 - CD/DVD
+		UNIVERSAL HD - 硬盘
+		ISOCD - 单个分区 - 带ISO数据的CD/DVD
+	    -partitionType <partitionType>	[per -fs]
+	    -align <sector alignment>		[8 sectors]
+	    -ov
+
+	Filesystem options:
+	    -fs <filesystem>
+		UDF - Universal Disk Format (UDF)
+		MS-DOS FAT12 - MS-DOS (FAT12)
+		MS-DOS - MS-DOS (FAT)
+		MS-DOS FAT16 - MS-DOS (FAT16)
+		MS-DOS FAT32 - MS-DOS (FAT32)
+		HFS+ - Mac OS Extended
+--- log show after hdiutil attempt ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+Timestamp               Ty Process[PID:TID]
+[survey rc=0]

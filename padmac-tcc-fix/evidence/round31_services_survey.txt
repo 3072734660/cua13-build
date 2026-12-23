@@ -1,0 +1,94 @@
+﻿=== ROUND31 SERVICES SURVEY ===
+{ sec = 1796902013, usec = 935002 } Thu Dec 10 19:26:53 2026
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+--- launchd plist names ---
+[/System/Library/LaunchDaemons]
+com.apple.NetworkLinkConditioner.plist
+com.apple.NetworkSharing.plist
+com.apple.audio.coreaudiod.plist
+com.apple.cfnetwork.cfnetworkagent.plist
+com.apple.diagnosticextensions.osx.spotlight.helper.plist
+com.apple.diskarbitrationd.plist
+com.apple.diskmanagementd.plist
+com.apple.diskmanagementstartup.plist
+com.apple.endpointsecurity.endpointsecurityd.plist
+com.apple.metadata.mds.index.plist
+com.apple.metadata.mds.plist
+com.apple.metadata.mds.scan.plist
+com.apple.metadata.mds.spindump.plist
+com.apple.msrpc.mdssvc.plist
+com.apple.opendirectoryd.plist
+com.apple.securityd.plist
+com.apple.securityd_service.plist
+[/Library/LaunchDaemons]
+[/System/Library/LaunchAgents]
+com.apple.DiskArbitrationAgent.plist
+com.apple.Spotlight.plist
+com.apple.cfnetwork.AuthBrokerAgent.plist
+com.apple.corespeechd.plist
+com.apple.corespotlightd.plist
+com.apple.corespotlightservice.plist
+com.apple.networkserviceproxy-osx.plist
+com.apple.speech.speechdatainstallerd.plist
+com.apple.speech.speechsynthesisd.arm64.plist
+com.apple.speech.speechsynthesisd.x86_64.plist
+com.apple.speech.synthesisserver.plist
+com.apple.spotlightknowledged.plist
+[/Library/LaunchAgents]
+--- launchctl matching labels ---
+--- print selected labels ---
+### com.apple.metadata.mds
+Bad request.
+Could not find service "com.apple.metadata.mds" in domain for system
+### com.apple.metadata.mds.index
+Bad request.
+Could not find service "com.apple.metadata.mds.index" in domain for system
+### com.apple.metadata.mds.scan
+Bad request.
+Could not find service "com.apple.metadata.mds.scan" in domain for system
+### com.apple.metadata.mds.stores
+Bad request.
+Could not find service "com.apple.metadata.mds.stores" in domain for system
+### com.apple.metadata.mdwrite
+Bad request.
+Could not find service "com.apple.metadata.mdwrite" in domain for system
+### com.apple.opendirectoryd
+Bad request.
+Could not find service "com.apple.opendirectoryd" in domain for system
+### com.apple.DiskArbitrationd
+Bad request.
+Could not find service "com.apple.DiskArbitrationd" in domain for system
+### com.apple.diskarbitrationd
+Bad request.
+Could not find service "com.apple.diskarbitrationd" in domain for system
+### com.macwsguide.macos-diskarbitrationd
+Bad request.
+Could not find service "com.macwsguide.macos-diskarbitrationd" in domain for system
+### com.apple.securityd
+Bad request.
+Could not find service "com.apple.securityd" in domain for system
+### com.macwsguide.securityd
+Bad request.
+Could not find service "com.macwsguide.securityd" in domain for system
+### com.apple.speech.speechsynthesisd
+Bad request.
+Could not find service "com.apple.speech.speechsynthesisd" in domain for system
+--- relevant files ---
+ls: /library/preferences/SystemConfiguration: No such file or directory
+drwxr-xr-x  3 root  admin  96 May 13  2023 /Library/Preferences/SystemConfiguration
+total 8
+drwxr-xr-x   3 root  admin   96 May 13  2023 .
+drwxr-xr-x  14 root  wheel  448 Dec 23 19:15 ..
+-rw-r--r--   1 root  admin  232 May 13  2023 com.apple.Boot.plist
+drwxr-xr-x  3 root  wheel    96 May 13  2023 /System/Library/CoreServices/Spotlight.app
+drwxr-xr-x  6 root  wheel   192 May 13  2023 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework
+-rw-r--r--  1 root  wheel  1570 May 13  2023 /System/Library/LaunchDaemons/com.apple.metadata.mds.plist
+--- say quick ---
+Albert              en_US    # I have a frog in my throat. No, I mean a real frog!
+Alice               it_IT    # Salve, mi chiamo Alice e sono una voce italiana.
+Alva                sv_SE    # Hej, jag heter Alva. Jag är en svensk röst.
+Amelie              fr_CA    # Bonjour, je m'appelle Amélie. Ma voix est en français canadien.
+Amira               ms_MY    # Helo, nama saya Amira. Saya bercakap Bahasa Melayu.
+say_list_rc=0
+[survey rc=0]
