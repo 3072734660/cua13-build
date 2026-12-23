@@ -106,6 +106,12 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   After: listallhardwareports, network service list, getinfo Wi-Fi and diskutil list/info all
   rc 0; detectnewhardware eventually wrote four services; hdiutil create still fails. See
   [docs/LIBCMACHOOK_CFSTR_FIX_20261223.md](docs/LIBCMACHOOK_CFSTR_FIX_20261223.md).
+- **Post-fix regression (round 26).** Re-ran the full probe after the libmachook rebuild:
+  Perl/Ruby, osascript 1+1/Finder, networksetup getinfo, diskutil/diskutil info remain good.
+  Keychain add still hangs (orphan cleaned, new SIGABRT report); hdiutil create still
+  "设备未配置"; dscl 70, Spotlight unknown state, system_profiler empty, say timeout,
+  System Events -10810. See
+  [docs/POST_CFSTR_FIX_REGRESSION_20261223.md](docs/POST_CFSTR_FIX_REGRESSION_20261223.md).
 - **Keychain write still hangs and aborts securityd.** Default/list keychains read normally, but
   `security add-generic-password` blocks (an orphan security client was left behind until killed
   by PID) and two securityd crashes show main-thread SIGABRT through `_dispatch_once_callout`.
@@ -166,6 +172,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/NETWORKSETUP_PARTIAL_20261223.md](docs/NETWORKSETUP_PARTIAL_20261223.md) | minimal preferences; networksetup partial; shared libmachook CFEqual PAC trap |
 | [docs/CFEQUAL_CRASH_DISASM_20261223.md](docs/CFEQUAL_CRASH_DISASM_20261223.md) | round-23 instruction-level follow-up on the CFEqual PAC trap |
 | [docs/LIBCMACHOOK_CFSTR_FIX_20261223.md](docs/LIBCMACHOOK_CFSTR_FIX_20261223.md) | round-25 CFSTR/CFEqual PAC trap fix and rebuilt libmachook; networksetup/diskutil recovery |
+| [docs/POST_CFSTR_FIX_REGRESSION_20261223.md](docs/POST_CFSTR_FIX_REGRESSION_20261223.md) | round-26 post-fix full compatibility regression and remaining failures |
 | [docs/KEYCHAIN_WRITE_HANG_20261223.md](docs/KEYCHAIN_WRITE_HANG_20261223.md) | Keychain write hang, orphan cleanup and securityd SIGABRT crashes |
 
 ## Caveats

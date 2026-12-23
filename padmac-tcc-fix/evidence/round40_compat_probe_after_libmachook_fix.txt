@@ -1,0 +1,174 @@
+﻿=== HOST ===
+Thu Dec 24 00:23:55 CST 2026
+uid=501(mobile) gid=501(mobile) 组=501(mobile)
+{ sec = 1796902013, usec = 935002 } Thu Dec 10 19:26:53 2026
+/var/jb/usr/bin/timeout
+-rwxr-xr-x 1 root wheel 131632 Jun  2  2024 /var/jb/usr/bin/timeout
+10297 /System/Library/CoreServices/iconservicesagent
+18650 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+18958 /System/Library/CoreServices/Dock.app/Contents/MacOS/Dock
+22413 /usr/libexec/securityd
+34055 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Support/mds
+34268 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+60197 /System/Library/CoreServices/SystemUIServer.app/Contents/MacOS/SystemUIServer
+60321 /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder
+60728 /System/Library/CoreServices/iconservicesagent
+62213 /usr/sbin/securityd
+=== INSIDE ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+Darwin my-wjh-ipadpro 22.3.0 Darwin Kernel Version 22.3.0: Wed Jan  4 21:25:19 PST 2023; root:xnu-8792.82.2~1/RELEASE_ARM64_T8103 iPad13,5
+uid=0(root) gid=0(wheel) groups=0(wheel),1(daemon),2(kmem),3(sys),4(tty),5(operator),8(procview),9(procmod),20(staff),29(certusers),80(admin)
+HOME=/private/var/root LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8
+UTF-8
+/usr/local/bin/perl
+/usr/local/bin/ruby
+/usr/bin/osascript
+/usr/bin/security
+/usr/bin/mdutil
+/usr/sbin/diskutil
+/usr/bin/hdiutil
+/usr/sbin/networksetup
+/usr/bin/dscl
+/usr/bin/say
+/usr/sbin/system_profiler
+/usr/bin/afplay
+/usr/bin/xcrun
+/usr/local/bin/git
+[identity rc=0]
+=== perl ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+
+This is perl 5, version 34, subversion 3 (v5.34.3) built for darwin-thread-multi-2level
+
+Copyright 1987-2023, Larry Wall
+
+Perl may be copied only under the terms of either the Artistic License or the
+GNU General Public License, which may be found in the Perl 5 source kit.
+
+Complete documentation for Perl, including FAQ lists, should be found on
+this system using "man perl" or "perldoc perl".  If you have access to the
+Internet, point your browser at http://www.perl.org/, the Perl Home Page.
+
+[perl rc=0]
+=== ruby ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+ruby 3.3.14 (2026-11-19 revision f4c37f481b) [arm64-darwin22]
+[ruby rc=0]
+=== ruby_stringio ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+ok
+[ruby_stringio rc=0]
+=== osascript_basic ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+2
+[osascript_basic rc=0]
+=== osascript_finder ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+Finder
+[osascript_finder rc=0]
+=== osascript_sysevents ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+40:44: execution error: 发生“-10810”类型错误。 (-10810)
+[osascript_sysevents rc=1]
+=== security_default ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+    "/Users/root/Library/Keychains/login.keychain-db"
+[security_default rc=0]
+=== mdutil ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/:
+	Error: unknown indexing state.
+[mdutil rc=0]
+=== diskutil ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/dev/disk0 (internal, physical):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      GUID_partition_scheme                        *1.0 TB     disk0
+   1:                 Apple_APFS Container disk1         1.0 TB     disk0s1
+
+/dev/disk1 (synthesized):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      APFS Container Scheme -                      +1.0 TB     disk1
+                                 Physical Store disk0s1
+   1:                APFS Volume System                  4.9 GB     disk1s1
+   2:                APFS Volume Data                    251.3 GB   disk1s2
+   3:                APFS Volume xART                    10.5 MB    disk1s3
+   4:                APFS Volume Hardware                47.2 MB    disk1s4
+   5:                APFS Volume Preboot                 6.8 GB     disk1s5
+
+/dev/disk2 (internal, physical):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:                                                   *8.4 MB     disk2
+
+[diskutil rc=0]
+=== hdiutil ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+framework       : 628.100.8
+driver          : 628.40.2
+[hdiutil rc=0]
+=== networksetup ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+DHCP Configuration
+Client ID: 
+IPv6: Automatic
+IPv6 Link Local Address: fe80::1401:9f03:6d23:76e4
+Wi-Fi ID: b8:37:4a:8a:c8:c3
+[networksetup rc=0]
+=== dscl ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+Operation failed with error: eServerError
+[dscl rc=70]
+=== system_profiler ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+[system_profiler rc=0]
+=== dscacheutil ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+name: localhost
+ip_address: 127.0.0.1
+
+name: broadcasthost
+ip_address: 255.255.255.255
+
+name: localhost
+ipv6_address: ::1
+
+[dscacheutil rc=0]
+=== say ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+[say rc=124]
+=== afplay ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+[afplay rc=0]
+=== sudo ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+0
+[sudo rc=0]
+=== git ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+git version 2.39.2 (Apple Git-143)
+[git rc=0]
+=== xcrun ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/Library/Developer/CommandLineTools/usr/bin/clang
+[xcrun rc=0]
+=== DONE ===

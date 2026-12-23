@@ -1,0 +1,11 @@
+﻿=== ROUND40 HDITUIL CREATE ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+hdiutil: create failed - 设备未配置
+rc=1
+ls: /private/tmp/cua13_r40_test.dmg: No such file or directory
+--- system_profiler line counts ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+      22
+       0

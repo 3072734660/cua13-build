@@ -1,0 +1,15 @@
+﻿=== ROUND40 KEYCHAIN WRITE RETRY AFTER LIBMACHOOK FIX ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+[outer add rc=124]
+leftover add pid=67753
+--- find after (short timeout) ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+security: SecKeychainSearchCopyNext: The specified item could not be found in the keychain.
+FIND_RC=44
+[outer find rc=0]
+--- newest securityd crash ---
+/private/var/mobile/Library/Logs/CrashReporter/securityd-2026-12-24-002454.ips
+/private/var/mobile/Library/Logs/CrashReporter/securityd-2026-12-24-000749.ips
+/private/var/mobile/Library/Logs/CrashReporter/securityd-2026-12-24-000715.ips
