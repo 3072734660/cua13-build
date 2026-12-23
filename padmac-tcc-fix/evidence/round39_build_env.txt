@@ -1,0 +1,8 @@
+﻿ls: 无法访问 '/var/jb/var/mobile/MacWSBootingGuide': No such file or directory
+drwxr-xr-x  5 root   mobile 160 Dec 10 20:13 /var/jb/var/mobile/macws-cross-build
+drwxr-xr-x 21 mobile mobile 672 Dec 10 19:47 /var/jb/var/mobile/theos
+ls: 无法访问 '/var/jb/var/mobile/MacWSBootingGuide/libmachook/Compatibility/MacWSIOKitRegistry.m': No such file or directory
+lrwxr-xr-x 1 root wheel      8 Aug  1  2024 /var/jb/usr/bin/clang -> clang-16
+-rwxr-xr-x 1 root wheel 168064 Jan 18  2023 /var/jb/usr/bin/ldid
+-rwxr-xr-x 1 root wheel 257536 Apr 20  2023 /var/jb/usr/bin/make
+ls: 无法访问 '/var/jb/var/mobile/MacWSBootingGuide/misc/build_on_ios.sh': No such file or directory

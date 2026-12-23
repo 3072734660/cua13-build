@@ -68,3 +68,12 @@ PAC trap；现有证据不足，不能断言是 hook 传入参数的问题，也
 证据：`round37_disasm_hook.txt`、`round37_disasm_stubs.txt`、`round37_lldb_*.txt`、
 `round37_sign_lldb*.txt`；脚本 `scripts/libmachook/round37_disasm_hook.py`、
 `round37_disasm_stubs.py`。
+
+## Round 25 结果
+
+从 dyld shared cache 抽取 CFEqual 后确认：`CFEqual+0x2FC` 的 `brk #0xc472` 是
+`autda` 校验 libmachook `CFSTR("IOMatchCategory")` 的 isa 失败后触发。
+已在 `MacWSIOKitRegistry.m` 移除该路径上的 CFSTR/CFEqual 调用、改用 C 字符串比较和
+动态 CFString，重建 libmachook 后 `networksetup -listallhardwareports` 与
+`diskutil info` 恢复。详见
+[LIBCMACHOOK_CFSTR_FIX_20261223.md](LIBCMACHOOK_CFSTR_FIX_20261223.md)。

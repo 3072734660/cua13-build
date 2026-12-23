@@ -1,0 +1,13 @@
+﻿ls: 无法访问 '/var/mnt/rootfs/private/preboot': No such file or directory
+ls: 无法访问 '/var/mnt/rootfs/private/preboot/*': No such file or directory
+总计 160
+drwxr-xr-x  10 root wheel    320 Dec 11 22:51 .
+drwxr-xr-x 145 root wheel   4640 May 13  2023 ..
+drwxr-xr-x   2 root wheel     64 May 13  2023 com.apple.CVMS
+-rw-r--r--   1 root wheel   5702 May 13  2023 com.apple.Components2.SystemCache.Components
+-rw-r--r--   1 root wheel   8820 Dec 10 21:10 com.apple.IntlDataCache.le
+-rw-r--r--   1 root wheel 137388 Dec 10 21:10 com.apple.IntlDataCache.le.kbdx
+-rw-r--r--   1 root wheel    285 May 13  2023 com.apple.apfsd.stats.plist
+lrwxr-xr-x   1 root wheel     88 May 13  2023 com.apple.factorydata -> ../../../System/Volumes/Hardware/FactoryData/System/Library/Caches/com.apple.factorydata
+drwxr-xr-x   2 root wheel     64 May 13  2023 com.apple.kernelcaches
+drwxr-xr-x   4 root wheel    128 May 13  2023 com.apple.kext.caches

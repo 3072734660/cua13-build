@@ -1,0 +1,29 @@
+﻿=== NETWORKSETUP DETECT AFTER LIBMACHOOK FIX ===
+before:
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+rc=0
+--- detectnewhardware ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+[detect outer rc=124]
+--- leftover networksetup? ---
+65953 S          01:00 networksetup -detectnewhardware
+--- after: services and wifi ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+svc_rc=0
+Wi-Fi is not a recognized network service.
+** Error: The parameters were not valid.
+wifi_rc=4
+--- preferences after ---
+-rw-r--r-- 1 root admin 230 Dec 23 23:59 /var/mnt/rootfs/Library/Preferences/SystemConfiguration/preferences.plist
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Version</key>
+	<integer>1</integer>
+</dict>
+</plist>
+2026-12-24 00:20:12.550 networksetup[65953:10994417] creating network configuration

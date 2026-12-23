@@ -1,0 +1,13 @@
+﻿chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+           64  79  6c  64  5f  76  31  20  20  61  72  6d  36  34  65  00
+           00  02  00  00  06  00  00  00  00  00  00  00  00  00  00  00
+           00  00  00  00  00  00  00  00  00  40  b2  5e  00  00  00  00
+           00  80  2f  00  00  00  00  00  00  00  00  00  00  00  00  00
+
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+dyld_info: '/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e' file does not start with MH_MAGIC[_64]
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+dyld_info: '/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e' file does not start with MH_MAGIC[_64]

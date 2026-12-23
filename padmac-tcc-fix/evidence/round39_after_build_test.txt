@@ -1,0 +1,46 @@
+﻿=== AFTER NEW LIBMACHOOK TEST ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+hi
+0
+[run_bash rc=0]
+--- networksetup listallhardwareports ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+
+Hardware Port: Ethernet Adapter (en2)
+Device: en2
+Ethernet Address: ba:37:4a:8d:2a:49
+
+Hardware Port: Ethernet Adapter (en3)
+Device: en3
+Ethernet Address: ba:37:4a:8d:2a:b6
+
+Hardware Port: Wi-Fi
+Device: en0
+Ethernet Address: b8:37:4a:8a:c8:c3
+
+Hardware Port: Thunderbolt 1
+Device: en1
+Ethernet Address: 36:aa:51:d2:fa:00
+
+VLAN Configurations
+===================
+rc=0
+[list hw outer rc=0]
+--- networksetup listallnetworkservices ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+rc=0
+--- diskutil list before kickstart ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/dev/disk0 (internal, physical):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      GUID_partition_scheme                        *1.0 TB     disk0
+   1:                 Apple_APFS Container disk1         1.0 TB     disk0s1
+
+/dev/disk1 (synthesized):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      APFS Container Scheme -                      +1.0 TB     disk1
+rc=0

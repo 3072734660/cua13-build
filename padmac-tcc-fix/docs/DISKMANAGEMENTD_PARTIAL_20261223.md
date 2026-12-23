@@ -1,5 +1,9 @@
 # macOS diskmanagementd 部分恢复：diskutil list 可返回，但随后 SIGTRAP（2026-12-23，round 17）
 
+**Round 25 update：CFEqual PAC trap 已由 libmachook CFSTR 修复解决；重建后
+`diskutil list` / `diskutil info disk0` 正常且无新 crash。`hdiutil create` 仍
+`设备未配置`。见 [LIBCMACHOOK_CFSTR_FIX_20261223.md](LIBCMACHOOK_CFSTR_FIX_20261223.md)。**
+
 ## 基线
 
 2026-12-23 23:00 (+0800) 左右，宿主 launchctl 中没有 macOS 的

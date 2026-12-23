@@ -1,0 +1,8 @@
+﻿=== EXTRACT CF TEXT ===
+-rwxr-xr-x 1 root wheel 1591853056 May 13  2023 /var/mnt/rootfs/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e
+输入了 1242+0 块记录
+输出了 1242+0 块记录
+5087232 字节 (5.1 MB, 4.9 MiB) 已复制，0.010515 s，484 MB/s
+dd_rc=0
+-rw-r--r-- 1 mobile wheel 5087232 Dec 24 00:15 /var/mnt/rootfs/private/tmp/round39_cf_text.bin
+ cf fa ed fe 0c 00 00 01 02 00 00 80 06 00 00 00

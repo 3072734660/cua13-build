@@ -1,0 +1,4 @@
+﻿===DYLD DIRS===
+ls: 无法访问 '/var/mnt/rootfs/System/Library/dyld': No such file or directory
+ls: 无法访问 '/var/mnt/rootfs/System/Library/Caches/com.apple.dyld': No such file or directory
+===SEARCH===

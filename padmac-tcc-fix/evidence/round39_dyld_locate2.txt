@@ -1,0 +1,34 @@
+﻿总计 310
+-rw-r--r--  1 root wheel     55 May 19  2024 +COMMENT
+-rw-r--r--  1 root wheel 284583 May 19  2024 +CONTENTS
+-rw-r--r--  1 root wheel    255 May 19  2024 +DESC
+-rw-r--r--  1 root wheel  16187 May 19  2024 +PORTFILE
+-rw-r--r--  1 root wheel    287 May 19  2024 +STATE
+drwxr-xr-x 33 root wheel   1056 May 19  2024 .
+drwxr-xr-x  3 root wheel     96 Dec 10 20:06 ..
+drwxr-xr-t  2 root wheel     64 May 13  2023 .TemporaryItems
+lrwxrwxrwx  1 root admin     36 May 13  2023 .VolumeIcon.icns -> System/Volumes/Data/.VolumeIcon.icns
+----------  1 root admin      0 May 13  2023 .file
+-rw-r--r--  1 root wheel      0 Dec 10 20:10 .macpad_app_done
+-rw-r--r--  1 root wheel      0 Dec 10 20:09 .macpad_os_done
+-rw-r--r--  1 root wheel      0 Dec 10 20:10 .macpad_sys_done
+drwxr-xr-x  2 root wheel     64 May 13  2023 .vol
+drwxrwxr-x  8 root admin    256 Dec 15 22:12 Applications
+drwxr-xr-x 63 root wheel   2016 Dec 18 22:53 Library
+drwxr-xr-x 10 root wheel    320 May 13  2023 System
+drwxr-xr-x  8 root admin    256 Dec 20 12:56 Users
+drwxr-xr-x  2 root wheel     64 May 13  2023 Volumes
+drwxr-xr-x 39 root wheel   1248 Dec 23 08:30 bin
+drwxr-xr-x  2 root wheel     64 May 13  2023 cores
+dr-xr-xr-x  5 root wheel   1118 Dec 10 19:26 dev
+lrwxrwxrwx  1 root wheel     11 May 13  2023 etc -> private/etc
+drwxr-xr-x  2 root wheel     64 May 13  2023 home
+drwxr-xr-x  2 root wheel     64 May 13  2023 mnt
+drwxr-xr-x  3 root wheel     96 Dec 10 03:28 opt
+drwxr-xr-x  6 root wheel    192 May 13  2023 private
+lrwxr-xr-x  1 root wheel      1 Dec 10 20:49 rootfs -> /
+drwxr-xr-x 64 root wheel   2048 Dec 19 10:55 sbin
+   886231    100 -rwxr-xr-x   1 root     wheel       99520 Dec 10 20:54 /var/mnt/rootfs/usr/bin/update_dyld_shared_cache
+drwxr-xr-x    3 root wheel    96 May 13  2023 AssetCache
+drwxr-xr-x   34 root wheel  1088 May 13  2023 CacheDelete
+drwxr-xr-x   10 root wheel   320 Dec 11 22:51 Caches

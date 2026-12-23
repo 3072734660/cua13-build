@@ -1,0 +1,18 @@
+﻿chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+total 0
+drwxr-xr-x  4 root  wheel  128 Dec 10 20:10 .
+drwxr-xr-x  3 root  wheel   96 Dec 10 20:09 ..
+drwxr-xr-x  4 root  wheel  128 May  3  2023 App
+drwxr-xr-x  4 root  wheel  128 May 13  2023 OS
+---
+803487     1400 -rwxr-xr-x    1 root             admin              712709 May 13  2023 /System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64.map
+803488  1536064 -rwxr-xr-x    1 root             admin            786464768 May 13  2023 /System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64.01
+803489     1712 -rwxr-xr-x    1 root             admin              874394 May 13  2023 /System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.map
+803519   755456 -rwxr-xr-x    1 root             admin            386793472 May 13  2023 /System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64.04
+803530  3578944 -rwxr-xr-x    1 root             wheel            1832419328 May 13  2023 /System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.01
+803543  1504928 -rwxr-xr-x    1 root             admin            770523136 May 13  2023 /System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64.03
+803557  1460480 -rwxr-xr-x    1 root             admin            747765760 May 13  2023 /System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64.02
+803558  3109088 -rwxr-xr-x    1 root             wheel            1591853056 May 13  2023 /System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e
+803570  1653376 -rwxr-xr-x    1 root             admin            846528512 May 13  2023 /System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64
+---

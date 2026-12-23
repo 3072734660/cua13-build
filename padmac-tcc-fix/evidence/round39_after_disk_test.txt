@@ -1,0 +1,32 @@
+﻿=== AFTER LIBMACHOOK FIX: DISK TEST ===
+65736	-5	com.macwsguide.macos-diskmanagementd
+/private/var/mobile/Library/Logs/CrashReporter/diskmanagementd-2026-12-24-001836.ips
+/private/var/mobile/Library/Logs/CrashReporter/diskmanagementd-2026-12-23-225448.ips
+/private/var/mobile/Library/Logs/CrashReporter/diskmanagementd-2026-12-23-225340.ips
+--- diskutil info disk0 ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+   Device Identifier:         disk0
+   Device Node:               /dev/disk0
+   Whole:                     Yes
+   Part of Whole:             disk0
+   Device / Media Name:       APPLE SSD AP1024Q
+
+   Volume Name:               Not applicable (no file system)
+   Mounted:                   Not applicable (no file system)
+   File System:               None
+
+   Content (IOContent):       GUID_partition_scheme
+   OS Can Be Installed:       No
+   Media Type:                通用
+   Protocol:                  Apple Fabric
+   SMART Status:              Not Supported
+rc=0
+--- hdiutil create ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+hdiutil: create failed - 设备未配置
+rc=1
+ls: /private/tmp/cua13_r39_test.dmg: No such file or directory
+--- job state after ---
+65736	-5	com.macwsguide.macos-diskmanagementd

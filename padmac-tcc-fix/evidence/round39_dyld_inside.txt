@@ -1,0 +1,10 @@
+﻿chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+ls: /System/Library/dyld: No such file or directory
+ls: /private/preboot: No such file or directory
+drwxr-xr-x  4 root  wheel  128 May 13  2023 /System/Library/Frameworks/CoreFoundation.framework/Versions/A
+ls: /System/Library/dyld: No such file or directory
+total 0
+drwxr-xr-x  46 root  wheel  1472 May 13  2023 Resources
+drwxr-xr-x   3 root  wheel    96 May 13  2023 _CodeSignature
+ls: /private/preboot: No such file or directory

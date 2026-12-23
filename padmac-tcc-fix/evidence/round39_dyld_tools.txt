@@ -1,0 +1,9 @@
+﻿chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+dyld_info
+dyld_usage
+update_dyld_shared_cache
+ls: /usr/bin/dyld_shared_cache_util: No such file or directory
+ls: /usr/libexec/dyld_shared_cache_util: No such file or directory
+-rwxr-xr-x  1 root  admin  874394 May 13  2023 /System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.map
+-rwxr-xr-x  1 root  admin  712709 May 13  2023 /System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64.map

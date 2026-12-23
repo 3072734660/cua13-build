@@ -98,6 +98,14 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   Follow-up round-23 disassembly corrected the crash to CFEqual +0x2FC (not entry), verified the
   hook's CFEqual call goes through an authenticated GOT stub, and recorded the failed lldb route:
   [docs/CFEQUAL_CRASH_DISASM_20261223.md](docs/CFEQUAL_CRASH_DISASM_20261223.md).
+- **libmachook CFSTR PAC trap fixed — networksetup and diskutil info recovered.** Round 25
+  extracted CoreFoundation from the dyld shared cache and confirmed the CFEqual+0x2FC brk was an
+  autda failure on the libmachook CFSTR("IOMatchCategory") isa. The hook now compares
+  `IOMatchCategory`/`IOAcceleratorES` via CFStringGetCString+strcmp and creates the translated
+  CFString dynamically. Rebuilt both libmachook slices via `build_on_ios.sh --fast-force`.
+  After: listallhardwareports, network service list, getinfo Wi-Fi and diskutil list/info all
+  rc 0; detectnewhardware eventually wrote four services; hdiutil create still fails. See
+  [docs/LIBCMACHOOK_CFSTR_FIX_20261223.md](docs/LIBCMACHOOK_CFSTR_FIX_20261223.md).
 - **Keychain write still hangs and aborts securityd.** Default/list keychains read normally, but
   `security add-generic-password` blocks (an orphan security client was left behind until killed
   by PID) and two securityd crashes show main-thread SIGABRT through `_dispatch_once_callout`.
@@ -144,7 +152,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [scripts/perl/](scripts/perl) | MacPorts Perl 5.34 install, symlink, sign and verification scripts |
 | [scripts/ruby/](scripts/ruby) | MacPorts Ruby 3.3 install, dependency scan, sign and verification scripts |
 | [scripts/network/](scripts/network) | round-22 networksetup/scutil/configd investigation scripts (configd candidate rolled back) |
-| [scripts/libmachook/](scripts/libmachook) | round-23 CFEqual crash disassembly scripts |
+| [scripts/libmachook/](scripts/libmachook) | round-23 CFEqual crash disassembly + round-25 fix/rebuild scripts |
 | [scripts/keychain/](scripts/keychain) | round-24 Keychain write test/cleanup scripts |
 | [docs/3D_WORKSPACE_AMFI_FIX_20261223.md](docs/3D_WORKSPACE_AMFI_FIX_20261223.md) | AMFI 0x20 fix for the 3d workspace's five apps |
 | [docs/FILES_MAPPING_PADMAC_FIX_20261223.md](docs/FILES_MAPPING_PADMAC_FIX_20261223.md) | Files ⇄ Desktop mapping, padmac rename, reverse folder upload |
@@ -157,6 +165,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/RUBY_OPTIONAL_EXTS_FIX_20261223.md](docs/RUBY_OPTIONAL_EXTS_FIX_20261223.md) | MacPorts libs completing Ruby openssl/zlib/psych/fiddle |
 | [docs/NETWORKSETUP_PARTIAL_20261223.md](docs/NETWORKSETUP_PARTIAL_20261223.md) | minimal preferences; networksetup partial; shared libmachook CFEqual PAC trap |
 | [docs/CFEQUAL_CRASH_DISASM_20261223.md](docs/CFEQUAL_CRASH_DISASM_20261223.md) | round-23 instruction-level follow-up on the CFEqual PAC trap |
+| [docs/LIBCMACHOOK_CFSTR_FIX_20261223.md](docs/LIBCMACHOOK_CFSTR_FIX_20261223.md) | round-25 CFSTR/CFEqual PAC trap fix and rebuilt libmachook; networksetup/diskutil recovery |
 | [docs/KEYCHAIN_WRITE_HANG_20261223.md](docs/KEYCHAIN_WRITE_HANG_20261223.md) | Keychain write hang, orphan cleanup and securityd SIGABRT crashes |
 
 ## Caveats

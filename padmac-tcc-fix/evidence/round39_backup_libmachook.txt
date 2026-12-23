@@ -1,0 +1,14 @@
+﻿=== BACKUP LIBMACHOOK BEFORE CFEQUAL FIX ===
+总计 5936
+-rwxr-xr-x 1 root wheel 1543120 Dec 19 01:29 libmachook.host.arm64.dylib
+-rwxr-xr-x 1 root wheel 1491728 Dec 20 22:03 libmachook.host.arm64e.dylib
+-rwxr-xr-x 1 root wheel 1543120 Dec 19 01:29 libmachook.rootfs.arm64.dylib
+-rwxr-xr-x 1 root wheel 1491728 Dec 20 22:13 libmachook.rootfs.arm64e.dylib
+0bc8383f343915b60a0fd1dbde23340be2d466ab19de038eb05c9ffbbf447554  /var/jb/var/mobile/cfeq_fix_backup_20261224/libmachook.host.arm64.dylib
+114537b50efb58fa1d7aef6c61469c3921be310b80b68097cdc59db501386cc3  /var/jb/var/mobile/cfeq_fix_backup_20261224/libmachook.host.arm64e.dylib
+0bc8383f343915b60a0fd1dbde23340be2d466ab19de038eb05c9ffbbf447554  /var/jb/var/mobile/cfeq_fix_backup_20261224/libmachook.rootfs.arm64.dylib
+114537b50efb58fa1d7aef6c61469c3921be310b80b68097cdc59db501386cc3  /var/jb/var/mobile/cfeq_fix_backup_20261224/libmachook.rootfs.arm64e.dylib
+-rwxr-xr-x 1 root wheel 1491728 Dec 20 22:03 /var/jb/usr/macOS/lib/libmachook.dylib
+-rwxr-xr-x 1 root wheel 1543120 Dec 19 01:29 /var/jb/usr/macOS/lib/libmachook_arm64.dylib
+-rwxr-xr-x 1 root wheel 1491728 Dec 20 22:13 /var/mnt/rootfs/usr/local/lib/libmachook.dylib
+-rwxr-xr-x 1 root wheel 1543120 Dec 19 01:29 /var/mnt/rootfs/usr/local/lib/libmachook_arm64.dylib

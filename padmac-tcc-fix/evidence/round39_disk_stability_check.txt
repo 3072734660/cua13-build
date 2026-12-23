@@ -1,0 +1,18 @@
+﻿=== DISK STABILITY AFTER LIBMACHOOK FIX ===
+Thu Dec 24 00:20:35 CST 2026
+/private/var/mobile/Library/Logs/CrashReporter/diskmanagementd-2026-12-24-001836.ips
+/private/var/mobile/Library/Logs/CrashReporter/diskmanagementd-2026-12-23-225448.ips
+/private/var/mobile/Library/Logs/CrashReporter/diskmanagementd-2026-12-23-225340.ips
+/private/var/mobile/Library/Logs/CrashReporter/diskmanagementd-2026-12-23-225314.ips
+65736	-5	com.macwsguide.macos-diskmanagementd
+info_rc=0
+info_rc=0
+info_rc=0
+65736	-5	com.macwsguide.macos-diskmanagementd
+--- latest crash after runs ---
+/private/var/mobile/Library/Logs/CrashReporter/diskmanagementd-2026-12-24-001836.ips
+/private/var/mobile/Library/Logs/CrashReporter/diskmanagementd-2026-12-23-225448.ips
+/private/var/mobile/Library/Logs/CrashReporter/diskmanagementd-2026-12-23-225340.ips
+/private/var/mobile/Library/Logs/CrashReporter/diskmanagementd-2026-12-23-225314.ips
+--- networksetup listallhardwareports rc ---
+hw_rc=0

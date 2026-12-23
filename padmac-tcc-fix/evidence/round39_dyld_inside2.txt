@@ -1,0 +1,64 @@
+﻿chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+total 0
+drwxr-xr-x  14 root  wheel  448 Dec 10 20:38 .
+drwxr-xr-x  10 root  wheel  320 May 13  2023 ..
+drwxr-xr-x   2 root  wheel   64 May 13  2023 BaseSystem
+lrwxr-xr-x   1 root  wheel    5 Dec 10 20:38 Data -> ../..
+drwxr-xr-x   2 root  wheel   64 May 13  2023 FieldService
+drwxr-xr-x   2 root  wheel   64 May 13  2023 FieldServiceDiagnostic
+drwxr-xr-x   2 root  wheel   64 May 13  2023 FieldServiceRepair
+drwxr-xr-x   2 root  wheel   64 May 13  2023 Hardware
+drwxr-xr-x   3 root  wheel   96 Dec 10 20:09 Preboot
+drwxr-xr-x   2 root  wheel   64 May 13  2023 Recovery
+drwxr-xr-x   2 root  wheel   64 May 13  2023 Update
+drwxr-xr-x   2 root  wheel   64 May 13  2023 VM
+drwxr-xr-x   2 root  wheel   64 May 13  2023 iSCPreboot
+drwxr-xr-x   2 root  wheel   64 May 13  2023 xarts
+---
+lrwxr-xr-x  1 root  wheel  5 Dec 10 20:38 /System/Volumes/Data -> ../..
+
+/System/Volumes/BaseSystem:
+total 0
+drwxr-xr-x   2 root  wheel   64 May 13  2023 .
+drwxr-xr-x  14 root  wheel  448 Dec 10 20:38 ..
+
+/System/Volumes/FieldService:
+total 0
+drwxr-xr-x   2 root  wheel   64 May 13  2023 .
+drwxr-xr-x  14 root  wheel  448 Dec 10 20:38 ..
+
+/System/Volumes/FieldServiceDiagnostic:
+total 0
+drwxr-xr-x   2 root  wheel   64 May 13  2023 .
+drwxr-xr-x  14 root  wheel  448 Dec 10 20:38 ..
+
+/System/Volumes/FieldServiceRepair:
+total 0
+drwxr-xr-x   2 root  wheel   64 May 13  2023 .
+drwxr-xr-x  14 root  wheel  448 Dec 10 20:38 ..
+
+/System/Volumes/Hardware:
+total 0
+drwxr-xr-x   2 root  wheel   64 May 13  2023 .
+drwxr-xr-x  14 root  wheel  448 Dec 10 20:38 ..
+
+/System/Volumes/Preboot:
+total 0
+drwxr-xr-x   3 root  wheel   96 Dec 10 20:09 .
+drwxr-xr-x  14 root  wheel  448 Dec 10 20:38 ..
+drwxr-xr-x   4 root  wheel  128 Dec 10 20:10 Cryptexes
+
+/System/Volumes/Recovery:
+total 0
+drwxr-xr-x   2 root  wheel   64 May 13  2023 .
+drwxr-xr-x  14 root  wheel  448 Dec 10 20:38 ..
+
+/System/Volumes/Update:
+total 0
+---mount---
+/dev/disk1s5 on /private/preboot (apfs, local, nosuid, journaled, noatime)
+/private/preboot/33BD8D54127CB9B0FFF331B6F8EB7E3FAA750C6A6C1D09628DE3948BBD81EFF74F51C6A70430CD06E276E4A85E73CB54/usr/standalone/firmware on /usr/standalone/firmware (bindfs, local, nodev, nosuid, read-only, nobrowse)
+/private/preboot/33BD8D54127CB9B0FFF331B6F8EB7E3FAA750C6A6C1D09628DE3948BBD81EFF74F51C6A70430CD06E276E4A85E73CB54/System on /private/preboot/33BD8D54127CB9B0FFF331B6F8EB7E3FAA750C6A6C1D09628DE3948BBD81EFF74F51C6A70430CD06E276E4A85E73CB54/System (bindfs, local, nosuid, read-only, nobrowse)
+/private/preboot/33BD8D54127CB9B0FFF331B6F8EB7E3FAA750C6A6C1D09628DE3948BBD81EFF74F51C6A70430CD06E276E4A85E73CB54/usr on /private/preboot/33BD8D54127CB9B0FFF331B6F8EB7E3FAA750C6A6C1D09628DE3948BBD81EFF74F51C6A70430CD06E276E4A85E73CB54/usr (bindfs, local, nosuid, read-only, nobrowse)
+/private/preboot/33BD8D54127CB9B0FFF331B6F8EB7E3FAA750C6A6C1D09628DE3948BBD81EFF74F51C6A70430CD06E276E4A85E73CB54/dopamine-CgBejT/procursus/basebin/.fakelib on /usr/lib (bindfs, local, nosuid, read-only, nobrowse)

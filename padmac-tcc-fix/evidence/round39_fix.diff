@@ -1,0 +1,52 @@
+﻿diff --git a/libmachook/Compatibility/MacWSIOKitRegistry.m b/libmachook/Compatibility/MacWSIOKitRegistry.m
+index 7e59aa2..f208002 100644
+--- a/libmachook/Compatibility/MacWSIOKitRegistry.m
++++ b/libmachook/Compatibility/MacWSIOKitRegistry.m
+@@ -4,6 +4,7 @@
+ #import "interpose.h"
+ 
+ #include <IOKit/IOKitLib.h>
++#include <string.h>
+ 
+ // macOS GPU clients use the desktop IOKit category name while the same Apple
+ // Silicon AGX service is published as IOAcceleratorES by iPadOS.  Matching the
+@@ -16,6 +17,19 @@
+ // confirmed in Stray UUID C72D3F73-25F4-333B-9108-83432E09E687 at
+ // main+0x1366d88..0x1366dc8: its macOS GPU manager accepts only the literal
+ // IOAccelerator before copying the service's real vendor/plugin/model fields.
++// The arm64e CFSTR constant's isa pointer from this dylib fails CoreFoundation's
++// autda check inside CFEqual (observed as pointer authentication trap DA).
++// Compare the two property names as C strings and create the returned CFString
++// dynamically instead of using CFSTR/CFEqual for them.
++static bool MacWSCFStringEqualsASCII(CFStringRef string, const char *expected) {
++    char buffer[64];
++    if (!string || !expected || CFGetTypeID(string) != CFStringGetTypeID())
++        return false;
++    if (!CFStringGetCString(string, buffer, sizeof(buffer), kCFStringEncodingUTF8))
++        return false;
++    return strcmp(buffer, expected) == 0;
++}
++
+ static CFTypeRef MacWSIORegistryEntrySearchCFProperty(
+         io_registry_entry_t entry, const io_name_t plane, CFStringRef key,
+         CFAllocatorRef allocator, IOOptionBits options) {
+@@ -23,14 +37,15 @@ static CFTypeRef MacWSIORegistryEntrySearchCFProperty(
+         entry, plane, key, allocator, options);
+     if (!value || !key || CFGetTypeID(key) != CFStringGetTypeID() ||
+         CFGetTypeID(value) != CFStringGetTypeID() ||
+-        !CFEqual(key, CFSTR("IOMatchCategory")) ||
+-        !CFEqual(value, CFSTR("IOAcceleratorES"))) {
++        !MacWSCFStringEqualsASCII(key, "IOMatchCategory") ||
++        !MacWSCFStringEqualsASCII((CFStringRef)value, "IOAcceleratorES")) {
+         return value;
+     }
+ 
++    CFStringRef translated =
++        CFStringCreateWithCString(kCFAllocatorDefault, "IOAccelerator", kCFStringEncodingUTF8);
++    if (!translated) return value;
+     CFRelease(value);
+-    CFStringRef translated = CFSTR("IOAccelerator");
+-    CFRetain(translated); // Preserve IORegistryEntrySearchCFProperty ownership.
+     if (getenv("MACWS_IOKIT_COMPAT_DIAGNOSTICS")) {
+         fprintf(stderr,
+                 "[MacWSIOKitRegistry] entry=%u translated "

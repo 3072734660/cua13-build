@@ -1,5 +1,10 @@
 # networksetup 调查：最小 preferences、configd 失败、libmachook CFEqual PAC trap（2026-12-23，round 22）
 
+**Round 25 update：CFEqual PAC trap 已由 libmachook CFSTR 修复解决；重建后
+`-listallhardwareports`、服务列表、`-getinfo "Wi-Fi"` 均 rc0，`detectnewhardware`
+虽超过 60s 但最终写出了 Wi-Fi/Ethernet/Thunderbolt 服务配置。见
+[LIBCMACHOOK_CFSTR_FIX_20261223.md](LIBCMACHOOK_CFSTR_FIX_20261223.md)。**
+
 ## 基线
 
 - `/Library/Preferences/SystemConfiguration/preferences.plist` 原本**不存在**，目录里只有

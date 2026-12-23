@@ -1,0 +1,86 @@
+﻿=== TRY CREATE WI-FI NETWORK SERVICE ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+Wi-Fi is already a network service name.
+** Error: The parameters were not valid.
+rc=4
+[create outer rc=0]
+--- service list after ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+An asterisk (*) denotes that a network service is disabled.
+Ethernet Adapter (en2)
+Ethernet Adapter (en3)
+Thunderbolt Bridge
+Wi-Fi
+svc_rc=0
+--- getinfo ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+DHCP Configuration
+Client ID: 
+IPv6: Automatic
+IPv6 Link Local Address: fe80::1401:9f03:6d23:76e4
+Wi-Fi ID: b8:37:4a:8a:c8:c3
+getinfo_rc=0
+--- prefs head ---
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CurrentSet</key>
+	<string>/Sets/8FA25505-8396-44E2-8D96-71F7D594429F</string>
+	<key>Model</key>
+	<string>J517xAP</string>
+	<key>NetworkServices</key>
+	<dict>
+		<key>377DEDC1-1233-4402-913E-BF2B0887FD57</key>
+		<dict>
+			<key>DNS</key>
+			<dict/>
+			<key>IPv4</key>
+			<dict>
+				<key>ConfigMethod</key>
+				<string>DHCP</string>
+			</dict>
+			<key>IPv6</key>
+			<dict>
+				<key>ConfigMethod</key>
+				<string>Automatic</string>
+			</dict>
+			<key>Interface</key>
+			<dict>
+				<key>DeviceName</key>
+				<string>en0</string>
+				<key>Hardware</key>
+				<string>AirPort</string>
+				<key>Type</key>
+				<string>Ethernet</string>
+				<key>UserDefinedName</key>
+				<string>Wi-Fi</string>
+			</dict>
+			<key>Proxies</key>
+			<dict>
+				<key>ExceptionsList</key>
+				<array>
+					<string>*.local</string>
+					<string>169.254/16</string>
+				</array>
+				<key>FTPPassive</key>
+				<integer>1</integer>
+			</dict>
+			<key>SMB</key>
+			<dict/>
+			<key>UserDefinedName</key>
+			<string>Wi-Fi</string>
+		</dict>
+		<key>758EF9F7-7E5B-4DD8-A5C7-DF52D5031E2F</key>
+		<dict>
+			<key>DNS</key>
+			<dict/>
+			<key>IPv4</key>
+			<dict>
+				<key>ConfigMethod</key>
+				<string>DHCP</string>
+			</dict>
+			<key>IPv6</key>

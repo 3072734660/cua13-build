@@ -1,0 +1,62 @@
+﻿=== ROUND39 FINAL VERIFY ===
+{ sec = 1796902013, usec = 935002 } Thu Dec 10 19:26:53 2026
+18650    05:06:02 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+18958    05:05:47 /System/Library/CoreServices/Dock.app/Contents/MacOS/Dock
+60197       18:18 /System/Library/CoreServices/SystemUIServer.app/Contents/MacOS/SystemUIServer
+60321       17:59 /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder
+--- libmachook hashes ---
+8c5eaf005c652bb84a030c22e8018f4ac41f70adffd6a9ad8a557050b97cb249  /var/jb/usr/macOS/lib/libmachook.dylib
+adc3a4433c57afd88ce27de8970458f4a6c1432c721eea3c9120648ea996d0b7  /var/jb/usr/macOS/lib/libmachook_arm64.dylib
+--- run_bash / osascript / basic ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+hi
+2
+[basic rc=0]
+--- networksetup ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+
+Hardware Port: Ethernet Adapter (en2)
+Device: en2
+Ethernet Address: ba:37:4a:8d:2a:49
+
+Hardware Port: Ethernet Adapter (en3)
+Device: en3
+Ethernet Address: ba:37:4a:8d:2a:b6
+
+Hardware Port: Thunderbolt Bridge
+Device: bridge0
+Ethernet Address: N/A
+An asterisk (*) denotes that a network service is disabled.
+Ethernet Adapter (en2)
+Ethernet Adapter (en3)
+Thunderbolt Bridge
+Wi-Fi
+DHCP Configuration
+Client ID: 
+IPv6: Automatic
+IPv6 Link Local Address: fe80::1401:9f03:6d23:76e4
+Wi-Fi ID: b8:37:4a:8a:c8:c3
+rc=0
+--- diskutil ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/dev/disk0 (internal, physical):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      GUID_partition_scheme                        *1.0 TB     disk0
+   1:                 Apple_APFS Container disk1         1.0 TB     disk0s1
+
+/dev/disk1 (synthesized):
+   Device Identifier:         disk0
+   Device Node:               /dev/disk0
+   Whole:                     Yes
+   Part of Whole:             disk0
+rc=0
+--- recent diskmanagementd crashes ---
+/private/var/mobile/Library/Logs/CrashReporter/diskmanagementd-2026-12-24-001836.ips
+/private/var/mobile/Library/Logs/CrashReporter/diskmanagementd-2026-12-23-225448.ips
+--- host launchctl state ---
+34268	0	com.macwsguide.macos-mds-index
+65736	-5	com.macwsguide.macos-diskmanagementd
+34055	0	com.macwsguide.macos-mds
