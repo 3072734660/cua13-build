@@ -1,0 +1,24 @@
+﻿=== SYSTEM EVENTS MINIMAL QUERIES ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+System Events
+q1_rc=0
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+1.3.6
+q2_rc=0
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+36:51: execution error: “System Events”遇到一个错误：应用程序没有运行。 (-600)
+q3_rc=1
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+48:65: syntax error: “类名称”不能跟在“属性”之后。 (-2740)
+q4_rc=1
+--- JXA ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+osascript: can't open JavaScript scripting component.
+q5_rc=1
+--- after ---
+74591       00:20 /System/Library/CoreServices/System Events.app/Contents/MacOS/System Events

@@ -1,0 +1,22 @@
+﻿=== CLEANUP MANUAL SYSTEM EVENTS BEFORE OPEN -A ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+=== OPEN -A VIA WRAPPER/HOSTD ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+open: hostd launch failed: ok=no launched-pid=0 message=custom-path 已启动，但 30 秒内没有发布可捕获的 AppKit 窗口
+--- process after open -a ---
+75072       00:33 /System/Library/CoreServices/System Events.app/Contents/MacOS/System Events
+--- osascript name / count processes ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+System Events
+name_rc=0
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+36:51: execution error: “System Events”遇到一个错误：应用程序没有运行。 (-600)
+count_rc=1
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+40:44: execution error: “System Events”遇到一个错误：应用程序没有运行。 (-600)
+first_rc=1

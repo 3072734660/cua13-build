@@ -1,0 +1,34 @@
+﻿=== OPEN WRAPPER CHECK ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/usr/local/bin/open
+/usr/bin/open
+---
+-rwxr-xr-x  1 root  wheel  339040 Dec 10 21:23 /usr/bin/open
+-rwxr-xr-x  1 root  wheel    2192 Dec 20 21:45 /usr/local/bin/open
+---
+/usr/local/bin/open: Bourne-Again shell script text executable, ASCII text
+/usr/bin/open:       Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit executable x86_64] [arm64e:Mach-O 64-bit executable arm64e]
+/usr/bin/open (for architecture x86_64):	Mach-O 64-bit executable x86_64
+/usr/bin/open (for architecture arm64e):	Mach-O 64-bit executable arm64e
+---
+#!/bin/bash
+# MacPad compatibility `open`: LaunchServices' RunningBoard request from the
+# chroot still fails (RBSAssertionErrorDomain code 2), while hostd's validated
+# launch-path already opens applications. Use that path for -a/-b; forward
+# every other invocation unchanged to the stock /usr/bin/open.
+orig=/usr/bin/open
+probe=/usr/local/bin/macws_control_probe
+
+if [ $# -ge 2 ] && { [ "$1" = "-a" ] || [ "$1" = "-b" ]; }; then
+    mode=$1; target=$2; shift 2
+    app=
+    if [ "$mode" = "-a" ]; then
+        if [ -d "$target" ]; then
+            app=$target
+        elif [ -d "$target.app" ]; then
+            app=$target.app
+        else
+            for d in /System/Applications /Applications \
+                /System/Library/CoreServices /Applications/Utilities \
+                /System/Applications/Utilities \

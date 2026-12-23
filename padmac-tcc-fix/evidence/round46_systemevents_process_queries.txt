@@ -1,0 +1,23 @@
+﻿=== SYSTEM EVENTS PROCESS QUERIES ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+36:63: execution error: “System Events”遇到一个错误：应用程序没有运行。 (-600)
+capp_rc=1
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+36:59: execution error: “System Events”遇到一个错误：应用程序没有运行。 (-600)
+ex_rc=1
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+40:44: execution error: “System Events”遇到一个错误：应用程序没有运行。 (-600)
+nm_rc=1
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+40:44: execution error: “System Events”遇到一个错误：应用程序没有运行。 (-600)
+names_rc=1
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+40:97: execution error: “System Events”遇到一个错误：应用程序没有运行。 (-600)
+front_rc=1
+--- after ---
+74591       00:36 /System/Library/CoreServices/System Events.app/Contents/MacOS/System Events

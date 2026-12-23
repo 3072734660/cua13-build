@@ -1,0 +1,8 @@
+﻿=== CLEANUP MANUAL SYSTEM EVENTS ===
+pid=75072
+--- after cleanup ---
+--- osascript sys events after cleanup (should be -10810 again) ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+40:44: execution error: 发生“-10810”类型错误。 (-10810)
+rc=1
