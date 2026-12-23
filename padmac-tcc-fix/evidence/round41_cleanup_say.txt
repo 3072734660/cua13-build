@@ -1,0 +1,5 @@
+﻿=== CLEANUP STUCK SAY ===
+68270     1 S          03:09 say -o /private/tmp/cua13_r41_say.aiff Hello from MacPad round 41
+kill 68270
+--- after ---
+-rw-r--r-- 1 root wheel 4096 Dec 24 00:26 /var/mnt/rootfs/private/tmp/cua13_r41_say.aiff

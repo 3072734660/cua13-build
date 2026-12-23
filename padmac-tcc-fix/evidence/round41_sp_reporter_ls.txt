@@ -1,0 +1,62 @@
+﻿chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+SPAirPortReporter.spreporter
+SPApplicationsReporter.spreporter
+SPAudioReporter.spreporter
+SPBluetoothReporter.spreporter
+SPCameraReporter.spreporter
+SPCardReaderReporter.spreporter
+SPConfigurationProfileReporter.spreporter
+SPCtkReporter.spreporter
+SPDeveloperToolsReporter.spreporter
+SPDiagnosticsReporter.spreporter
+SPDisabledApplicationsReporter.spreporter
+SPDiscBurningReporter.spreporter
+SPDisplaysReporter.spreporter
+SPEthernetReporter.spreporter
+SPExtensionsReporter.spreporter
+SPFibreChannelReporter.spreporter
+SPFireWireReporter.spreporter
+SPFirewallReporter.spreporter
+SPFontReporter.spreporter
+SPFrameworksReporter.spreporter
+---
+total 16
+drwxr-xr-x   7 root  wheel   224 May 13  2023 .
+drwxr-xr-x   3 root  wheel    96 May 13  2023 ..
+-rw-r--r--   1 root  wheel  1825 May 13  2023 Info.plist
+drwxr-xr-x   3 root  wheel    96 May 13  2023 MacOS
+drwxr-xr-x  43 root  wheel  1376 May 13  2023 Resources
+drwxr-xr-x   3 root  wheel    96 May 13  2023 _CodeSignature
+-rw-r--r--   1 root  wheel   473 May 13  2023 version.plist
+---
+-rw-r--r--  1 root  wheel  1825 May 13  2023 /System/Library/SystemProfiler/SPApplicationsReporter.spreporter/Contents/Info.plist
+-rw-r--r--  1 root  wheel   473 May 13  2023 /System/Library/SystemProfiler/SPApplicationsReporter.spreporter/Contents/version.plist
+
+/System/Library/SystemProfiler/SPApplicationsReporter.spreporter/Contents/MacOS:
+total 336
+drwxr-xr-x  3 root  wheel      96 May 13  2023 .
+drwxr-xr-x  7 root  wheel     224 May 13  2023 ..
+-rwxr-xr-x  1 root  wheel  170432 May 13  2023 SPApplicationsReporter
+
+/System/Library/SystemProfiler/SPApplicationsReporter.spreporter/Contents/Resources:
+total 32
+drwxr-xr-x  43 root  wheel   1376 May 13  2023 .
+drwxr-xr-x   7 root  wheel    224 May 13  2023 ..
+-rw-r--r--   1 root  wheel  10271 May 13  2023 Localizable.loctable
+-rw-r--r--   1 root  wheel   1012 May 13  2023 SPProperties.plist
+drwxr-xr-x   2 root  wheel     64 May 13  2023 ar.lproj
+drwxr-xr-x   2 root  wheel     64 May 13  2023 ca.lproj
+drwxr-xr-x   2 root  wheel     64 May 13  2023 cs.lproj
+drwxr-xr-x   2 root  wheel     64 May 13  2023 da.lproj
+drwxr-xr-x   2 root  wheel     64 May 13  2023 de.lproj
+drwxr-xr-x   2 root  wheel     64 May 13  2023 el.lproj
+drwxr-xr-x   2 root  wheel     64 May 13  2023 en.lproj
+drwxr-xr-x   2 root  wheel     64 May 13  2023 en_AU.lproj
+drwxr-xr-x   2 root  wheel     64 May 13  2023 en_GB.lproj
+drwxr-xr-x   2 root  wheel     64 May 13  2023 es.lproj
+drwxr-xr-x   2 root  wheel     64 May 13  2023 es_419.lproj
+drwxr-xr-x   2 root  wheel     64 May 13  2023 fi.lproj
+drwxr-xr-x   2 root  wheel     64 May 13  2023 fr.lproj
+drwxr-xr-x   2 root  wheel     64 May 13  2023 fr_CA.lproj
+drwxr-xr-x   2 root  wheel     64 May 13  2023 he.lproj

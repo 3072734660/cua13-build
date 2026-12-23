@@ -1,0 +1,24 @@
+﻿=== CHECK PARTIAL SAY AIFF ===
+ls: 无法访问 '/private/tmp/cua13_r41_say.aiff': No such file or directory
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+File:           /private/tmp/cua13_r41_say.aiff
+File type ID:   AIFC
+Num Tracks:     1
+----
+Data format:     1 ch,  22050 Hz, lpcm (0x0000000E) 16-bit big-endian signed integer
+                no channel layout.
+estimated duration: 0.000000 sec
+audio bytes: 0
+audio packets: 0
+bit rate: 352800 bits per second
+packet size upper bound: 2
+maximum packet size: 2
+audio data file offset: 4096
+optimized
+source bit depth: I16
+----
+[afinfo rc=0]
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+afplay_rc=0

@@ -112,6 +112,11 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   "设备未配置"; dscl 70, Spotlight unknown state, system_profiler empty, say timeout,
   System Events -10810. See
   [docs/POST_CFSTR_FIX_REGRESSION_20261223.md](docs/POST_CFSTR_FIX_REGRESSION_20261223.md).
+- **say / system_profiler follow-up (round 27).** `say` still hangs beyond 120s; it only writes a
+  4096-byte AIFF header (audio bytes 0) and the orphan had to be killed. `system_profiler`'s
+  reporter bundles are intact, but DYLD_PRINT shows none are loaded; its preferences do not
+  explain it. See
+  [docs/SAY_SYSTEM_PROFILER_FOLLOWUP_20261223.md](docs/SAY_SYSTEM_PROFILER_FOLLOWUP_20261223.md).
 - **Keychain write still hangs and aborts securityd.** Default/list keychains read normally, but
   `security add-generic-password` blocks (an orphan security client was left behind until killed
   by PID) and two securityd crashes show main-thread SIGABRT through `_dispatch_once_callout`.
@@ -173,6 +178,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/CFEQUAL_CRASH_DISASM_20261223.md](docs/CFEQUAL_CRASH_DISASM_20261223.md) | round-23 instruction-level follow-up on the CFEqual PAC trap |
 | [docs/LIBCMACHOOK_CFSTR_FIX_20261223.md](docs/LIBCMACHOOK_CFSTR_FIX_20261223.md) | round-25 CFSTR/CFEqual PAC trap fix and rebuilt libmachook; networksetup/diskutil recovery |
 | [docs/POST_CFSTR_FIX_REGRESSION_20261223.md](docs/POST_CFSTR_FIX_REGRESSION_20261223.md) | round-26 post-fix full compatibility regression and remaining failures |
+| [docs/SAY_SYSTEM_PROFILER_FOLLOWUP_20261223.md](docs/SAY_SYSTEM_PROFILER_FOLLOWUP_20261223.md) | round-27 say timeout and system_profiler reporter investigation |
 | [docs/KEYCHAIN_WRITE_HANG_20261223.md](docs/KEYCHAIN_WRITE_HANG_20261223.md) | Keychain write hang, orphan cleanup and securityd SIGABRT crashes |
 
 ## Caveats

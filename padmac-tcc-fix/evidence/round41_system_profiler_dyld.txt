@@ -1,0 +1,19 @@
+﻿=== SYSTEM_PROFILER DYLD/REPORTER PROBE ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+sp_rc=0
+      22 /private/tmp/r41_sp.out
+   36637 /private/tmp/r41_sp.err
+   36659 total
+Available Datatypes:
+
+---ERR-GREP---
+dyld[68999]: <E4AA6E5F-2501-3382-BFB3-64464E6D8254> /usr/lib/system/libsystem_notify.dylib
+---ERRLINES---
+     306 /private/tmp/r41_sp.err
+--- reporter sample ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+ls: /System/Library/SystemProfiler/SPSoftwareDataType.spreporter: No such file or directory
+ls: /System/Library/SystemProfiler/SPSoftwareDataType.spreporter/Contents: No such file or directory
+head: /System/Library/SystemProfiler/SPSoftwareDataType.spreporter/Contents/Info.plist: No such file or directory
