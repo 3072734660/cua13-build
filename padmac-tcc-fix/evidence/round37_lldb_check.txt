@@ -1,0 +1,6 @@
+﻿===LLDB===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+-rwxr-xr-x  1 root  wheel  166496 Dec 19 01:22 /usr/bin/lldb
+/usr/bin/lldb
+/bin/bash: timeout: command not found

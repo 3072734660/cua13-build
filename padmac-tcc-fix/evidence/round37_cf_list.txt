@@ -1,0 +1,3 @@
+﻿ls: 无法访问 '/var/mnt/rootfs/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation': No such file or directory
+ls: 无法访问 '/var/mnt/rootfs/usr/lib/libCoreFoundation*': No such file or directory
+ls: 无法访问 '/var/mnt/rootfs/System/Library/dyld/*CoreFoundation*': No such file or directory

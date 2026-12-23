@@ -1,0 +1,10 @@
+﻿=== SIGN LLDB FRAMEWORK ===
+drwxr-xr-x 6 mobile mobile 192 Dec 18 22:51 /var/mnt/rootfs/Library/Developer/CommandLineTools/Library/PrivateFrameworks/LLDB.framework
+285M	/var/mnt/rootfs/Library/Developer/CommandLineTools/Library/PrivateFrameworks/LLDB.framework
+sign_rc=0
+Loaded 10101 existing trustcache entries.
+=== Signing custom path: /var/mnt/rootfs/Library/Developer/CommandLineTools/Library/PrivateFrameworks/LLDB.framework (profile=system) ===
+
+==> /var/mnt/rootfs/Library/Developer/CommandLineTools/Library/PrivateFrameworks/LLDB.framework
+
+Done. newly-trusted=0  already-trusted=0  skipped(non-Mach-O)=6  no-cdhash=0

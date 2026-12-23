@@ -54,18 +54,20 @@
 
 - `EXC_BREAKPOINT` / `SIGTRAP`；
   ESR 描述：`(Breakpoint) pointer authentication trap DA`；
-  `pc = 0x1855819e0`，符号化到 `CFEqual` 入口。
+  `pc = 0x1855819e0`，`symbolLocation=764` → **CFEqual + 0x2FC**（不是入口；
+  round 23 已更正并补充反汇编，见 [CFEQUAL_CRASH_DISASM_20261223.md](CFEQUAL_CRASH_DISASM_20261223.md)）。
 - 栈：`CFEqual` ← `libmachook.dylib MacWSIORegistryEntrySearchCFProperty`（两帧）
   ← `SystemConfiguration processNetworkInterface` → `createInterface` → `findMatchingInterfaces`
   → `__SCNetworkInterfaceCopyAll_IONetworkInterface` → `_SCNetworkInterfaceCopyAllWithPreferences`
   → `SCNetworkSetEstablishDefaultConfiguration` → `networksetup`。
 - 这与 round 17 `diskmanagementd` 调用返回后的 `CFEqual` PAC trap 完全同栈、同 pc；
-  `x1` 同为 libmachook 中的 CFString 常量（`IOMatchCategory`），x0 是调用方传入的 CFString。
+  fault-time `x1` 同为 libmachook 中的 CFString 常量（`IOMatchCategory`）。
 
 **结论：networksetup 没有修好。** `listallhardwareports` 甚至在当前最小偏好下仍然 PAC-trap；
-这指向 libmachook 的 `MacWSIORegistryEntrySearchCFProperty` hook 中那一次 `CFEqual` 调用
-（而不是网络配置参数本身）。本轮没有改 libmachook；要解决它需要按 AGENTS 的 RE 证据
-进一步确认该 CFEqual 的 GOT/指针认证路径并做一次受控的 arm64 + arm64e 重建/部署。
+该调用点位于 libmachook 的 `MacWSIORegistryEntrySearchCFProperty` hook，但崩溃发生在
+CFEqual 内部 +0x2FC，不能直接断言是 hook 的参数或认证调用方式有误。本轮没有改
+libmachook；round 23 的后续取证见
+[CFEQUAL_CRASH_DISASM_20261223.md](CFEQUAL_CRASH_DISASM_20261223.md)。
 
 ## 回滚
 

@@ -95,6 +95,9 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   A macOS configd wrapper was tried, crashed in CFMachPortCreate (iPadOS configd shares the same
   user/501 domain), and was removed. See
   [docs/NETWORKSETUP_PARTIAL_20261223.md](docs/NETWORKSETUP_PARTIAL_20261223.md).
+  Follow-up round-23 disassembly corrected the crash to CFEqual +0x2FC (not entry), verified the
+  hook's CFEqual call goes through an authenticated GOT stub, and recorded the failed lldb route:
+  [docs/CFEQUAL_CRASH_DISASM_20261223.md](docs/CFEQUAL_CRASH_DISASM_20261223.md).
 
 ## What was needed for TCC
 
@@ -146,6 +149,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/RUBY_MACPORTS_FIX_20261223.md](docs/RUBY_MACPORTS_FIX_20261223.md) | system Ruby arm64e stringio failure → working MacPorts Ruby 3.3 |
 | [docs/RUBY_OPTIONAL_EXTS_FIX_20261223.md](docs/RUBY_OPTIONAL_EXTS_FIX_20261223.md) | MacPorts libs completing Ruby openssl/zlib/psych/fiddle |
 | [docs/NETWORKSETUP_PARTIAL_20261223.md](docs/NETWORKSETUP_PARTIAL_20261223.md) | minimal preferences; networksetup partial; shared libmachook CFEqual PAC trap |
+| [docs/CFEQUAL_CRASH_DISASM_20261223.md](docs/CFEQUAL_CRASH_DISASM_20261223.md) | round-23 instruction-level follow-up on the CFEqual PAC trap |
 
 ## Caveats
 
