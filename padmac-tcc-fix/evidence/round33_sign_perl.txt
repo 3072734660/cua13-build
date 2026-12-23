@@ -1,0 +1,43 @@
+﻿=== SIGN MACPORTS PERL TREE ===
+-rwxr-xr-x 1 root wheel 25008 Dec 10 20:14 /var/jb/usr/macOS/bin/sign_installed.sh
+--- sign (log) ---
+sign_rc=0
+60 /var/mobile/round33_sign_perl.log
+  +trust  KR.bundle
+  +trust  JP.bundle
+  +trust  EBCDIC.bundle
+  +trust  Symbol.bundle
+  +trust  Byte.bundle
+  +trust  CN.bundle
+  +trust  TW.bundle
+  +trust  attributes.bundle
+  +trust  Cwd.bundle
+  +trust  Util.bundle
+  +trust  threads.bundle
+  +trust  shared.bundle
+  +trust  Piece.bundle
+  +trust  HiRes.bundle
+  +trust  POSIX.bundle
+  +trust  MD5.bundle
+  +trust  SHA.bundle
+  +trust  mmap.bundle
+  +trust  encoding.bundle
+  +trust  via.bundle
+  +trust  scalar.bundle
+  +trust  IO.bundle
+  +trust  mro.bundle
+  +trust  Hostname.bundle
+  +trust  Syslog.bundle
+  +trust  Dumper.bundle
+  +trust  re.bundle
+  keep    libperl.dylib
+
+Done. newly-trusted=52  already-trusted=2  skipped(non-Mach-O)=0  no-cdhash=0
+--- verify default perl modules ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+{"ok":1}
+json_rc=0
+B ok
+b_rc=0
+[verify rc=0]

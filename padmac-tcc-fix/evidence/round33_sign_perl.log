@@ -1,0 +1,60 @@
+Loaded 9921 existing trustcache entries.
+=== Signing custom path: /var/mnt/rootfs/opt/local (profile=system) ===
+
+==> /var/mnt/rootfs/opt/local
+  keep    perl5.34
+  +trust  GDBM_File.bundle
+  +trust  Opcode.bundle
+  +trust  DosGlob.bundle
+  +trust  Glob.bundle
+  +trust  Util.bundle
+  +trust  FieldHash.bundle
+  +trust  NDBM_File.bundle
+  +trust  Socket.bundle
+  +trust  Storable.bundle
+  +trust  Collate.bundle
+  +trust  Normalize.bundle
+  +trust  SDBM_File.bundle
+  +trust  DB_File.bundle
+  +trust  Call.bundle
+  +trust  FastCalc.bundle
+  +trust  Base64.bundle
+  +trust  Peek.bundle
+  +trust  SysV.bundle
+  +trust  B.bundle
+  +trust  Zlib.bundle
+  +trust  Bzip2.bundle
+  +trust  Langinfo.bundle
+  +trust  Fcntl.bundle
+  +trust  Encode.bundle
+  +trust  Unicode.bundle
+  +trust  KR.bundle
+  +trust  JP.bundle
+  +trust  EBCDIC.bundle
+  +trust  Symbol.bundle
+  +trust  Byte.bundle
+  +trust  CN.bundle
+  +trust  TW.bundle
+  +trust  attributes.bundle
+  +trust  Cwd.bundle
+  +trust  Util.bundle
+  +trust  threads.bundle
+  +trust  shared.bundle
+  +trust  Piece.bundle
+  +trust  HiRes.bundle
+  +trust  POSIX.bundle
+  +trust  MD5.bundle
+  +trust  SHA.bundle
+  +trust  mmap.bundle
+  +trust  encoding.bundle
+  +trust  via.bundle
+  +trust  scalar.bundle
+  +trust  IO.bundle
+  +trust  mro.bundle
+  +trust  Hostname.bundle
+  +trust  Syslog.bundle
+  +trust  Dumper.bundle
+  +trust  re.bundle
+  keep    libperl.dylib
+
+Done. newly-trusted=52  already-trusted=2  skipped(non-Mach-O)=0  no-cdhash=0

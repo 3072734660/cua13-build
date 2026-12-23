@@ -1,0 +1,23 @@
+﻿=== PERL 5.34 TEST ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+-rwxr-xr-x  1 root  wheel  169248 Dec 11 23:20 /usr/bin/perl
+-rwxr-xr-x  1 root  wheel  133936 Dec 11 23:20 /usr/bin/perl5.30
+-rwxr-xr-x  1 root  wheel  133936 Dec 16 22:22 /usr/bin/perl5.34
+/usr/bin/perl5.34: Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit executable x86_64] [arm64e:Mach-O 64-bit executable arm64e]
+/usr/bin/perl5.34 (for architecture x86_64):	Mach-O 64-bit executable x86_64
+/usr/bin/perl5.34 (for architecture arm64e):	Mach-O 64-bit executable arm64e
+---perl534-version---
+dyld[35365]: Library not loaded: /System/Library/Perl/5.34/darwin-thread-multi-2level/CORE/libperl.dylib
+  Referenced from: <7A0710BA-2A3F-3524-A635-5BC3E2E90259> /usr/bin/perl5.34
+  Reason: tried: '/System/Library/Perl/5.34/darwin-thread-multi-2level/CORE/libperl.dylib' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need '')), '/System/Volumes/Preboot/Cryptexes/OS/System/Library/Perl/5.34/darwin-thread-multi-2level/CORE/libperl.dylib' (no such file), '/System/Library/Perl/5.34/darwin-thread-multi-2level/CORE/libperl.dylib' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need '')), '/usr/local/lib/libperl.dylib' (no such file), '/usr/lib/libperl.dylib' (no such file, not in dyld cache)
+perl534_rc=0
+---perl534-eval---
+dyld[35382]: Library not loaded: /System/Library/Perl/5.34/darwin-thread-multi-2level/CORE/libperl.dylib
+  Referenced from: <7A0710BA-2A3F-3524-A635-5BC3E2E90259> /usr/bin/perl5.34
+  Reason: tried: '/System/Library/Perl/5.34/darwin-thread-multi-2level/CORE/libperl.dylib' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need '')), '/System/Volumes/Preboot/Cryptexes/OS/System/Library/Perl/5.34/darwin-thread-multi-2level/CORE/libperl.dylib' (no such file), '/System/Library/Perl/5.34/darwin-thread-multi-2level/CORE/libperl.dylib' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need '')), '/usr/local/lib/libperl.dylib' (no such file), '/usr/lib/libperl.dylib' (no such file, not in dyld cache)
+/bin/bash: line 6: 35382 Abort trap: 6           perl5.34 -e "print 1+1,\"\n\"" 2>&1
+perl534_eval_rc=134
+---libperl534---
+-rwxr-xr-x  1 root  wheel  6252512 May 13  2023 /System/Library/Perl/5.34/darwin-thread-multi-2level/CORE/libperl.dylib
+[outer rc=0]

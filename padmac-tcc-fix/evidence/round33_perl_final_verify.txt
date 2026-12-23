@@ -1,0 +1,13 @@
+﻿=== PERL FINAL VERIFY ===
+{ sec = 1796902013, usec = 935002 } Thu Dec 10 19:26:53 2026
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/usr/local/bin/perl
+path=/opt/local/bin/perl5.34 version=v5.34.3
+modules-ok
+B-ok
+[final verify rc=0]
+lrwxr-xr-x 1 root wheel 23 Dec 23 23:14 /var/mnt/rootfs/usr/local/bin/perl -> /opt/local/bin/perl5.34
+a9a164c25f5ce583d2e6da0007be02f9a2444fc40035a700c0fe6b508e52a537  /var/mnt/rootfs/usr/bin/perl
+4be31121c47919d9ba6672bcf9d5472140b7ec2bf3c73dc2199bef3aa1a2c0fc  /var/mnt/rootfs/opt/local/bin/perl5.34
+2d9014f49c51082dcbb33a4752cd02dce663c31c7cac577000dd728279b267ab  /var/mnt/rootfs/opt/local/lib/perl5/5.34/darwin-thread-multi-2level/CORE/libperl.dylib

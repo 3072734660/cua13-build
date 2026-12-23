@@ -1,0 +1,32 @@
+﻿=== INSTALL MACPORTS PERL 5.34 INTO /opt/local ===
+before:
+ls: 无法访问 '/opt': No such file or directory
+ls: 无法访问 '/opt/local': No such file or directory
+-rw-r--r-- 1 mobile mobile 16890327 Dec 23 23:14 /var/mobile/perl5.34-5.34.3_1.darwin_22.arm64.tbz2
+376c69b03237468ce79e02c73991020cad0f753f3b657663182e1f429210805f  /var/mobile/perl5.34-5.34.3_1.darwin_22.arm64.tbz2
+/var/jb/usr/bin/tar
+--- extract ---
+tar_rc=0
+-rwxr-xr-x 1 root wheel   34568 May 19  2024 /var/mnt/rootfs/opt/local/bin/perl5.34
+-r-xr-xr-x 1 root wheel 3393984 May 19  2024 /var/mnt/rootfs/opt/local/lib/perl5/5.34/darwin-thread-multi-2level/CORE/libperl.dylib
+--- run version ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+
+This is perl 5, version 34, subversion 3 (v5.34.3) built for darwin-thread-multi-2level
+
+Copyright 1987-2023, Larry Wall
+
+Perl may be copied only under the terms of either the Artistic License or the
+GNU General Public License, which may be found in the Perl 5 source kit.
+
+Complete documentation for Perl, including FAQ lists, should be found on
+this system using "man perl" or "perldoc perl".  If you have access to the
+Internet, point your browser at http://www.perl.org/, the Perl Home Page.
+
+[perl -v rc=0]
+--- run simple eval ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+2
+[perl eval rc=0]

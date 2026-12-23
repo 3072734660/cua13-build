@@ -1,0 +1,109 @@
+﻿=== SEARCH PERL/RUBY ALTERNATES ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+---top---
+drwxrwxr-x  8 root  admin  256 Dec 15 22:12 /Applications
+drwxr-xr-x  5 501   501    160 Dec 18 22:53 /Library/Developer/CommandLineTools
+drwxr-xr-x  2 root  wheel   64 May 13  2023 /opt
+---find---
+/usr/bin/perlivp
+/usr/bin/perlbug5.34
+/usr/bin/perlthanks5.34
+/usr/bin/perl5.30
+/usr/bin/perl
+/usr/bin/perlbug
+/usr/bin/perlivp5.34
+/usr/bin/perldoc5.30
+/usr/bin/perlthanks
+/usr/bin/perldoc
+/usr/bin/perlbug5.30
+/usr/bin/perlthanks5.30
+/usr/bin/perl5.34
+/usr/bin/perlivp5.30
+/usr/bin/perldoc5.34
+/usr/bin/ruby
+/usr/lib/ruby
+/usr/share/man/man1/perl5142delta.1
+/usr/share/man/man1/perl56delta5.34.1
+/usr/share/man/man1/perlfaq.1
+/usr/share/man/man1/perlwin325.30.1
+/usr/share/man/man1/perl587delta5.30.1
+/usr/share/man/man1/perlaix5.34.1
+/usr/share/man/man1/perl5121delta.1
+/usr/share/man/man1/perl5140delta5.30.1
+/usr/share/man/man1/perlunifaq.1
+/usr/share/man/man1/perl5122delta5.30.1
+/usr/share/man/man1/perlpodstyle5.34.1
+/usr/share/man/man1/perlcall5.34.1
+/usr/share/man/man1/perldata.1
+/usr/share/man/man1/perldebug.1
+/usr/share/man/man1/perlreguts5.34.1
+/usr/share/man/man1/perlfaq4.1
+/usr/share/man/man1/perltooc5.34.1
+/usr/share/man/man1/perldeprecation5.30.1
+/usr/share/man/man1/perl5005delta.1
+/usr/share/man/man1/perlthrtut.1
+/usr/share/man/man1/perlbug5.34.1
+/usr/share/man/man1/perl5202delta5.30.1
+/usr/share/man/man1/perlgov.1
+/usr/share/man/man1/perlperf5.34.1
+/usr/share/man/man1/perlstyle5.30.1
+/usr/share/man/man1/perl586delta.1
+/usr/share/man/man1/perlsource5.34.1
+/usr/share/man/man1/perlos4005.30.1
+/usr/share/man/man1/perlembed.1
+/usr/share/man/man1/perl5224delta5.34.1
+/usr/share/man/man1/perl5260delta5.30.1
+/usr/share/man/man1/perlfaq55.34.1
+/usr/share/man/man1/perlfaq75.30.1
+/usr/share/man/man1/perlstyle5.34.1
+/usr/share/man/man1/perlos4005.34.1
+/usr/share/man/man1/perlsource5.30.1
+/usr/share/man/man1/perl5202delta5.34.1
+/usr/share/man/man1/perlbug5.30.1
+/usr/share/man/man1/perlperf5.30.1
+/usr/share/man/man1/perlfaq55.30.1
+/usr/share/man/man1/perlhacktut.1
+/usr/share/man/man1/perlfaq75.34.1
+/usr/share/man/man1/perlcheat.1
+/usr/share/man/man1/perl5260delta5.34.1
+/usr/share/man/man1/perlpodstyle.1
+/usr/share/man/man1/perl5224delta5.30.1
+/usr/share/man/man1/perlreguts5.30.1
+/usr/share/man/man1/perlbs2000.1
+/usr/share/man/man1/perltooc5.30.1
+/usr/share/man/man1/perldeprecation5.34.1
+/usr/share/man/man1/perl5140delta5.34.1
+/usr/share/man/man1/perlcall5.30.1
+/usr/share/man/man1/perl5122delta5.34.1
+/usr/share/man/man1/perlrecharclass.1
+/usr/share/man/man1/perlpodstyle5.30.1
+/usr/share/man/man1/perlwin325.34.1
+/usr/share/man/man1/perlko.1
+/usr/share/man/man1/perl5241delta.1
+/usr/share/man/man1/perl56delta5.30.1
+/usr/share/man/man1/perl58delta.1
+/usr/share/man/man1/perlaix5.30.1
+/usr/share/man/man1/perltie.1
+/usr/share/man/man1/perl587delta5.34.1
+---main perl/ruby sizes---
+ls: /usr/bin/ruby2.6: No such file or directory
+-rwxr-xr-x  1 root  wheel  169248 Dec 11 23:20 /usr/bin/perl
+-rwxr-xr-x  1 root  wheel  133936 Dec 11 23:20 /usr/bin/perl5.30
+-r-xr-xr-x  1 root  wheel  167344 Dec 10 20:52 /usr/bin/ruby
+---archs---
+/usr/bin/perl:                                                           Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit executable x86_64] [arm64e:Mach-O 64-bit executable arm64e]
+/usr/bin/perl (for architecture x86_64):	Mach-O 64-bit executable x86_64
+/usr/bin/perl (for architecture arm64e):	Mach-O 64-bit executable arm64e
+/usr/bin/perl5.30:                                                       Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit executable x86_64] [arm64e:Mach-O 64-bit executable arm64e]
+/usr/bin/perl5.30 (for architecture x86_64):	Mach-O 64-bit executable x86_64
+/usr/bin/perl5.30 (for architecture arm64e):	Mach-O 64-bit executable arm64e
+/usr/bin/ruby:                                                           Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit executable x86_64] [arm64e:Mach-O 64-bit executable arm64e]
+/usr/bin/ruby (for architecture x86_64):	Mach-O 64-bit executable x86_64
+/usr/bin/ruby (for architecture arm64e):	Mach-O 64-bit executable arm64e
+/usr/bin/ruby2.6:                                                        cannot open `/usr/bin/ruby2.6' (No such file or directory)
+/usr/lib/libperl.dylib:                                                  cannot open `/usr/lib/libperl.dylib' (No such file or directory)
+/System/Library/Perl/5.30/darwin-thread-multi-2level/CORE/libperl.dylib: Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit dynamically linked shared library x86_64] [arm64e]
+/System/Library/Perl/5.30/darwin-thread-multi-2level/CORE/libperl.dylib (for architecture x86_64):	Mach-O 64-bit dynamically linked shared library x86_64
+/System/Library/Perl/5.30/darwin-thread-multi-2level/CORE/libperl.dylib (for architecture arm64e):	Mach-O 64-bit dynamically linked shared library arm64e
+[search rc=0]

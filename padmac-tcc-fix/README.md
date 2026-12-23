@@ -72,6 +72,12 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   fails (-400 on `/`, invalid operation on `/private/var`) and no `.Spotlight-V100` is
   created. Also confirmed system_profiler runs but lists no data types. See
   [docs/SPOTLIGHT_MDS_PARTIAL_20261223.md](docs/SPOTLIGHT_MDS_PARTIAL_20261223.md).
+- **Perl fixed with MacPorts Perl 5.34.** System Perl (5.30 and 5.34) cannot load its
+  arm64e libperl; the MacPorts thin-arm64 build depends only on its own libperl and
+  libSystem. Extracted to `/opt/local`, symlinked `/usr/local/bin/perl` →
+  `/opt/local/bin/perl5.34`, signed 52 new bundles with `sign_installed.sh`. Verified
+  default `perl` = v5.34.3, `1+1`→2, `JSON::PP`, `Digest::SHA`, `POSIX`, `B`. See
+  [docs/PERL_MACPORTS_FIX_20261223.md](docs/PERL_MACPORTS_FIX_20261223.md).
 
 ## What was needed for TCC
 
@@ -110,12 +116,14 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [scripts/run_bash/](scripts/run_bash) | `run_bash.sh` before/after PATH fix (`before-pathfix-20261223` / `after-pathfix-20261223`) |
 | [scripts/diskmanagementd/](scripts/diskmanagementd) | partial macOS `diskmanagementd` wrapper plist |
 | [scripts/mds/](scripts/mds) | partial macOS mds / mds_stores wrappers for Spotlight |
+| [scripts/perl/](scripts/perl) | MacPorts Perl 5.34 install, symlink, sign and verification scripts |
 | [docs/3D_WORKSPACE_AMFI_FIX_20261223.md](docs/3D_WORKSPACE_AMFI_FIX_20261223.md) | AMFI 0x20 fix for the 3d workspace's five apps |
 | [docs/FILES_MAPPING_PADMAC_FIX_20261223.md](docs/FILES_MAPPING_PADMAC_FIX_20261223.md) | Files ⇄ Desktop mapping, padmac rename, reverse folder upload |
 | [docs/ORCASLICER_CONFIG_WIZARD_FIX_20261223.md](docs/ORCASLICER_CONFIG_WIZARD_FIX_20261223.md) | blank/uncloseable OrcaSlicer configuration wizard |
 | [docs/RUN_BASH_PATH_FIX_20261223.md](docs/RUN_BASH_PATH_FIX_20261223.md) | default `run_bash.sh` PATH missing `/usr/local/bin` (sudo/git/open) |
 | [docs/DISKMANAGEMENTD_PARTIAL_20261223.md](docs/DISKMANAGEMENTD_PARTIAL_20261223.md) | partial `diskutil list` recovery; daemon SIGTRAP and hdiutil gap remain |
 | [docs/SPOTLIGHT_MDS_PARTIAL_20261223.md](docs/SPOTLIGHT_MDS_PARTIAL_20261223.md) | Spotlights mds services now run; indexing still unknown |
+| [docs/PERL_MACPORTS_FIX_20261223.md](docs/PERL_MACPORTS_FIX_20261223.md) | system Perl arm64e load failure → working MacPorts Perl 5.34 |
 
 ## Caveats
 

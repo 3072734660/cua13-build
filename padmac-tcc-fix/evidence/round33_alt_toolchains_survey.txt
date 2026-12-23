@@ -1,0 +1,42 @@
+﻿=== ALT TOOLCHAIN SURVEY ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+---dirs---
+ls: /opt/homebrew/bin: No such file or directory
+ls: /opt/local/bin: No such file or directory
+drwxr-xr-x  24 root  wheel  768 Dec 23 22:46 /usr/local/bin
+---perl/ruby files in alt dirs---
+ls: /opt/homebrew/bin/perl*: No such file or directory
+ls: /opt/homebrew/bin/ruby*: No such file or directory
+ls: /opt/local/bin/perl*: No such file or directory
+ls: /opt/local/bin/python3*: No such file or directory
+ls: /opt/local/bin/ruby*: No such file or directory
+---which without alt---
+/usr/bin/perl
+/usr/bin/ruby
+---with opt local---
+/usr/bin/perl
+/usr/bin/ruby
+dyld[35097]: Library not loaded: /System/Library/Perl/5.30/darwin-thread-multi-2level/CORE/libperl.dylib
+  Referenced from: <8A27FBDC-29E4-3E0D-A76B-D564997FCBAB> /usr/bin/perl5.30
+  Reason: tried: '/System/Library/Perl/5.30/darwin-thread-multi-2level/CORE/libperl.dylib' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need '')), '/System/Volumes/Preboot/Cryptexes/OS/System/Library/Perl/5.30/darwin-thread-multi-2level/CORE/libperl.dylib' (no such file), '/System/Library/Perl/5.30/darwin-thread-multi-2level/CORE/libperl.dylib' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need '')), '/usr/local/lib/libperl.dylib' (no such file), '/usr/lib/libperl.dylib' (no such file, not in dyld cache)
+perl_rc=0
+ruby 2.6.10p210 (2022-04-12 revision 67958) [universal.arm64e-darwin22]
+ruby_rc=0
+	from /System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib/ruby/2.6.0/rubygems.rb:116:in `<top (required)>'
+	from <internal:gem_prelude>:2:in `require'
+	from <internal:gem_prelude>:2:in `<internal:gem_prelude>'
+ruby_str_rc=0
+---with homebrew---
+/usr/bin/perl
+/usr/bin/ruby
+dyld[35194]: Library not loaded: /System/Library/Perl/5.30/darwin-thread-multi-2level/CORE/libperl.dylib
+  Referenced from: <8A27FBDC-29E4-3E0D-A76B-D564997FCBAB> /usr/bin/perl5.30
+  Reason: tried: '/System/Library/Perl/5.30/darwin-thread-multi-2level/CORE/libperl.dylib' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need '')), '/System/Volumes/Preboot/Cryptexes/OS/System/Library/Perl/5.30/darwin-thread-multi-2level/CORE/libperl.dylib' (no such file), '/System/Library/Perl/5.30/darwin-thread-multi-2level/CORE/libperl.dylib' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need '')), '/usr/local/lib/libperl.dylib' (no such file), '/usr/lib/libperl.dylib' (no such file, not in dyld cache)
+perl_rc=0
+ruby 2.6.10p210 (2022-04-12 revision 67958) [universal.arm64e-darwin22]
+ruby_rc=0
+---port/brew presence---
+ls: /opt/homebrew/bin/brew: No such file or directory
+ls: /opt/local/bin/port: No such file or directory
+[survey rc=1]
