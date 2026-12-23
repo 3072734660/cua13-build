@@ -9,7 +9,7 @@ kind: "package-reference"
 
 **License:** this repository is licensed under [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE) — source-available, not OSI open source. Third-party Cua Driver and Lucide notices are preserved in `LICENSE.cua-driver` and `LICENSE.computer-use-icon`.
 
-**macOS 13 / padmac runtime fixes (Settings white screen, Accessibility / Screen Recording TCC):** see [padmac-tcc-fix/README.md](padmac-tcc-fix/README.md).
+**macOS 13 / padmac runtime fixes (Settings white screen, Accessibility / Screen Recording TCC, AppleScript/input, 3d app AMFI, Files↔Desktop mapping, OrcaSlicer wizard):** see [padmac-tcc-fix/README.md](padmac-tcc-fix/README.md).
 
 English | [中文](README.zh.md)
 

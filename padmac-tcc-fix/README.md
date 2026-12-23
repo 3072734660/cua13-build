@@ -29,6 +29,29 @@ and the CUA app-directed `pressKey`/`typeText` were verified to type into a real
 `useSystemInput:true` (global `CGEventPost` HID tap) still does not deliver on padmac — use the default
 app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md).
 
+**Additional 2026-12-23 device fixes:**
+
+- **3d workspace — AMFI 0x20 fixed for all five extracted apps.** FreeCAD, OrcaSlicer,
+  QGroundControl, Betaflight Configurator and OpenSCAD had been blocked because AMFI rejected
+  their vendor dylibs. Running padmac's existing `sign_installed.sh <app>` (third-party-nonplatform
+  profile: merged main-executable entitlements, empty ad-hoc dylib signatures, per-slice
+  `jbctl trustcache add`) fixed all five; each opened its real window. See
+  [docs/3D_WORKSPACE_AMFI_FIX_20261223.md](docs/3D_WORKSPACE_AMFI_FIX_20261223.md) and the
+  `evidence/after_*.png` screenshots.
+- **iPad Files ⇄ macOS Desktop — renamed `padmac`, all six folders, reverse new-folder upload.**
+  FileProvider cannot enumerate the bindfs 桌面/文稿/下载 mounts, so the old implementation only
+  had hardlink mirrors for three of the six Desktop folders. Added full hardlink mirrors for
+  `3d/deepseek/llm/llm-tools/stellaros/stellaros-tools`, changed the mirror root to `padmac`,
+  made the root `root:mobile 1775` so Files can create folders, and added adoption of new
+  iPad-created folders into macOS `~/Desktop` (verified end-to-end). See
+  [docs/FILES_MAPPING_PADMAC_FIX_20261223.md](docs/FILES_MAPPING_PADMAC_FIX_20261223.md) and
+  `scripts/files_mapping/` (original script, generator and generated script).
+- **OrcaSlicer first-run configuration wizard could not be closed.** The modal window had no
+  close button because `firstguide.finish` was unset; `presets.machine` was `Default Printer`
+  so the wizard was invoked on every launch. Added `firstguide.finish=true` (close button now
+  appears) and terminated the stuck instance. Setting a machine name alone did not persist.
+  See [docs/ORCASLICER_CONFIG_WIZARD_FIX_20261223.md](docs/ORCASLICER_CONFIG_WIZARD_FIX_20261223.md).
+
 ## What was needed for TCC
 
 1. `com.apple.tccd.system` was not running. A `launchdchrootexec` LaunchDaemon wrapper starts the
@@ -62,6 +85,10 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [scripts/apply_settings_whitescreen_fix.sh](scripts/apply_settings_whitescreen_fix.sh) | idempotent permissions + vnode alias fix |
 | [scripts/test_cua13_real_ax.py](scripts/test_cua13_real_ax.py) | protocol test: capabilities → getApp → listWindows → getState → screenshot |
 | [scripts/test_cua13_getcaps.py](scripts/test_cua13_getcaps.py), [scripts/start_cua13_server.py](scripts/start_cua13_server.py) | helpers used by the test |
+| [scripts/files_mapping/](scripts/files_mapping) | original `macws_shared_folders.sh`, `build_padmac_script.py`, final `macws_shared_folders.padmac.sh` (padmac rename + six mirrors + reverse upload) |
+| [docs/3D_WORKSPACE_AMFI_FIX_20261223.md](docs/3D_WORKSPACE_AMFI_FIX_20261223.md) | AMFI 0x20 fix for the 3d workspace's five apps |
+| [docs/FILES_MAPPING_PADMAC_FIX_20261223.md](docs/FILES_MAPPING_PADMAC_FIX_20261223.md) | Files ⇄ Desktop mapping, padmac rename, reverse folder upload |
+| [docs/ORCASLICER_CONFIG_WIZARD_FIX_20261223.md](docs/ORCASLICER_CONFIG_WIZARD_FIX_20261223.md) | blank/uncloseable OrcaSlicer configuration wizard |
 
 ## Caveats
 
