@@ -1,0 +1,3 @@
+﻿=== CLEANUP SYSTEM EVENTS TEST ===
+31313 /System/Library/CoreServices/System Events.app/Contents/MacOS/System Events
+after:

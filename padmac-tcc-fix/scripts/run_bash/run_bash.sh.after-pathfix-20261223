@@ -1,0 +1,24 @@
+#!/var/jb/bin/bash
+# Run the locale assignment inside the chroot: the iOS host bash has no
+# en_US.UTF-8 locale and would print a setlocale warning before chroot.
+lang=${LANG:-en_US.UTF-8}
+lc_all=${LC_ALL:-$lang}
+# The iOS-side environment often carries HOME=/var/jb/var/root (a placeholder
+# without the real Preferences). The passwd root home in the chroot is
+# /var/root -> /private/var/root; use it unless the caller gave another
+# explicit home (e.g. HOME=/Users/root for a specific account).
+home=${HOME:-}
+case "$home" in
+    ""|/var/jb/var/root) home=/private/var/root ;;
+esac
+# The jailbreak host PATH does not include the chroot's compatibility wrappers
+# (sudo, git, open, python3, clang, ...). Without /usr/local/bin, commands fall
+# back to the stock /usr/bin versions whose missing arm64e dependencies fail.
+path=${PATH:-/usr/bin:/bin:/usr/sbin:/sbin}
+case ":$path:" in
+    *:/usr/local/bin:*) ;;
+    *) path=/usr/local/bin:$path ;;
+esac
+export PATH="$path"
+exec /var/jb/usr/macOS/bin/launchdchrootexec 0 0 /var/mnt/rootfs \
+    /usr/bin/env "LANG=$lang" "LC_ALL=$lc_all" "HOME=$home" /bin/bash "$@"

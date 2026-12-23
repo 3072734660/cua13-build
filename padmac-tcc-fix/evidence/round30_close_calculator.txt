@@ -1,0 +1,3 @@
+﻿=== CLOSE TEST CALCULATOR ===
+30511 /System/Applications/Calculator.app/Contents/MacOS/Calculator
+after:

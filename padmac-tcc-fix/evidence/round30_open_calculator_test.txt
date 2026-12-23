@@ -1,0 +1,71 @@
+﻿=== OPEN -A CALCULATOR TEST ===
+before:
+wrapper:
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/usr/local/bin/open
+#!/bin/bash
+# MacPad compatibility `open`: LaunchServices' RunningBoard request from the
+# chroot still fails (RBSAssertionErrorDomain code 2), while hostd's validated
+# launch-path already opens applications. Use that path for -a/-b; forward
+# every other invocation unchanged to the stock /usr/bin/open.
+orig=/usr/bin/open
+probe=/usr/local/bin/macws_control_probe
+
+if [ $# -ge 2 ] && { [ "$1" = "-a" ] || [ "$1" = "-b" ]; }; then
+    mode=$1; target=$2; shift 2
+    app=
+    if [ "$mode" = "-a" ]; then
+        if [ -d "$target" ]; then
+            app=$target
+        elif [ -d "$target.app" ]; then
+            app=$target.app
+        else
+            for d in /System/Applications /Applications \
+                /System/Library/CoreServices /Applications/Utilities \
+                /System/Applications/Utilities \
+                /System/Library/CoreServices/Applications; do
+                if [ -d "$d/$target.app" ]; then
+                    app=$d/$target.app
+                    break
+                fi
+            done
+        fi
+    else
+        for d in /System/Applications /Applications \
+            /System/Library/CoreServices /Applications/Utilities \
+            /System/Applications/Utilities \
+            /System/Library/CoreServices/Applications; do
+            [ -d "$d" ] || continue
+            for info in "$d"/*.app/Contents/Info.plist; do
+                [ -f "$info" ] || continue
+                id=$(/usr/bin/defaults read "${info%/Contents/Info.plist}/Contents/Info" CFBundleIdentifier 2>/dev/null)
+                if [ "$id" = "$target" ]; then
+                    app=${info%/Contents/Info.plist}
+                    break 2
+                fi
+            done
+        done
+    fi
+    if [ -n "$app" ] && [ -d "$app" ] && [ $# -eq 0 ]; then
+        reply=$("$probe" launch-path "$app" 2>&1)
+        rc=$?
+        if [ $rc -eq 0 ] && [[ "$reply" == *'ok=yes'* ]]; then
+            exit 0
+        fi
+        echo "open: hostd launch failed: $reply" >&2
+        exit 1
+    fi
+    if [ -n "$app" ] && [ $# -gt 0 ]; then
+        echo "open: compatibility wrapper currently supports only simple -a/-b launches" >&2
+        exit 2
+    fi
+fi
+exec "$orig" "$@"
+run:
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+open_rc=0
+[command rc=0]
+after:
+30511 /System/Applications/Calculator.app/Contents/MacOS/Calculator

@@ -51,6 +51,13 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   so the wizard was invoked on every launch. Added `firstguide.finish=true` (close button now
   appears) and terminated the stuck instance. Setting a machine name alone did not persist.
   See [docs/ORCASLICER_CONFIG_WIZARD_FIX_20261223.md](docs/ORCASLICER_CONFIG_WIZARD_FIX_20261223.md).
+- **`run_bash.sh` default PATH dropped `/usr/local/bin`.** The `sudo`, `git`, `open`, clang and
+  Python wrappers created on 2026-12-20 still existed, but a plain `run_bash.sh -c` call inherited
+  the jailbreak PATH without `/usr/local/bin`. That made the stock `/usr/bin/sudo` fail in PAM and
+  `/usr/bin/git` fail on `libxcrun`. Prepended `/usr/local/bin` after saving
+  `/var/jb/usr/macOS/bin/run_bash.sh.pre-pathfix-20261223`; with the default invocation restored:
+  `sudo -n id -u` → 0, `git 2.39.2`, `xcrun`, and `open -a Calculator` → rc 0 (Calculator appeared).
+  See [docs/RUN_BASH_PATH_FIX_20261223.md](docs/RUN_BASH_PATH_FIX_20261223.md).
 
 ## What was needed for TCC
 
@@ -86,9 +93,11 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [scripts/test_cua13_real_ax.py](scripts/test_cua13_real_ax.py) | protocol test: capabilities → getApp → listWindows → getState → screenshot |
 | [scripts/test_cua13_getcaps.py](scripts/test_cua13_getcaps.py), [scripts/start_cua13_server.py](scripts/start_cua13_server.py) | helpers used by the test |
 | [scripts/files_mapping/](scripts/files_mapping) | original `macws_shared_folders.sh`, `build_padmac_script.py`, final `macws_shared_folders.padmac.sh` (padmac rename + six mirrors + reverse upload) |
+| [scripts/run_bash/](scripts/run_bash) | `run_bash.sh` before/after PATH fix (`before-pathfix-20261223` / `after-pathfix-20261223`) |
 | [docs/3D_WORKSPACE_AMFI_FIX_20261223.md](docs/3D_WORKSPACE_AMFI_FIX_20261223.md) | AMFI 0x20 fix for the 3d workspace's five apps |
 | [docs/FILES_MAPPING_PADMAC_FIX_20261223.md](docs/FILES_MAPPING_PADMAC_FIX_20261223.md) | Files ⇄ Desktop mapping, padmac rename, reverse folder upload |
 | [docs/ORCASLICER_CONFIG_WIZARD_FIX_20261223.md](docs/ORCASLICER_CONFIG_WIZARD_FIX_20261223.md) | blank/uncloseable OrcaSlicer configuration wizard |
+| [docs/RUN_BASH_PATH_FIX_20261223.md](docs/RUN_BASH_PATH_FIX_20261223.md) | default `run_bash.sh` PATH missing `/usr/local/bin` (sudo/git/open) |
 
 ## Caveats
 

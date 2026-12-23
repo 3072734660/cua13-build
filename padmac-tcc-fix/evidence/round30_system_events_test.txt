@@ -1,0 +1,19 @@
+﻿=== SYSTEM EVENTS TEST ===
+before:
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+drwxr-xr-x  3 root  wheel  96 May 13  2023 /System/Library/CoreServices/System Events.app
+-rwxr-xr-x  1 root  wheel  496672 Dec 10 20:57 /System/Library/CoreServices/System Events.app/Contents/MacOS/System Events
+com.apple.systemevents
+launch via open wrapper:
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+open: hostd launch failed: ok=no launched-pid=0 message=custom-path 已启动，但 30 秒内没有发布可捕获的 AppKit 窗口
+after launch:
+31313 /System/Library/CoreServices/System Events.app/Contents/MacOS/System Events
+osascript System Events:
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+40:44: execution error: “System Events”遇到一个错误：应用程序没有运行。 (-600)
+osa_rc=1
+[script rc=0]

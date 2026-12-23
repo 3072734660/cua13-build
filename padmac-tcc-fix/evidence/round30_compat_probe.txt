@@ -1,0 +1,150 @@
+﻿=== HOST ===
+Wed Dec 23 22:42:21 CST 2026
+uid=501(mobile) gid=501(mobile) 组=501(mobile)
+{ sec = 1796902013, usec = 935002 } Thu Dec 10 19:26:53 2026
+/var/jb/usr/bin/timeout
+-rwxr-xr-x 1 root wheel 131632 Jun  2  2024 /var/jb/usr/bin/timeout
+10297 /System/Library/CoreServices/iconservicesagent
+18650 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+18892 /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder
+18897 /System/Library/CoreServices/SystemUIServer.app/Contents/MacOS/SystemUIServer
+18958 /System/Library/CoreServices/Dock.app/Contents/MacOS/Dock
+22413 /usr/libexec/securityd
+23274 /System/Library/CoreServices/iconservicesagent
+37110 /usr/sbin/securityd
+=== INSIDE ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+Darwin my-wjh-ipadpro 22.3.0 Darwin Kernel Version 22.3.0: Wed Jan  4 21:25:19 PST 2023; root:xnu-8792.82.2~1/RELEASE_ARM64_T8103 iPad13,5
+uid=0(root) gid=0(wheel) groups=0(wheel),1(daemon),2(kmem),3(sys),4(tty),5(operator),8(procview),9(procmod),20(staff),29(certusers),80(admin)
+HOME=/private/var/root LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8
+UTF-8
+/usr/bin/perl
+/usr/bin/ruby
+/usr/bin/osascript
+/usr/bin/security
+/usr/bin/mdutil
+/usr/sbin/diskutil
+/usr/bin/hdiutil
+/usr/sbin/networksetup
+/usr/bin/dscl
+/usr/bin/say
+/usr/sbin/system_profiler
+/usr/bin/afplay
+/usr/bin/xcrun
+/usr/bin/git
+[identity rc=0]
+=== perl ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+dyld[29082]: Library not loaded: /System/Library/Perl/5.30/darwin-thread-multi-2level/CORE/libperl.dylib
+  Referenced from: <8A27FBDC-29E4-3E0D-A76B-D564997FCBAB> /usr/bin/perl5.30
+  Reason: tried: '/System/Library/Perl/5.30/darwin-thread-multi-2level/CORE/libperl.dylib' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need '')), '/System/Volumes/Preboot/Cryptexes/OS/System/Library/Perl/5.30/darwin-thread-multi-2level/CORE/libperl.dylib' (no such file), '/System/Library/Perl/5.30/darwin-thread-multi-2level/CORE/libperl.dylib' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need '')), '/usr/local/lib/libperl.dylib' (no such file), '/usr/lib/libperl.dylib' (no such file, not in dyld cache)
+[perl rc=134]
+=== ruby ===
+main: line 15: 29080 Abort trap: 6           timeout 20 sudo -n /var/jb/bin/bash /var/jb/usr/macOS/bin/run_bash.sh -c "$cmd" 2>&1
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+ruby 2.6.10p210 (2022-04-12 revision 67958) [universal.arm64e-darwin22]
+[ruby rc=0]
+=== ruby_stringio ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib/ruby/2.6.0/rubygems/specification.rb:18:in `require': dlopen(/System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib/ruby/2.6.0/universal-darwin22/stringio.bundle, 0x0009): tried: '/System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib/ruby/2.6.0/universal-darwin22/stringio.bundle' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need '')), '/System/Volumes/Preboot/Cryptexes/OS/System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib/ruby/2.6.0/universal-darwin22/stringio.bundle' (no such file), '/System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib/ruby/2.6.0/universal-darwin22/stringio.bundle' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need '')) - /System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib/ruby/2.6.0/universal-darwin22/stringio.bundle (LoadError)
+	from /System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib/ruby/2.6.0/rubygems/specification.rb:18:in `<top (required)>'
+	from /System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib/ruby/2.6.0/rubygems.rb:1365:in `require'
+	from /System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib/ruby/2.6.0/rubygems.rb:1365:in `<module:Gem>'
+	from /System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib/ruby/2.6.0/rubygems.rb:116:in `<top (required)>'
+	from <internal:gem_prelude>:2:in `require'
+	from <internal:gem_prelude>:2:in `<internal:gem_prelude>'
+[ruby_stringio rc=1]
+=== osascript_basic ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+2
+[osascript_basic rc=0]
+=== osascript_finder ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+Finder
+[osascript_finder rc=0]
+=== osascript_sysevents ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+40:44: execution error: 发生“-10810”类型错误。 (-10810)
+[osascript_sysevents rc=1]
+=== security_default ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+    "/Users/root/Library/Keychains/login.keychain-db"
+[security_default rc=0]
+=== mdutil ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+Spotlight server is disabled.
+[mdutil rc=0]
+=== diskutil ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+Could not start up a DiskManagement session
+[diskutil rc=1]
+=== hdiutil ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+framework       : 628.100.8
+driver          : 628.40.2
+[hdiutil rc=0]
+=== networksetup ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+cp: /Library/Preferences/SystemConfiguration/preferences.plist: No such file or directory
+Wi-Fi is not a recognized network service.
+** Error: The parameters were not valid.
+[networksetup rc=4]
+=== dscl ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+Operation failed with error: eServerError
+[dscl rc=70]
+=== system_profiler ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+[system_profiler rc=0]
+=== dscacheutil ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+name: localhost
+ip_address: 127.0.0.1
+
+name: broadcasthost
+ip_address: 255.255.255.255
+
+name: localhost
+ipv6_address: ::1
+
+[dscacheutil rc=0]
+=== say ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+[say rc=124]
+=== afplay ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+[afplay rc=0]
+=== sudo ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+sudo: sudo_conf_read_v1: clearing SUDO_CONF_PLUGINS due to CS_INSTALLER
+sudo: unable to initialize PAM: State not recoverable
+[sudo rc=1]
+=== git ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+xcrun: error: unable to load libxcrun (dlopen(/Library/Developer/CommandLineTools/usr/lib/libxcrun.dylib, 0x0005): tried: '/Library/Developer/CommandLineTools/usr/lib/libxcrun.dylib' (fat file, but missing compatible architecture (have 'x86_64,arm64,arm64e', need '')), '/System/Volumes/Preboot/Cryptexes/OS/Library/Developer/CommandLineTools/usr/lib/libxcrun.dylib' (no such file), '/Library/Developer/CommandLineTools/usr/lib/libxcrun.dylib' (fat file, but missing compatible architecture (have 'x86_64,arm64,arm64e', need ''))).
+[git rc=1]
+=== xcrun ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/Library/Developer/CommandLineTools/usr/bin/clang
+[xcrun rc=0]
+=== DONE ===

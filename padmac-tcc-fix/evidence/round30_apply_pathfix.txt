@@ -1,0 +1,14 @@
+﻿=== BEFORE ===
+-rwxr-xr-x 1 root   wheel   727 Dec 20 21:55 /var/jb/usr/macOS/bin/run_bash.sh
+-rw-r--r-- 1 mobile mobile 1114 Dec 23 22:44 /var/mobile/run_bash.round30.sh
+0642f0dcbe1ddf3cf26007d3710192688655f05ac9a1420db813d33497eac59e  /var/jb/usr/macOS/bin/run_bash.sh
+2bdca5d7793267f0b041fa1bc8088d66031fd1e0c57c3fa4bba63fe2cc0b4cc1  /var/mobile/run_bash.round30.sh
+backup created: /var/jb/usr/macOS/bin/run_bash.sh.pre-pathfix-20261223
+      2 0642f0dcbe1ddf3cf26007d3710192688655f05ac9a1420db813d33497eac59e
+=== AFTER ===
+-rwxr-xr-x 1 root wheel 1114 Dec 23 22:44 /var/jb/usr/macOS/bin/run_bash.sh
+-rwxr-xr-x 1 root wheel  727 Dec 20 21:55 /var/jb/usr/macOS/bin/run_bash.sh.pre-pathfix-20261223
+2bdca5d7793267f0b041fa1bc8088d66031fd1e0c57c3fa4bba63fe2cc0b4cc1  /var/jb/usr/macOS/bin/run_bash.sh
+0642f0dcbe1ddf3cf26007d3710192688655f05ac9a1420db813d33497eac59e  /var/jb/usr/macOS/bin/run_bash.sh.pre-pathfix-20261223
+=== READBACK ===
+chroot: Operation not permitted

@@ -1,0 +1,28 @@
+﻿=== PATHFIX TEST ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+PATH=/usr/local/bin:/var/jb/usr/bin:/var/jb/usr/sbin:/var/jb/bin:/usr/bin:/usr/sbin:/bin:/sbin
+---which---
+/usr/local/bin/sudo
+/usr/local/bin/git
+/usr/bin/xcrun
+/usr/local/bin/clang
+/usr/local/bin/python3
+---sudo---
+0
+rc=0
+---git---
+git version 2.39.2 (Apple Git-143)
+rc=0
+---xcrun---
+/Library/Developer/CommandLineTools/usr/bin/clang
+rc=0
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk
+rc=0
+---python---
+Python 3.13.12
+rc=0
+---clang---
+Apple clang version 14.0.3 (clang-1403.0.22.14.1)
+rc=0
+[rc=0]
