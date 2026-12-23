@@ -1,0 +1,37 @@
+﻿=== SIGN DISKIMAGESIOD AND RETRY ===
+--- pre job state ---
+-	0	com.apple.diskimagesiod
+-	0	com.apple.diskimagesiod.ram
+-	-9	com.macwsguide.macos-diskimagesiod
+--- sign_installed ---
+Loaded 10108 existing trustcache entries.
+=== Signing custom path: /var/mnt/rootfs/usr/libexec/diskimagesiod (profile=system) ===
+skip (not found): /var/mnt/rootfs/usr/libexec/diskimagesiod
+
+Done. newly-trusted=0  already-trusted=0  skipped(non-Mach-O)=0  no-cdhash=0
+--- after path sign (no-op?) ---
+--- job state after sign ---
+-	0	com.apple.diskimagesiod
+-	0	com.apple.diskimagesiod.ram
+-	-9	com.macwsguide.macos-diskimagesiod
+70070       00:00 grep -i diskimagesiod
+--- try kickstart our job ---
+-	0	com.apple.diskimagesiod
+-	0	com.apple.diskimagesiod.ram
+-	-9	com.macwsguide.macos-diskimagesiod
+70138       00:00 grep -i diskimagesiod
+--- err tail ---
+[launchdchrootexec] target=/usr/libexec/diskimagesiod arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-diskimagesiod
+[launchdchrootexec] target=/usr/libexec/diskimagesiod arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-diskimagesiod
+[launchdchrootexec] target=/usr/libexec/diskimagesiod arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-diskimagesiod
+[launchdchrootexec] target=/usr/libexec/diskimagesiod arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-diskimagesiod
+--- hdiutil create retry ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+hdiutil: create failed - 设备未配置
+rc=1
+ls: /private/tmp/cua13_r43_test.dmg: No such file or directory

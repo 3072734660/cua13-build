@@ -1,0 +1,25 @@
+﻿=== FIND DISKIMAGESIOD ===
+-rwxr-xr-x 1 root wheel 2843856 Dec 10 20:55 /var/mnt/rootfs/usr/libexec/diskimagesiod
+-rwxr-xr-x 1 root wheel 2843856 Dec 10 20:55 /var/mnt/rootfs/usr/libexec/diskimagesiod
+   886852   2780 -rwxr-xr-x   1 root     wheel     2843856 Dec 10 20:55 /var/mnt/rootfs/usr/libexec/diskimagesiod
+   404250      4 -rw-r--r--   1 root     wheel         272 May 13  2023 /var/mnt/rootfs/usr/share/man/man8/diskimagesiod.8
+   763122      4 -rw-r--r--   1 root     wheel         722 May 13  2023 /var/mnt/rootfs/System/Library/LaunchDaemons/com.apple.diskimagesiod.plist
+   763185      4 -rw-r--r--   1 root     wheel         696 May 13  2023 /var/mnt/rootfs/System/Library/LaunchDaemons/com.apple.diskimagesiod.ram.plist
+   763241      4 -rw-r--r--   1 root     wheel         617 May 13  2023 /var/mnt/rootfs/System/Library/LaunchDaemons/com.apple.diskimagesiod.spb.plist
+   598984      4 -rw-r--r--   1 root     wheel        3724 May 13  2023 /var/mnt/rootfs/System/Library/Sandbox/Profiles/com.apple.diskimagescontroller.sb
+   599021      4 -rw-r--r--   1 root     wheel        2296 May 13  2023 /var/mnt/rootfs/System/Library/Sandbox/Profiles/com.apple.diskimagesiod.sb
+   688655      0 drwxr-xr-x   5 root     wheel         160 May 13  2023 /var/mnt/rootfs/System/Library/PrivateFrameworks/DiskImages.framework
+   688656      0 lrwxrwxrwx   1 root     wheel          27 May 13  2023 /var/mnt/rootfs/System/Library/PrivateFrameworks/DiskImages.framework/DiskImages -> Versions/Current/DiskImages
+   684064      0 drwxr-xr-x   6 root     wheel         192 May 13  2023 /var/mnt/rootfs/System/Library/PrivateFrameworks/DiskImages2.framework
+   684065      0 lrwxrwxrwx   1 root     wheel          28 May 13  2023 /var/mnt/rootfs/System/Library/PrivateFrameworks/DiskImages2.framework/DiskImages2 -> Versions/Current/DiskImages2
+   777064      4 -rw-r--r--   1 root     wheel         351 May 13  2023 /var/mnt/rootfs/System/Library/CacheDelete/com.apple.diskimagesiod.CacheDelete.plist
+   578097      0 drwxr-xr-x   3 root     wheel          96 May 13  2023 /var/mnt/rootfs/System/Library/Extensions/AppleDiskImages2.kext
+   844920      0 drwxr-x---   3 _diskimagesiod _diskimagesiod       96 May 13  2023 /var/mnt/rootfs/private/var/db/diskimagesiod
+---inside---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+-rwxr-xr-x  1 root  wheel  2843856 Dec 10 20:55 /usr/libexec/diskimagesiod
+total 0
+drwxr-xr-x  45 root  wheel  1440 May 13  2023 Resources
+drwxr-xr-x   3 root  wheel    96 May 13  2023 XPCServices
+drwxr-xr-x   3 root  wheel    96 May 13  2023 _CodeSignature

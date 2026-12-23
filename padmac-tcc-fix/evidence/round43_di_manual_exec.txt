@@ -1,0 +1,6 @@
+﻿=== MANUAL DI EXEC ===
+63e2539e34008c4d60700ea16123f851db205ecd8e85844982e6689ad9bb7dd3  /var/mnt/rootfs/usr/libexec/diskimagesiod
+63e2539e34008c4d60700ea16123f851db205ecd8e85844982e6689ad9bb7dd3  /var/jb/var/mobile/r43_diskimagesiod_pre_sign
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/libexec/diskimagesiod arch=arm64e insert=/usr/local/lib/libmachook.dylib
+manual_rc=0

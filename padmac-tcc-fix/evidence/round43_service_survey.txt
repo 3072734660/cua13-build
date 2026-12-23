@@ -1,0 +1,20 @@
+﻿=== ROUND43 SERVICE SURVEY ===
+18546	0	com.macwsguide.macos-diskarbitrationd
+65736	-5	com.macwsguide.macos-diskmanagementd
+-	0	com.apple.diskimagesiod
+-	0	com.apple.diskimagesiod.ram
+-	0	com.apple.speechmodeltrainingd
+22456	0	com.apple.corespeechd
+32665	0	com.apple.diskarbitrationd
+---rootfs-launchds---
+com.apple.diskarbitrationd.plist
+com.apple.diskimagesiod.plist
+com.apple.diskimagesiod.ram.plist
+com.apple.diskimagesiod.spb.plist
+com.apple.opendirectoryd.plist
+---ours---
+com.macwsguide.diskmanagementd.plist
+com.macwsguide.macos-diskarbitrationd.plist
+---procs---
+18546    05:17:47 /usr/libexec/diskarbitrationd
+32665    01:39:59 /usr/libexec/diskarbitrationd

@@ -1,0 +1,15 @@
+﻿=== ROLLBACK DISKIMAGESIOD WRAPPER ===
+unload_rc=0
+--- launchctl after ---
+-	0	com.apple.diskimagesiod
+-	0	com.apple.diskimagesiod.ram
+--- plist removed? ---
+ls: 无法访问 '/var/jb/usr/macOS/LaunchDaemons/com.macwsguide.macos-diskimagesiod.plist': No such file or directory
+--- sha of binary vs pre-sign backup ---
+63e2539e34008c4d60700ea16123f851db205ecd8e85844982e6689ad9bb7dd3  /var/mnt/rootfs/usr/libexec/diskimagesiod
+63e2539e34008c4d60700ea16123f851db205ecd8e85844982e6689ad9bb7dd3  /var/jb/var/mobile/r43_diskimagesiod_pre_sign
+--- still hdiutil fail? ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+hdiutil: create failed - 设备未配置
+rc=1

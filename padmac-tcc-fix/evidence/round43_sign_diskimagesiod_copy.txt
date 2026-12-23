@@ -1,0 +1,57 @@
+﻿=== SIGN DISKIMAGESIOD COPY AND INSTALL ===
+old sha256:
+63e2539e34008c4d60700ea16123f851db205ecd8e85844982e6689ad9bb7dd3  /var/jb/var/mobile/r43_diskimagesiod_pre_sign
+old cdhash:
+CandidateCDHash sha1=c2ad6f6e8b8b4a17a12a0f32b32c9ab13310286d
+CandidateCDHashFull sha1=c2ad6f6e8b8b4a17a12a0f32b32c9ab13310286d
+CandidateCDHash sha256=635d79008c103e238df56e482c8c40ef7d267dc6
+CandidateCDHashFull sha256=635d79008c103e238df56e482c8c40ef7d267dc6ff5b44f96d04904b72e5bfd1
+CDHash=635d79008c103e238df56e482c8c40ef7d267dc6
+--- sign temporary directory ---
+Loaded 10108 existing trustcache entries.
+=== Signing custom path: /var/mnt/rootfs/private/tmp/r43_diskimagesiod_sign (profile=system) ===
+
+==> /var/mnt/rootfs/private/tmp/r43_diskimagesiod_sign
+  +trust  diskimagesiod
+
+Done. newly-trusted=1  already-trusted=0  skipped(non-Mach-O)=0  no-cdhash=0
+new cdhash:
+CandidateCDHash sha1=c2ad6f6e8b8b4a17a12a0f32b32c9ab13310286d
+CandidateCDHashFull sha1=c2ad6f6e8b8b4a17a12a0f32b32c9ab13310286d
+CandidateCDHash sha256=635d79008c103e238df56e482c8c40ef7d267dc6
+CandidateCDHashFull sha256=635d79008c103e238df56e482c8c40ef7d267dc6ff5b44f96d04904b72e5bfd1
+CDHash=635d79008c103e238df56e482c8c40ef7d267dc6
+--- install signed copy ---
+-rwxr-xr-x 1 root wheel 2843856 Dec 24 00:35 /var/mnt/rootfs/usr/libexec/diskimagesiod
+--- restart our job ---
+-	0	com.apple.diskimagesiod
+-	0	com.apple.diskimagesiod.ram
+-	-9	com.macwsguide.macos-diskimagesiod
+70692       00:00 grep -i diskimagesiod
+--- err tail ---
+[launchdchrootexec] target=/usr/libexec/diskimagesiod arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-diskimagesiod
+[launchdchrootexec] target=/usr/libexec/diskimagesiod arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-diskimagesiod
+[launchdchrootexec] target=/usr/libexec/diskimagesiod arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-diskimagesiod
+[launchdchrootexec] target=/usr/libexec/diskimagesiod arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-diskimagesiod
+[launchdchrootexec] target=/usr/libexec/diskimagesiod arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-diskimagesiod
+[launchdchrootexec] target=/usr/libexec/diskimagesiod arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-diskimagesiod
+[launchdchrootexec] target=/usr/libexec/diskimagesiod arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-diskimagesiod
+[launchdchrootexec] target=/usr/libexec/diskimagesiod arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-diskimagesiod
+[launchdchrootexec] target=/usr/libexec/diskimagesiod arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-diskimagesiod
+[launchdchrootexec] target=/usr/libexec/diskimagesiod arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-diskimagesiod
+--- hdiutil create retry ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+hdiutil: create failed - 设备未配置
+rc=1
+ls: /private/tmp/cua13_r43_test.dmg: No such file or directory

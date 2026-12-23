@@ -1,0 +1,120 @@
+﻿#!/bin/sh
+# sign_installed.sh — Sign and trustcache Mach-O binaries installed by MacPorts / Homebrew.
+#
+# Run from the iOS shell (NOT inside the chroot) after installing software with `port` or `brew`.
+# Trustcache entries are lost on every reboot; this script is safe to re-run at any time.
+# Already-trusted CDHashes are detected and skipped without calling jbctl again.
+#
+# Usage:
+#   sudo bash /var/jb/usr/macOS/bin/sign_installed.sh              # sign both MacPorts + Homebrew
+#   sudo bash /var/jb/usr/macOS/bin/sign_installed.sh macports     # MacPorts only
+#   sudo bash /var/jb/usr/macOS/bin/sign_installed.sh homebrew     # Homebrew only
+#   sudo bash /var/jb/usr/macOS/bin/sign_installed.sh /some/path   # arbitrary directory
+
+ENT=/var/jb/usr/macOS/bin/entitlements.plist
+LDID=/var/jb/usr/bin/ldid
+JBCTL=/var/jb/usr/bin/jbctl
+PYTHON=/var/jb/usr/bin/python3
+ENTITLEMENT_MERGER=/var/jb/usr/macOS/bin/merge_third_party_entitlements.py
+ROOTFS=/var/mnt/rootfs
+SIGN_ENT=$ENT
+SIGN_PROFILE=system
+APP_ENT=""
+
+# ── snapshot current trustcache so we can skip already-trusted entries ────────
+
+TC_CACHE=$(mktemp /tmp/tc_cache.XXXXXX)
+# Dopamine's jbctl `list` subcommand silently returns an empty result on the
+# target.  `info` is its authoritative read-only inventory.
+"$JBCTL" trustcache info 2>/dev/null | tr '[:upper:]' '[:lower:]' > "$TC_CACHE"
+printf 'Loaded %d existing trustcache entries.\n' "$(wc -l < "$TC_CACHE")"
+
+# ── counters (written to a tmp file because subshells can't update parent vars) ──
+
+COUNTS=$(mktemp /tmp/tc_counts.XXXXXX)
+printf '0 0 0 0\n' > "$COUNTS"   # signed  already_trusted  skipped  no_cdhash
+
+cleanup() {
+    rm -f "$TC_CACHE" "$COUNTS"
+    [ -n "$APP_ENT" ] && rm -f "$APP_ENT"
+}
+trap cleanup EXIT
+
+inc_counter() {
+    # inc_counter <field 1-4>
+    read -r s a k n < "$COUNTS"
+    case "$1" in
+        1) s=$((s+1)) ;;
+        2) a=$((a+1)) ;;
+        3) k=$((k+1)) ;;
+        4) n=$((n+1)) ;;
+    esac
+    printf '%d %d %d %d\n' "$s" "$a" "$k" "$n" > "$COUNTS"
+}
+
+# Return success only when every signed architecture currently present in the
+# file is already in Dopamine's live trustcache.  This is a byte-level witness
+# that the exact file has completed signing.  Preserve it verbatim: a second
+# ldid pass is not reliably idempotent for very large universal frameworks
+# (Steam CEF is the runtime witness), and can also invalidate Valve's package
+# inventory after that inventory was synchronized.
+current_file_is_trusted() {
+    local f="$1" found=0 h
+    for arch in arm64 arm64e x86_64; do
+        h=$("$LDID" -arch "$arch" -h "$f" 2>/dev/null | \
+            grep 'CDHash=' | cut -c8- | tr '[:upper:]' '[:lower:]')
+        [ -n "$h" ] || continue
+        found=1
+        grep -qF "$h" "$TC_CACHE" 2>/dev/null || return 1
+    done
+    [ "$found" -eq 1 ]
+}
+
+executable_has_compat_profile() {
+    local f="$1" ent
+    ent=$(mktemp /tmp/macws_exec_entitlements.XXXXXX) || return 1
+    : > "$ent"
+    for arch in arm64 arm64e x86_64; do
+        if "$LDID" -arch "$arch" -e "$f" > "$ent" 2>/dev/null &&
+           [ -s "$ent" ]; then
+            break
+        fi
+        : > "$ent"
+    done
+    # These are the exec-policy essentials demonstrated by Steam.  Also reject
+    # platform-application, which previously caused duplicate-platform-main
+    # panics in third-party processes.
+    if grep -q '<key>com.apple.private.security.no-container</key>' "$ent" &&
+       grep -q '<key>com.apple.private.security.no-sandbox</key>' "$ent" &&
+       ! grep -q '<key>platform-application</key>' "$ent"; then
+        rm -f "$ent"
+        return 0
+    fi
+    rm -f "$ent"
+    return 1
+}
+
+# Main executables need the MacWS compatibility profile; libraries must not
+# carry executable entitlements.  Runtime evidence from Steam showed iPadOS
+# rejecting Breakpad/CoreImage dylibs with "has entitlements but is not a main
+# binary".  Read the Mach-O header (including fat containers) using the iOS
+# Python already required by this installer.  MH_EXECUTE is filetype 2.
+macho_contains_executable_slice() {
+    "$PYTHON" - "$1" <<'PY'
+import struct, sys
+
+data = open(sys.argv[1], "rb").read(4096)
+if len(data) < 16:
+    raise SystemExit(1)
+magic = data[:4]
+if magic in (b"\xcf\xfa\xed\xfe", b"\xce\xfa\xed\xfe"):
+    endian = "<"
+    offset = 0
+elif magic in (b"\xfe\xed\xfa\xcf", b"\xfe\xed\xfa\xce"):
+    endian = ">"
+    offset = 0
+elif magic in (b"\xca\xfe\xba\xbe", b"\xca\xfe\xba\xbf"):
+    endian = ">"
+    count = struct.unpack_from(">I", data, 4)[0]
+    width = 32 if magic == b"\xca\xfe\xba\xbf" else 20
+    offsets = [struct.unpack_from(">Q" if width == 32 else ">I",

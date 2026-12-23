@@ -122,6 +122,12 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   mount layout is nonstandard: `/` is read-only disk1s1, `/private/var` is disk1s2, and
   `/System/Volumes/Data -> ../..` resolves back to `/`. `mdutil -s -a` enumerates no volumes. See
   [docs/SPOTLIGHT_POST_FIX_RETRY_20261223.md](docs/SPOTLIGHT_POST_FIX_RETRY_20261223.md).
+- **hdiutil create diskimagesiod wrapper attempt (round 29, rolled back).** A
+  `com.macwsguide.macos-diskimagesiod` launchdchrootexec wrapper loaded rc0 but exited -9
+  immediately (`runs=13`, `last exit reason = OS_REASON_EXEC`). Signing its unchanged CDHash
+  into trustcache and manual execution did not help; hdiutil create still fails "设备未配置".
+  Wrapper unloaded/removed, binary sha unchanged. See
+  [docs/HDIUTIL_DISKIMAGESIOD_ATTEMPT_20261223.md](docs/HDIUTIL_DISKIMAGESIOD_ATTEMPT_20261223.md).
 - **Keychain write still hangs and aborts securityd.** Default/list keychains read normally, but
   `security add-generic-password` blocks (an orphan security client was left behind until killed
   by PID) and two securityd crashes show main-thread SIGABRT through `_dispatch_once_callout`.
@@ -185,6 +191,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/POST_CFSTR_FIX_REGRESSION_20261223.md](docs/POST_CFSTR_FIX_REGRESSION_20261223.md) | round-26 post-fix full compatibility regression and remaining failures |
 | [docs/SAY_SYSTEM_PROFILER_FOLLOWUP_20261223.md](docs/SAY_SYSTEM_PROFILER_FOLLOWUP_20261223.md) | round-27 say timeout and system_profiler reporter investigation |
 | [docs/SPOTLIGHT_POST_FIX_RETRY_20261223.md](docs/SPOTLIGHT_POST_FIX_RETRY_20261223.md) | round-28 mds restart retry and nonstandard Data volume layout finding |
+| [docs/HDIUTIL_DISKIMAGESIOD_ATTEMPT_20261223.md](docs/HDIUTIL_DISKIMAGESIOD_ATTEMPT_20261223.md) | round-29 diskimagesiod wrapper attempt, OS_REASON_EXEC and rollback |
 | [docs/KEYCHAIN_WRITE_HANG_20261223.md](docs/KEYCHAIN_WRITE_HANG_20261223.md) | Keychain write hang, orphan cleanup and securityd SIGABRT crashes |
 
 ## Caveats

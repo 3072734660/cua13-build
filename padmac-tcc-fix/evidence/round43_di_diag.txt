@@ -1,0 +1,56 @@
+﻿=== DIAG DISKIMAGESIOD -9 ===
+user/501/com.macwsguide.macos-diskimagesiod = {
+	active count = 0
+	path = /private/preboot/33BD8D54127CB9B0FFF331B6F8EB7E3FAA750C6A6C1D09628DE3948BBD81EFF74F51C6A70430CD06E276E4A85E73CB54/dopamine-CgBejT/procursus/usr/macOS/LaunchDaemons/com.macwsguide.macos-diskimagesiod.plist
+	type = LaunchDaemon
+	state = spawn scheduled
+
+	program = /var/jb/usr/macOS/bin/launchdchrootexec
+	arguments = {
+		/var/jb/usr/macOS/bin/launchdchrootexec
+		0
+		0
+		/var/mnt/rootfs
+		/usr/libexec/diskimagesiod
+	}
+
+	stdout path = /var/jb/var/mobile/com.macwsguide.macos-diskimagesiod.out
+	stderr path = /var/jb/var/mobile/com.macwsguide.macos-diskimagesiod.err
+	default environment = {
+		PATH => /usr/bin:/bin:/usr/sbin:/sbin
+	}
+
+	environment = {
+		__CFPREFERENCES_AVOID_DAEMON => 1
+		__CF_USER_TEXT_ENCODING => 0x0:0:0
+		XPC_SERVICE_NAME => com.macwsguide.macos-diskimagesiod
+	}
+
+	domain = user/501
+	minimum runtime = 10
+	base minimum runtime = 10
+	exit timeout = 3
+	runs = 13
+	last exit reason = OS_REASON_EXEC
+
+	spawn type = adaptive (6)
+	jetsam priority = 40
+	jetsam memory limit (active, soft) = 6 MB
+	jetsam memory limit (inactive, hard) = 6 MB
+	jetsamproperties category = daemon
+	submitted job. ignore execute allowed
+	jetsam thread limit = 32
+	jetsam soft port limit = 32768
+	jetsam hard port limit = 65536
+	cpumon = default
+	probabilistic guard malloc policy = {
+		activation rate = 1/1000
+		sample rate = 1/0
+	}
+
+	properties = keepalive | runatload | supports transactions | inferred program | exponential throttling | needs proxy
+}
+---log---
+timeout: 无法运行命令 "log": No such file or directory
+---output---
+---new crash files---

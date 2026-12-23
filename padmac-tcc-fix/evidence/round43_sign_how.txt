@@ -1,0 +1,7 @@
+﻿chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+sed: /var/jb/usr/macOS/bin/sign_installed.sh: Too many levels of symbolic links
+---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/bin/bash: /var/jb/usr/macOS/bin/sign_installed.sh: Too many levels of symbolic links

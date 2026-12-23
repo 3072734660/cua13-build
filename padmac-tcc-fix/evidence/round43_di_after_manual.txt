@@ -1,0 +1,10 @@
+﻿=== AFTER MANUAL DI EXEC ===
+70835 70833 ?          00:00 grep -i diskimagesiod
+-	0	com.apple.diskimagesiod
+-	0	com.apple.diskimagesiod.ram
+-	-9	com.macwsguide.macos-diskimagesiod
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+hdiutil: create failed - 设备未配置
+rc=1
+ls: /private/tmp/cua13_r43_test.dmg: No such file or directory

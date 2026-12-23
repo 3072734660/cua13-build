@@ -1,0 +1,27 @@
+﻿=== LOAD DISKIMAGESIOD WRAPPER ===
+plist lint:
+Error: Object not found at keypath "lint" in file /var/mobile/round43_com.macwsguide.macos-diskimagesiod.plist
+-rw-r--r-- 1 root wheel 1090 Dec 24 00:33 /var/jb/usr/macOS/LaunchDaemons/com.macwsguide.macos-diskimagesiod.plist
+--- before ---
+-	0	com.apple.diskimagesiod
+-	0	com.apple.diskimagesiod.ram
+load_rc=0
+--- after load ---
+-	0	com.apple.diskimagesiod
+-	0	com.apple.diskimagesiod.ram
+-	-9	com.macwsguide.macos-diskimagesiod
+69967       00:00 grep -i diskimagesiod
+--- err tail ---
+[launchdchrootexec] target=/usr/libexec/diskimagesiod arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.macos-diskimagesiod
+--- hdiutil create test ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+hdiutil: create failed - 设备未配置
+rc=1
+ls: /private/tmp/cua13_r43_test.dmg: No such file or directory
+--- final job state ---
+-	0	com.apple.diskimagesiod
+-	0	com.apple.diskimagesiod.ram
+-	-9	com.macwsguide.macos-diskimagesiod
+70005       00:00 grep -i diskimagesiod
