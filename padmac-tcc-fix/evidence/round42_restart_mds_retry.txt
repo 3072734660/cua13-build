@@ -1,0 +1,21 @@
+﻿=== RESTART MDS AFTER LIBMACHOOK FIX ===
+69488       00:03 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Support/mds
+69491       00:03 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+--- mdutil status ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/:
+	Error: unknown indexing state.
+--- mdutil enable ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/:
+Error: unable to perform operation.  (-400)
+	Error: unknown indexing state.
+--- mdutil status after ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/:
+	Error: unknown indexing state.
+ls: 无法访问 '/var/mnt/rootfs/.Spotlight-V100': No such file or directory
+ls: 无法访问 '/var/mnt/rootfs/System/Volumes/Data/.Spotlight-V100': No such file or directory

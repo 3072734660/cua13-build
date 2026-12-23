@@ -117,6 +117,11 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   reporter bundles are intact, but DYLD_PRINT shows none are loaded; its preferences do not
   explain it. See
   [docs/SAY_SYSTEM_PROFILER_FOLLOWUP_20261223.md](docs/SAY_SYSTEM_PROFILER_FOLLOWUP_20261223.md).
+- **Spotlight post-fix retry (round 28).** Restarted both mds jobs with the new libmachook (new
+  PIDs 69488/69491); mdutil is still unknown / -400 and no .Spotlight-V100 exists. The chroot
+  mount layout is nonstandard: `/` is read-only disk1s1, `/private/var` is disk1s2, and
+  `/System/Volumes/Data -> ../..` resolves back to `/`. `mdutil -s -a` enumerates no volumes. See
+  [docs/SPOTLIGHT_POST_FIX_RETRY_20261223.md](docs/SPOTLIGHT_POST_FIX_RETRY_20261223.md).
 - **Keychain write still hangs and aborts securityd.** Default/list keychains read normally, but
   `security add-generic-password` blocks (an orphan security client was left behind until killed
   by PID) and two securityd crashes show main-thread SIGABRT through `_dispatch_once_callout`.
@@ -179,6 +184,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/LIBCMACHOOK_CFSTR_FIX_20261223.md](docs/LIBCMACHOOK_CFSTR_FIX_20261223.md) | round-25 CFSTR/CFEqual PAC trap fix and rebuilt libmachook; networksetup/diskutil recovery |
 | [docs/POST_CFSTR_FIX_REGRESSION_20261223.md](docs/POST_CFSTR_FIX_REGRESSION_20261223.md) | round-26 post-fix full compatibility regression and remaining failures |
 | [docs/SAY_SYSTEM_PROFILER_FOLLOWUP_20261223.md](docs/SAY_SYSTEM_PROFILER_FOLLOWUP_20261223.md) | round-27 say timeout and system_profiler reporter investigation |
+| [docs/SPOTLIGHT_POST_FIX_RETRY_20261223.md](docs/SPOTLIGHT_POST_FIX_RETRY_20261223.md) | round-28 mds restart retry and nonstandard Data volume layout finding |
 | [docs/KEYCHAIN_WRITE_HANG_20261223.md](docs/KEYCHAIN_WRITE_HANG_20261223.md) | Keychain write hang, orphan cleanup and securityd SIGABRT crashes |
 
 ## Caveats
