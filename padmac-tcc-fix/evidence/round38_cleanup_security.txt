@@ -1,0 +1,8 @@
+﻿=== CLEANUP STUCK SECURITY ===
+--- before ---
+62104     1 S          03:30 security add-generic-password -s cua13.r24.test2 -a cua13-r24 -w r24-temp-password2
+kill 62104
+--- after ---
+--- securityd launchctl ---
+22413	0	com.apple.securityd
+62213	-6	com.macwsguide.securityd

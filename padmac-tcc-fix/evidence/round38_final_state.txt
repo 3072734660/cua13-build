@@ -1,0 +1,8 @@
+﻿=== ROUND38 FINAL STATE ===
+{ sec = 1796902013, usec = 935002 } Thu Dec 10 19:26:53 2026
+no-leftover-security-client
+---securityd---
+22413	0	com.apple.securityd
+62213	-6	com.macwsguide.securityd
+62213 Ss         03:39 /usr/sbin/securityd -i
+62888 ?          00:00 grep -Ei /usr/sbin/securityd

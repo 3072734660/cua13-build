@@ -1,0 +1,5 @@
+﻿/private/var/mobile/Library/Logs/CrashReporter/securityd-2026-12-24-000749.ips
+/private/var/mobile/Library/Logs/CrashReporter/securityd-2026-12-24-000715.ips
+/private/var/mobile/Library/Logs/CrashReporter/securityd-2026-12-23-191533.ips
+/private/var/mobile/Library/Logs/CrashReporter/securityd-2026-12-20-222120.ips
+/private/var/mobile/Library/Logs/CrashReporter/securityd-2026-12-20-221942.ips

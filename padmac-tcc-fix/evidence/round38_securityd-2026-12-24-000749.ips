@@ -1,0 +1,126 @@
+{"app_name":"securityd","timestamp":"2026-12-24 00:07:49.00 +0800","app_version":"","slice_uuid":"0572e517-0e4c-395b-a3d6-9dd800104f13","build_version":"","platform":1,"share_with_app_devs":0,"is_first_party":1,"bug_type":"309","os_version":"iPhone OS 16.3.1 (20D67)","roots_installed":0,"incident_id":"6904252B-92CA-4830-9945-9DC4569251B7","name":"securityd"}
+{
+  "uptime" : 670000,
+  "procRole" : "Unspecified",
+  "version" : 2,
+  "userID" : 0,
+  "deployVersion" : 210,
+  "modelCode" : "iPad13,5",
+  "coalitionID" : 20531,
+  "osVersion" : {
+    "isEmbedded" : true,
+    "train" : "iPhone OS 16.3.1",
+    "releaseType" : "User",
+    "build" : "20D67"
+  },
+  "captureTime" : "2026-12-24 00:07:47.6549 +0800",
+  "incident" : "6904252B-92CA-4830-9945-9DC4569251B7",
+  "pid" : 62020,
+  "cpuType" : "ARM-64",
+  "roots_installed" : 0,
+  "bug_type" : "309",
+  "procLaunch" : "2026-12-24 00:07:33.1409 +0800",
+  "procStartAbsTime" : 16195480955738,
+  "procExitAbsTime" : 16195829285919,
+  "procName" : "securityd",
+  "procPath" : "\/usr\/sbin\/securityd",
+  "parentProc" : "launchd",
+  "parentPid" : 1,
+  "coalitionName" : "com.macwsguide.securityd",
+  "crashReporterKey" : "6a555109887ebf228b3712952c688938eee973a6",
+  "wasUnlockedSinceBoot" : 1,
+  "isLocked" : 0,
+  "exception" : {"codes":"0x0000000000000000, 0x0000000000000000","rawCodes":[0,0],"type":"EXC_CRASH","signal":"SIGABRT"},
+  "faultingThread" : 0,
+  "threads" : [{"triggered":true,"id":10980919,"threadState":{"x":[{"value":0},{"value":0},{"value":0},{"value":0},{"value":8015037456,"symbolLocation":0,"symbol":"_os_log_current_test_callback"},{"value":8058396384,"symbolLocation":224,"symbol":"_main_thread"},{"value":0},{"value":3},{"value":4435325504039773496},{"value":4436169920922008376},{"value":72057598332895232},{"value":10980919},{"value":69060833102},{"value":0},{"value":2199023325184},{"value":4294967296},{"value":328},{"value":8137183072},{"value":0},{"value":6},{"value":8058396160,"symbolLocation":0,"symbol":"_main_thread"},{"value":259},{"value":8058396384,"symbolLocation":224,"symbol":"_main_thread"},{"value":5383494240},{"value":5383493856},{"value":5402302704},{"value":5402295712},{"value":6126644816},{"value":5383654000}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6531677224},"cpsr":{"value":1073745920},"fp":{"value":6126642576},"sp":{"value":6126642544},"esr":{"value":1442840704,"description":" Address size fault"},"pc":{"value":6531450660,"matchesCrashFrame":1},"far":{"value":6530621432}},"queue":"com.apple.main-thread","frames":[{"imageOffset":38692,"symbol":"__pthread_kill","symbolLocation":8,"imageIndex":0},{"imageOffset":27688,"symbol":"pthread_kill","symbolLocation":288,"imageIndex":1},{"imageOffset":486120,"imageIndex":2},{"imageOffset":282632,"imageIndex":3},{"imageOffset":17408,"symbol":"_dispatch_client_callout","symbolLocation":20,"imageIndex":4},{"imageOffset":23616,"symbol":"_dispatch_once_callout","symbolLocation":32,"imageIndex":4},{"imageOffset":281588,"imageIndex":3},{"imageOffset":257680,"imageIndex":3},{"imageOffset":63476,"imageIndex":3},{"imageOffset":152224,"imageIndex":3},{"imageOffset":136156,"imageIndex":3},{"imageOffset":230604,"imageIndex":3},{"imageOffset":340628,"imageIndex":3},{"imageOffset":5448,"imageIndex":3},{"imageOffset":23768,"imageIndex":3},{"imageOffset":100372,"imageIndex":3},{"imageOffset":24360,"symbol":"start","symbolLocation":2236,"imageIndex":5}]},{"id":10980935,"name":"AuditMonitor","frames":[{"imageOffset":17676,"symbol":"__semwait_signal","symbolLocation":8,"imageIndex":0},{"imageOffset":53968,"imageIndex":2},{"imageOffset":90192,"imageIndex":2},{"imageOffset":304932,"imageIndex":3},{"imageOffset":21532,"imageIndex":3},{"imageOffset":28584,"symbol":"_pthread_start","symbolLocation":148,"imageIndex":1},{"imageOffset":7584,"symbol":"thread_start","symbolLocation":8,"imageIndex":1}]},{"id":10980936,"frames":[{"imageOffset":7564,"symbol":"start_wqthread","symbolLocation":0,"imageIndex":1}]},{"id":10980937,"name":"MachServer","frames":[{"imageOffset":3860,"symbol":"mach_msg2_trap","symbolLocation":8,"imageIndex":0},{"imageOffset":78400,"symbol":"mach_msg2_internal","symbolLocation":80,"imageIndex":0},{"imageOffset":39800,"symbol":"mach_msg_overwrite","symbolLocation":604,"imageIndex":0},{"imageOffset":23268,"imageIndex":3},{"imageOffset":561480,"imageIndex":3},{"imageOffset":21532,"imageIndex":3},{"imageOffset":28584,"symbol":"_pthread_start","symbolLocation":148,"imageIndex":1},{"imageOffset":7584,"symbol":"thread_start","symbolLocation":8,"imageIndex":1}]}],
+  "usedImages" : [
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6531411968,
+    "size" : 237544,
+    "uuid" : "42f503e2-9273-360a-a086-c1b19bbd3962",
+    "path" : "\/usr\/lib\/system\/libsystem_kernel.dylib",
+    "name" : "libsystem_kernel.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6531649536,
+    "size" : 53248,
+    "uuid" : "46d35233-a051-3f4f-bba4-ba56dddc4d1a",
+    "path" : "\/usr\/lib\/system\/libsystem_pthread.dylib",
+    "name" : "libsystem_pthread.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6530199552,
+    "size" : 520184,
+    "uuid" : "95a70e20-1df3-3ddf-900c-315ed0b2c067",
+    "path" : "\/usr\/lib\/system\/libsystem_c.dylib",
+    "name" : "libsystem_c.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 4340236288,
+    "size" : 770048,
+    "uuid" : "0572e517-0e4c-395b-a3d6-9dd800104f13",
+    "path" : "\/usr\/sbin\/securityd",
+    "name" : "securityd"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6529892352,
+    "size" : 294912,
+    "uuid" : "c2fd3094-b465-39a4-b774-16583ff53c4b",
+    "path" : "\/usr\/lib\/system\/libdispatch.dylib",
+    "name" : "libdispatch.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6528147456,
+    "size" : 582996,
+    "uuid" : "bd993f39-c902-37d6-8bd8-6d827c7f121e",
+    "path" : "\/usr\/lib\/dyld",
+    "name" : "dyld"
+  }
+],
+  "vmSummary" : "ReadOnly portion of Libraries: Total=812.1M resident=0K(0%) swapped_out_or_unallocated=812.1M(100%)\nWritable regions: Total=402.0M written=0K(0%) resident=0K(0%) swapped_out=0K(0%) unallocated=402.0M(100%)\n\n                                VIRTUAL   REGION \nREGION TYPE                        SIZE    COUNT (non-coalesced) \n===========                     =======  ======= \nActivity Tracing                   256K        1 \nDispatch continuations            64.0M        1 \nKernel Alloc Once                   32K        1 \nMALLOC                           292.1M       16 \nMALLOC guard page                   96K        6 \nMach message                       512K       32 \nSTACK GUARD                         64K        4 \nStack                             2640K        4 \nVM_ALLOCATE                        304K       19 \n__AUTH                              37K        8 \n__AUTH_CONST                       612K       14 \n__DATA                            42.4M       21 \n__DATA_CONST                       335K       20 \n__DATA_DIRTY                        63K       17 \n__LINKEDIT                       802.6M        4 \n__OBJC_RO                         66.3M        1 \n__OBJC_RW                         2011K        1 \n__TEXT                            9696K       36 \ndyld private memory                272K        2 \nmapped file                       29.3M        4 \nshared memory                       48K        3 \n===========                     =======  ======= \nTOTAL                              1.3G      215 \n",
+  "legacyInfo" : {
+  "threadTriggered" : {
+    "queue" : "com.apple.main-thread"
+  }
+},
+  "trialInfo" : {
+  "rollouts" : [
+    {
+      "rolloutId" : "616061f15c43822edc9b3b70",
+      "factorPackIds" : {
+
+      },
+      "deploymentId" : 250000035
+    },
+    {
+      "rolloutId" : "610d52e1fc54bc3389840408",
+      "factorPackIds" : {
+        "SIRI_UNDERSTANDING_ATTENTION_ASSETS" : "63dc7341da7f61285b063e1b",
+        "SIRI_UNDERSTANDING_ASR_ASSISTANT" : "6489075a6da52c5116eebf07",
+        "SIRI_UNDERSTANDING_NL" : "6373e6f80509d9519e750bef",
+        "SIRI_EXPERIENCE_CAM" : "636bbe27bce21e387fd20633",
+        "SIRI_UNDERSTANDING_MORPHUN" : "62ec7220c682040ba94e6a20"
+      },
+      "deploymentId" : 250000718
+    }
+  ],
+  "experiments" : [
+
+  ]
+},
+  "reportNotes" : [
+  "dyld_process_snapshot_create_for_process failed with 5"
+]
+}

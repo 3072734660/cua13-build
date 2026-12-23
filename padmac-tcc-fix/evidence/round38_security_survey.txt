@@ -1,0 +1,44 @@
+﻿=== ROUND38 SECURITY SURVEY ===
+{ sec = 1796902013, usec = 935002 } Thu Dec 10 19:26:53 2026
+--- host launchctl security/speech ---
+22413	0	com.apple.securityd
+-	0	com.macwsguide.trustd.agent
+18308	0	com.macwsguide.trustd
+37110	-6	com.macwsguide.securityd
+-	0	com.apple.speechmodeltrainingd
+22410	0	com.apple.trustd
+22456	0	com.apple.corespeechd
+--- host processes securityd ---
+22413    21:03:05 /usr/libexec/securityd
+37110    04:41:57 /usr/sbin/securityd
+--- security defaults ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+    "/Users/root/Library/Keychains/login.keychain-db"
+default_rc=0
+    "/Users/root/Library/Keychains/login.keychain-db"
+    "/private/var/root/Library/Keychains/System.keychain-db"
+    "/Library/Keychains/System.keychain"
+list_rc=0
+--- securityd err tail ---
+launchd service = com.macwsguide.securityd
+[launchdchrootexec] target=/usr/sbin/securityd arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.securityd
+[launchdchrootexec] target=/usr/sbin/securityd arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.securityd
+[launchdchrootexec] target=/usr/sbin/securityd arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.securityd
+[launchdchrootexec] target=/usr/sbin/securityd arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.securityd
+[launchdchrootexec] target=/usr/sbin/securityd arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.securityd
+[launchdchrootexec] target=/usr/sbin/securityd arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.securityd
+[launchdchrootexec] target=/usr/sbin/securityd arch=arm64e insert=/usr/local/lib/libmachook.dylib
+launchd service = com.macwsguide.securityd
+--- securityd crash reports ---
+/private/var/mobile/Library/Logs/CrashReporter/securityd-2026-12-23-191533.ips
+/private/var/mobile/Library/Logs/CrashReporter/securityd-2026-12-20-222120.ips
+/private/var/mobile/Library/Logs/CrashReporter/securityd-2026-12-20-221942.ips
+/private/var/mobile/Library/Logs/CrashReporter/securityd-2026-12-20-221826.ips
+/private/var/mobile/Library/Logs/CrashReporter/securityd-2026-12-20-220516.ips

@@ -1,0 +1,20 @@
+﻿=== KEYCHAIN WRITE TEST ===
+--- before find (expect fail) ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+security: SecKeychainSearchCopyNext: The specified item could not be found in the keychain.
+[before rc=0]
+--- add-generic-password ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+[add rc=0]
+--- find ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+security: SecKeychainSearchCopyNext: The specified item could not be found in the keychain.
+[find rc=0]
+--- delete ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+security: SecKeychainSearchCopyNext: The specified item could not be found in the keychain.
+[delete rc=0]
