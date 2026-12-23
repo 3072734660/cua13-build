@@ -1,0 +1,117 @@
+{"app_name":"configd","timestamp":"2026-12-23 23:56:47.00 +0800","app_version":"","slice_uuid":"d5789297-72a2-323a-a859-353e21793425","build_version":"","platform":1,"share_with_app_devs":0,"is_first_party":1,"bug_type":"309","os_version":"iPhone OS 16.3.1 (20D67)","roots_installed":0,"incident_id":"83B7EA5B-CDE6-44BE-B4AF-DC390F1C0973","name":"configd"}
+{
+  "uptime" : 670000,
+  "procRole" : "Unspecified",
+  "version" : 2,
+  "userID" : 0,
+  "deployVersion" : 210,
+  "modelCode" : "iPad13,5",
+  "coalitionID" : 29238,
+  "osVersion" : {
+    "isEmbedded" : true,
+    "train" : "iPhone OS 16.3.1",
+    "releaseType" : "User",
+    "build" : "20D67"
+  },
+  "captureTime" : "2026-12-23 23:56:44.8306 +0800",
+  "incident" : "83B7EA5B-CDE6-44BE-B4AF-DC390F1C0973",
+  "pid" : 58076,
+  "cpuType" : "ARM-64",
+  "roots_installed" : 0,
+  "bug_type" : "309",
+  "procLaunch" : "2026-12-23 23:56:44.8219 +0800",
+  "procStartAbsTime" : 16179921033409,
+  "procExitAbsTime" : 16179921235430,
+  "procName" : "configd",
+  "procPath" : "\/usr\/libexec\/configd",
+  "parentProc" : "Exited process",
+  "parentPid" : 58073,
+  "coalitionName" : "com.macwsguide.macos-configd",
+  "crashReporterKey" : "6a555109887ebf228b3712952c688938eee973a6",
+  "wasUnlockedSinceBoot" : 1,
+  "isLocked" : 0,
+  "vmRegionInfo" : "0x110 is not in any region.  Bytes before following region: 68719476464\n      REGION TYPE                 START - END      [ VSIZE] PRT\/MAX SHRMOD  REGION DETAIL\n      UNUSED SPACE AT START\n--->  \n      commpage (reserved)     1000000000-7000000000 [384.0G] ---\/--- SM=NUL  ...(unallocated)",
+  "exception" : {"codes":"0x0000000000000001, 0x0000000000000110","rawCodes":[1,272],"type":"EXC_BAD_ACCESS","signal":"SIGSEGV","subtype":"KERN_INVALID_ADDRESS at 0x0000000000000110"},
+  "termination" : {"flags":0,"code":11,"namespace":"SIGNAL","indicator":"Segmentation fault: 11","byProc":"exc handler","byPid":58076},
+  "vmregioninfo" : "0x110 is not in any region.  Bytes before following region: 68719476464\n      REGION TYPE                 START - END      [ VSIZE] PRT\/MAX SHRMOD  REGION DETAIL\n      UNUSED SPACE AT START\n--->  \n      commpage (reserved)     1000000000-7000000000 [384.0G] ---\/--- SM=NUL  ...(unallocated)",
+  "faultingThread" : 0,
+  "threads" : [{"triggered":true,"id":10966166,"threadState":{"x":[{"value":8058411264,"symbolLocation":0,"symbol":"_dispatch_mgr_q"},{"value":5450560048},{"value":0},{"value":8058411264,"symbolLocation":0,"symbol":"_dispatch_mgr_q"},{"value":13068601700229009096,"symbolLocation":13068601693699047424,"symbol":"_dispatch_mgr_queue_push"},{"value":8058408880,"symbolLocation":48,"symbol":"_OS_dispatch_queue_mgr_vtable"},{"value":0},{"value":6097597790},{"value":8058396384,"symbolLocation":224,"symbol":"_main_thread"},{"value":256},{"value":274877906944},{"value":0},{"value":36028797018963968},{"value":274877906945},{"value":9005549987299328},{"value":9005549987299328},{"value":13488280892033044400,"symbolLocation":13488280883974635568,"symbol":"_OS_dispatch_queue_mgr_vtable"},{"value":7701436845838670080},{"value":0},{"value":2307},{"value":5450559440},{"value":5450560048},{"value":6097598784},{"value":11682478175256719840},{"value":0},{"value":0},{"value":0},{"value":8058511360,"symbolLocation":16,"symbol":"OBJC_METACLASS_$_NSTimeZone"},{"value":8015089888}],"flavor":"ARM_THREAD_STATE64","lr":{"value":8459167481618579604},"cpsr":{"value":1073745920},"fp":{"value":6097598384},"sp":{"value":6097598384},"esr":{"value":2449473606,"description":"(Data Abort) byte write Translation fault"},"pc":{"value":6529961732,"matchesCrashFrame":1},"far":{"value":272}},"queue":"com.apple.main-thread","frames":[{"imageOffset":69380,"symbol":"_dispatch_mgr_queue_push","symbolLocation":60,"imageIndex":0},{"imageOffset":1167508,"symbol":"_CFMachPortCreateWithPort2","symbolLocation":828,"imageIndex":1},{"imageOffset":495856,"symbol":"CFMachPortCreate","symbolLocation":332,"imageIndex":1},{"imageOffset":11668,"imageIndex":2},{"imageOffset":24360,"symbol":"start","symbolLocation":2236,"imageIndex":3}]}],
+  "usedImages" : [
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6529892352,
+    "size" : 294912,
+    "uuid" : "c2fd3094-b465-39a4-b774-16583ff53c4b",
+    "path" : "\/usr\/lib\/system\/libdispatch.dylib",
+    "name" : "libdispatch.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6532067328,
+    "size" : 5087232,
+    "uuid" : "203e4401-8c2e-3157-a24b-92f52551d43e",
+    "path" : "\/System\/Library\/Frameworks\/CoreFoundation.framework\/Versions\/A\/CoreFoundation",
+    "name" : "CoreFoundation"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 4369285120,
+    "size" : 458752,
+    "uuid" : "d5789297-72a2-323a-a859-353e21793425",
+    "path" : "\/usr\/libexec\/configd",
+    "name" : "configd"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6528147456,
+    "size" : 582996,
+    "uuid" : "bd993f39-c902-37d6-8bd8-6d827c7f121e",
+    "path" : "\/usr\/lib\/dyld",
+    "name" : "dyld"
+  },
+  {
+    "size" : 0,
+    "source" : "A",
+    "base" : 0,
+    "uuid" : "00000000-0000-0000-0000-000000000000"
+  }
+],
+  "vmSummary" : "ReadOnly portion of Libraries: Total=812.8M resident=0K(0%) swapped_out_or_unallocated=812.8M(100%)\nWritable regions: Total=136.6M written=0K(0%) resident=0K(0%) swapped_out=0K(0%) unallocated=136.6M(100%)\n\n                                VIRTUAL   REGION \nREGION TYPE                        SIZE    COUNT (non-coalesced) \n===========                     =======  ======= \nDispatch continuations            64.0M        1 \nKernel Alloc Once                   32K        1 \nMALLOC                            28.1M       13 \nMALLOC guard page                   96K        6 \nMach message                       512K       32 \nSTACK GUARD                         16K        1 \nStack                             1552K        2 \nStack Guard                         16K        1 \nVM_ALLOCATE                        256K       16 \n__AUTH                              38K       10 \n__AUTH_CONST                       617K       16 \n__DATA                            42.4M       23 \n__DATA_CONST                       320K       22 \n__DATA_DIRTY                        63K       18 \n__LINKEDIT                       802.6M        4 \n__OBJC_RO                         66.3M        1 \n__OBJC_RW                         2011K        1 \n__TEXT                            10.2M       39 \ndyld private memory                272K        2 \nshared memory                       16K        1 \n===========                     =======  ======= \nTOTAL                              1.0G      210 \n",
+  "legacyInfo" : {
+  "threadTriggered" : {
+    "queue" : "com.apple.main-thread"
+  }
+},
+  "trialInfo" : {
+  "rollouts" : [
+    {
+      "rolloutId" : "616061f15c43822edc9b3b70",
+      "factorPackIds" : {
+
+      },
+      "deploymentId" : 250000035
+    },
+    {
+      "rolloutId" : "610d52e1fc54bc3389840408",
+      "factorPackIds" : {
+        "SIRI_UNDERSTANDING_ATTENTION_ASSETS" : "63dc7341da7f61285b063e1b",
+        "SIRI_UNDERSTANDING_ASR_ASSISTANT" : "6489075a6da52c5116eebf07",
+        "SIRI_UNDERSTANDING_NL" : "6373e6f80509d9519e750bef",
+        "SIRI_EXPERIENCE_CAM" : "636bbe27bce21e387fd20633",
+        "SIRI_UNDERSTANDING_MORPHUN" : "62ec7220c682040ba94e6a20"
+      },
+      "deploymentId" : 250000718
+    }
+  ],
+  "experiments" : [
+
+  ]
+},
+  "reportNotes" : [
+  "dyld_process_snapshot_create_for_process failed with 5"
+]
+}

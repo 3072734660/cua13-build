@@ -1,0 +1,69 @@
+﻿=== NETWORKSETUP SURVEY ===
+{ sec = 1796902013, usec = 935002 } Thu Dec 10 19:26:53 2026
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+---hardwareports---
+cp: /Library/Preferences/SystemConfiguration/preferences.plist: No such file or directory
+hp_rc=0
+---services---
+cp: /Library/Preferences/SystemConfiguration/preferences.plist: No such file or directory
+svc_rc=0
+---getinfo---
+cp: /Library/Preferences/SystemConfiguration/preferences.plist: No such file or directory
+Wi-Fi is not a recognized network service.
+** Error: The parameters were not valid.
+info_rc=0
+---scutil---
+scutil: unrecognized option `--list'
+usage: scutil
+	interactive access to the dynamic store.
+
+   or: scutil --prefs [preference-file]
+	interactive access to the [raw] stored preferences.
+
+   or: scutil [-W] -r nodename
+   or: scutil [-W] -r address
+   or: scutil [-W] -r local-address remote-address
+	check reachability of node, address, or address pair (-W to "watch").
+
+   or: scutil -w dynamic-store-key [ -t timeout ]
+	-w	wait for presense of dynamic store key
+	-t	time to wait for key
+
+   or: scutil --get pref
+   or: scutil --set pref [newval]
+   or: scutil --get filename path key  
+	pref	display (or set) the specified preference.  Valid preferences
+		include:
+			ComputerName, LocalHostName, HostName
+	newval	New preference value to be set.  If not specified,
+		the new value will be read from standard input.
+
+   or: scutil --dns
+	show DNS configuration.
+
+   or: scutil --proxy
+	show "proxy" configuration.
+
+   or: scutil --nwi
+	show network information
+
+   or: scutil --nc
+	show VPN network configuration information. Use --nc help for full command list
+
+   or: scutil --allow-new-interfaces [off|on]
+	manage new interface creation with screen locked.
+
+scutil_rc=0
+---files---
+total 8
+drwxr-xr-x   3 root  admin   96 May 13  2023 .
+drwxr-xr-x  14 root  wheel  448 Dec 23 19:15 ..
+-rw-r--r--   1 root  admin  232 May 13  2023 com.apple.Boot.plist
+ls: /Library/Preferences/SystemConfiguration/preferences.plist: No such file or directory
+---find candidates---
+---ifconfig---
+lo0 XHC0 en1 anpi0 en2 en3 utun0 ap1 en0 awdl0 llw0 utun1 utun2 utun3 utun4 utun5 utun6 utun7
+my-wjh-ipadpro
+my-wjh-ipadpro
+[survey rc=0]

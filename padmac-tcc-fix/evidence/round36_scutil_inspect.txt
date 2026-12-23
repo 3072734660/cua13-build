@@ -1,0 +1,8 @@
+﻿=== SCUTIL PREFS INSPECT ===
+rc=0
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+  no paths.
+  no paths.
+<dictionary> {
+}

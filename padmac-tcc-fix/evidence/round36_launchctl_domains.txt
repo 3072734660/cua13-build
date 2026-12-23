@@ -1,0 +1,108 @@
+﻿=== LAUNCHCTL DOMAINS ===
+/var/jb/usr/bin/launchctl
+ls: 无法访问 '/bin/launchctl': No such file or directory
+ls: 无法访问 '/usr/bin/launchctl': No such file or directory
+-rwxr-xr-x 1 root wheel 102736 Jun 11  2024 /var/jb/usr/bin/launchctl
+--- system/com.apple.configd ---
+Warning: Please switch to user/foreground/com.apple.configd service identifier
+user/501/com.apple.configd = {
+	active count = 10
+	path = /System/Library/LaunchDaemons/com.apple.configd.plist
+	type = LaunchDaemon
+	state = running
+
+	program = /usr/libexec/configd
+	arguments = {
+		/usr/libexec/configd
+	}
+
+	default environment = {
+		PATH => /usr/bin:/bin:/usr/sbin:/sbin
+	}
+
+	environment = {
+		XPC_SERVICE_NAME => com.apple.configd
+	}
+
+	domain = user/501
+	umask = 22
+	minimum runtime = 10
+	base minimum runtime = 10
+	exit timeout = 3
+	runs = 1
+	pid = 22326
+	immediate reason = speculative
+	forks = 0
+	execs = 1
+--- system/macwsguide.macos-configd ---
+Warning: Please switch to user/foreground/com.macwsguide.macos-configd service identifier
+user/501/com.macwsguide.macos-configd = {
+	active count = 0
+	path = /private/preboot/33BD8D54127CB9B0FFF331B6F8EB7E3FAA750C6A6C1D09628DE3948BBD81EFF74F51C6A70430CD06E276E4A85E73CB54/dopamine-CgBejT/procursus/usr/macOS/LaunchDaemons/com.macwsguide.macos-configd.plist
+	type = LaunchDaemon
+	state = spawn scheduled
+
+	program = /var/jb/usr/macOS/bin/launchdchrootexec
+	arguments = {
+		/var/jb/usr/macOS/bin/launchdchrootexec
+		0
+		0
+		/var/mnt/rootfs
+		/usr/libexec/configd
+	}
+
+	stdout path = /var/jb/var/mobile/macos-configd.out
+	stderr path = /var/jb/var/mobile/macos-configd.err
+	default environment = {
+		PATH => /usr/bin:/bin:/usr/sbin:/sbin
+	}
+
+	environment = {
+		__CFPREFERENCES_AVOID_DAEMON => 1
+		__CF_USER_TEXT_ENCODING => 0x0:0:0
+		XPC_SERVICE_NAME => com.macwsguide.macos-configd
+	}
+
+	domain = user/501
+	minimum runtime = 10
+--- user/501/macwsguide.macos-configd ---
+user/501/com.macwsguide.macos-configd = {
+	active count = 0
+	path = /private/preboot/33BD8D54127CB9B0FFF331B6F8EB7E3FAA750C6A6C1D09628DE3948BBD81EFF74F51C6A70430CD06E276E4A85E73CB54/dopamine-CgBejT/procursus/usr/macOS/LaunchDaemons/com.macwsguide.macos-configd.plist
+	type = LaunchDaemon
+	state = spawn scheduled
+
+	program = /var/jb/usr/macOS/bin/launchdchrootexec
+	arguments = {
+		/var/jb/usr/macOS/bin/launchdchrootexec
+		0
+		0
+		/var/mnt/rootfs
+		/usr/libexec/configd
+	}
+
+	stdout path = /var/jb/var/mobile/macos-configd.out
+	stderr path = /var/jb/var/mobile/macos-configd.err
+	default environment = {
+		PATH => /usr/bin:/bin:/usr/sbin:/sbin
+	}
+
+	environment = {
+		__CFPREFERENCES_AVOID_DAEMON => 1
+		__CF_USER_TEXT_ENCODING => 0x0:0:0
+		XPC_SERVICE_NAME => com.macwsguide.macos-configd
+	}
+
+	domain = user/501
+	minimum runtime = 10
+	base minimum runtime = 10
+	exit timeout = 3
+	runs = 5
+	last exit code = 70: EX_SOFTWARE
+
+	endpoints = {
+		"com.apple.SystemConfiguration.PPPController-priv" = {
+			port = 0xc065b
+			active = 0
+			managed = 1
+			reset = 0

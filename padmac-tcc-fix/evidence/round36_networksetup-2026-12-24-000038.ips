@@ -1,0 +1,128 @@
+{"app_name":"networksetup","timestamp":"2026-12-24 00:00:38.00 +0800","app_version":"","slice_uuid":"fd9bf263-ba55-33f0-9099-50d901114716","build_version":"","platform":1,"share_with_app_devs":0,"is_first_party":1,"bug_type":"309","os_version":"iPhone OS 16.3.1 (20D67)","roots_installed":0,"incident_id":"130E9825-9FFA-4A73-B4FC-91A0A3D36EFE","name":"networksetup"}
+{
+  "uptime" : 670000,
+  "procRole" : "Unspecified",
+  "version" : 2,
+  "userID" : 0,
+  "deployVersion" : 210,
+  "modelCode" : "iPad13,5",
+  "coalitionID" : 29340,
+  "osVersion" : {
+    "isEmbedded" : true,
+    "train" : "iPhone OS 16.3.1",
+    "releaseType" : "User",
+    "build" : "20D67"
+  },
+  "captureTime" : "2026-12-24 00:00:37.5220 +0800",
+  "incident" : "130E9825-9FFA-4A73-B4FC-91A0A3D36EFE",
+  "pid" : 59118,
+  "cpuType" : "ARM-64",
+  "roots_installed" : 0,
+  "bug_type" : "309",
+  "procLaunch" : "2026-12-23 23:59:36.0595 +0800",
+  "procStartAbsTime" : 16184030806468,
+  "procExitAbsTime" : 16185505915983,
+  "procName" : "networksetup",
+  "procPath" : "\/usr\/sbin\/networksetup",
+  "parentProc" : "launchd",
+  "parentPid" : 1,
+  "coalitionName" : "com.openssh.sshd.E438E1E7-90AD-489C-8271-2FDA55E6A530",
+  "crashReporterKey" : "6a555109887ebf228b3712952c688938eee973a6",
+  "wasUnlockedSinceBoot" : 1,
+  "isLocked" : 0,
+  "exception" : {"codes":"0x0000000000000001, 0x00000001855819e0","rawCodes":[1,6532110816],"type":"EXC_BREAKPOINT","signal":"SIGTRAP"},
+  "termination" : {"flags":0,"code":5,"namespace":"SIGNAL","indicator":"Trace\/BPT trap: 5","byProc":"exc handler","byPid":59118},
+  "os_fault" : {"process":"networksetup"},
+  "faultingThread" : 0,
+  "threads" : [{"triggered":true,"id":10970604,"threadState":{"x":[{"value":8089628816},{"value":4347562144},{"value":4858086496},{"value":36},{"value":1207959554},{"value":32},{"value":0},{"value":0},{"value":36028797018963960},{"value":0},{"value":1992},{"value":8058504664,"symbolLocation":0,"symbol":"__CFConstantStringClassReference"},{"value":4858068916},{"value":35},{"value":4858052608},{"value":2147483648},{"value":9007207313245656,"symbolLocation":9007199254740992,"symbol":"__CFConstantStringClassReference"},{"value":8058504664,"symbolLocation":0,"symbol":"__CFConstantStringClassReference"},{"value":0},{"value":4347562144},{"value":8089628816},{"value":8089628816},{"value":7},{"value":4619},{"value":4871},{"value":9281979100093959942},{"value":22},{"value":22},{"value":4858086048}],"flavor":"ARM_THREAD_STATE64","lr":{"value":13581167630636180596},"cpsr":{"value":536875008},"fp":{"value":6123385952},"sp":{"value":6123385936},"esr":{"value":4060136562,"description":"(Breakpoint) pointer authentication trap DA"},"pc":{"value":6532110816,"matchesCrashFrame":1},"far":{"value":6583692196}},"queue":"com.apple.main-thread","frames":[{"imageOffset":43488,"symbol":"CFEqual","symbolLocation":764,"imageIndex":0},{"imageOffset":435316,"symbol":"MacWSIORegistryEntrySearchCFProperty","symbolLocation":112,"imageIndex":1},{"imageOffset":435316,"symbol":"MacWSIORegistryEntrySearchCFProperty","symbolLocation":112,"imageIndex":1},{"imageOffset":84624,"symbol":"processNetworkInterface","symbolLocation":1736,"imageIndex":2},{"imageOffset":81992,"symbol":"createInterface","symbolLocation":1232,"imageIndex":2},{"imageOffset":80620,"symbol":"findMatchingInterfaces","symbolLocation":336,"imageIndex":2},{"imageOffset":80224,"symbol":"__SCNetworkInterfaceCopyAll_IONetworkInterface","symbolLocation":92,"imageIndex":2},{"imageOffset":78748,"symbol":"_SCNetworkInterfaceCopyAllWithPreferences","symbolLocation":112,"imageIndex":2},{"imageOffset":379444,"symbol":"SCNetworkSetEstablishDefaultConfiguration","symbolLocation":92,"imageIndex":2},{"imageOffset":35212,"imageIndex":3},{"imageOffset":21452,"imageIndex":3},{"imageOffset":18720,"imageIndex":3},{"imageOffset":24360,"symbol":"start","symbolLocation":2236,"imageIndex":4}]},{"id":10970607,"frames":[{"imageOffset":7564,"symbol":"start_wqthread","symbolLocation":0,"imageIndex":5}]}],
+  "usedImages" : [
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6532067328,
+    "size" : 5087232,
+    "uuid" : "203e4401-8c2e-3157-a24b-92f52551d43e",
+    "path" : "\/System\/Library\/Frameworks\/CoreFoundation.framework\/Versions\/A\/CoreFoundation",
+    "name" : "CoreFoundation"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 4346593280,
+    "size" : 950272,
+    "uuid" : "231c33c5-ef44-3512-ab33-86e72f82da31",
+    "path" : "\/usr\/local\/lib\/libmachook.dylib",
+    "name" : "libmachook.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6545072128,
+    "size" : 565240,
+    "uuid" : "cebc104b-395e-3a6e-b588-cb44bf2b907e",
+    "path" : "\/System\/Library\/Frameworks\/SystemConfiguration.framework\/Versions\/A\/SystemConfiguration",
+    "name" : "SystemConfiguration"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 4343496704,
+    "size" : 147456,
+    "uuid" : "fd9bf263-ba55-33f0-9099-50d901114716",
+    "path" : "\/usr\/sbin\/networksetup",
+    "name" : "networksetup"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6528147456,
+    "size" : 582996,
+    "uuid" : "bd993f39-c902-37d6-8bd8-6d827c7f121e",
+    "path" : "\/usr\/lib\/dyld",
+    "name" : "dyld"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6531649536,
+    "size" : 53248,
+    "uuid" : "46d35233-a051-3f4f-bba4-ba56dddc4d1a",
+    "path" : "\/usr\/lib\/system\/libsystem_pthread.dylib",
+    "name" : "libsystem_pthread.dylib"
+  }
+],
+  "vmSummary" : "ReadOnly portion of Libraries: Total=805.5M resident=0K(0%) swapped_out_or_unallocated=805.5M(100%)\nWritable regions: Total=301.0M written=0K(0%) resident=0K(0%) swapped_out=0K(0%) unallocated=301.0M(100%)\n\n                                VIRTUAL   REGION \nREGION TYPE                        SIZE    COUNT (non-coalesced) \n===========                     =======  ======= \nActivity Tracing                   256K        1 \nDispatch continuations            64.0M        1 \nKernel Alloc Once                   32K        1 \nMALLOC                           192.1M       22 \nMALLOC guard page                   96K        6 \nMach message                       576K       36 \nSTACK GUARD                         32K        2 \nStack                             1552K        2 \nVM_ALLOCATE                        288K       18 \n__AUTH                             3480        2 \n__AUTH_CONST                         9K        5 \n__DATA                            42.3M       11 \n__DATA_CONST                       122K       10 \n__DATA_DIRTY                        35K        7 \n__LINKEDIT                       802.6M        4 \n__OBJC_RO                         66.3M        1 \n__OBJC_RW                         2011K        1 \n__TEXT                            2952K       17 \ndyld private memory                272K        2 \nmapped file                       29.1M        3 \nshared memory                       48K        3 \n===========                     =======  ======= \nTOTAL                              1.2G      155 \n",
+  "legacyInfo" : {
+  "threadTriggered" : {
+    "queue" : "com.apple.main-thread"
+  }
+},
+  "trialInfo" : {
+  "rollouts" : [
+    {
+      "rolloutId" : "616061f15c43822edc9b3b70",
+      "factorPackIds" : {
+
+      },
+      "deploymentId" : 250000035
+    },
+    {
+      "rolloutId" : "610d52e1fc54bc3389840408",
+      "factorPackIds" : {
+        "SIRI_UNDERSTANDING_ATTENTION_ASSETS" : "63dc7341da7f61285b063e1b",
+        "SIRI_UNDERSTANDING_ASR_ASSISTANT" : "6489075a6da52c5116eebf07",
+        "SIRI_UNDERSTANDING_NL" : "6373e6f80509d9519e750bef",
+        "SIRI_EXPERIENCE_CAM" : "636bbe27bce21e387fd20633",
+        "SIRI_UNDERSTANDING_MORPHUN" : "62ec7220c682040ba94e6a20"
+      },
+      "deploymentId" : 250000718
+    }
+  ],
+  "experiments" : [
+
+  ]
+},
+  "reportNotes" : [
+  "dyld_process_snapshot_create_for_process failed with 5"
+]
+}

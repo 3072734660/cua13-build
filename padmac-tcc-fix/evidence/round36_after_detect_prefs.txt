@@ -1,0 +1,15 @@
+﻿=== AFTER DETECT PREFS ===
+-rw-r--r-- 1 root staff 230 Dec 23 23:59 /var/mnt/rootfs/Library/Preferences/SystemConfiguration/preferences.plist
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Version</key>
+	<integer>1</integer>
+</dict>
+</plist>
+---crash---
+/private/var/mobile/Library/Logs/CrashReporter/networksetup-2026-12-24-000038.ips
+/private/var/mobile/Library/Logs/CrashReporter/networksetup-2026-12-23-235935.ips
+/private/var/mobile/Library/Logs/CrashReporter/networksetup-2026-12-23-235650.ips
+/private/var/mobile/Library/Logs/CrashReporter/networksetup-2026-12-23-235606.ips

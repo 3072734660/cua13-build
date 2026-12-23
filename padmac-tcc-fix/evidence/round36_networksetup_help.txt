@@ -1,0 +1,246 @@
+﻿=== NETWORKSETUP HELP ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+cp: /Library/Preferences/SystemConfiguration/preferences.plist: No such file or directory
+
+networksetup Help Information
+-------------------------------
+Usage: networksetup -listnetworkserviceorder
+	Display services with corresponding port and device in order they are tried for connecting
+	to a network. An asterisk (*) denotes that a service is disabled.
+
+Usage: networksetup -listallnetworkservices
+	Display list of services. An asterisk (*) denotes that a network service is disabled.
+
+Usage: networksetup -listallhardwareports
+	Display list of hardware ports with corresponding device name and ethernet address.
+
+Usage: networksetup -detectnewhardware
+	Detect new network hardware and create a default network service on the hardware.
+
+Usage: networksetup -getmacaddress <hardwareport or device name>
+	Display ethernet (or Wi-Fi) address for hardwareport or device specified.
+
+Usage: networksetup -getcomputername
+	Display the computer name.
+
+Usage: networksetup -setcomputername <name>
+	Set the computer's name (if valid) to <name>.
+
+Usage: networksetup -getinfo <networkservice>
+	Display IPv4 address, IPv6 address, subnet mask,
+	router address, ethernet address for <networkservice>.
+
+Usage: networksetup -setmanual <networkservice> <ip> <subnet> <router>
+	Set the <networkservice> TCP/IP configuration to manual with IP address set to ip,
+	Subnet Mask set to subnet, and Router address set to router.
+
+Usage: networksetup -setdhcp <networkservice> [clientid]
+	Set the <networkservice> TCP/IP configuration to DHCP. You can set the
+ 	DHCP client id to the optional [clientid]. Specify "Empty" for [clientid]
+	to clear the DHCP client id.
+
+Usage: networksetup -setbootp <networkservice>
+	Set the <networkservice> TCP/IP configuration to BOOTP.
+
+Usage: networksetup -setmanualwithdhcprouter <networkservice> <ip> 
+	Set the <networkservice> TCP/IP configuration to manual with DHCP router with IP address set
+	to ip.
+
+Usage: networksetup -getadditionalroutes <networkservice>
+	Get additional IPv4 routes associated with <networkservice>
+Usage: networksetup -setadditionalroutes <networkservice> [ <dest> <mask> <gateway> ]*
+	Set additional IPv4 routes associated with <networkservice>
+	by specifying one or more [ <dest> <mask> <gateway> ] tuples.
+	Remove additional routes by specifying no arguments.
+	If <gateway> is "", the route is direct to the interface
+Usage: networksetup -setv4off <networkservice> 
+	Turn IPv4 off on <networkservice>. 
+
+Usage: networksetup -setv6off <networkservice> 
+	Turn IPv6 off on <networkservice>. 
+
+Usage: networksetup -setv6automatic <networkservice> 
+	Set the service to get its IPv6 info automatically. 
+
+Usage: networksetup -setv6LinkLocal <networkservice> 
+	Set the service to use its IPv6 only for link local. 
+
+Usage: networksetup -setv6manual <networkservice> <address> <prefixlength> <router>
+	Set the service to get its IPv6 info manually.
+	Specify <address> <prefixLength> and <router>.
+
+Usage: networksetup -getv6additionalroutes <networkservice>
+	Get additional IPv6 routes associated with <networkservice>
+Usage: networksetup -setv6additionalroutes <networkservice> [ <dest> <prefixlength> <gateway> ]*
+	Set additional IPv6 routes associated with <networkservice>
+	by specifying one or more [ <dest> <prefixlength> <gateway> ] tuples.
+	Remove additional routes by specifying no arguments.
+	If <gateway> is "", the route is direct to the interface
+Usage: networksetup -getdnsservers <networkservice>
+	Display DNS info for <networkservice>.
+
+Usage: networksetup -setdnsservers <networkservice> <dns1> [dns2] [...] 
+	Set the <networkservice> DNS servers to <dns1> [dns2] [...]. Any number of dns servers can be
+	specified. Specify "Empty" for <dns1> to clear all DNS entries.
+
+Usage: networksetup -getsearchdomains <networkservice>
+	Display Domain Name info for <networkservice>.
+
+Usage: networksetup -setsearchdomains <networkservice> <domain1> [domain2] [...] 
+	Set the <networkservice> Domain Name servers to <domain1> [domain2] [...]. Any number of Domain Name
+ 	servers can be specified. Specify "Empty" for <domain1> to clear all Domain Name entries.
+
+Usage: networksetup -create6to4service <newnetworkservicename> 
+	Create a 6 to 4 service with name <newnetworkservicename>.
+
+Usage: networksetup -set6to4automatic <networkservice> 
+	Set the service to get its 6 to 4 info automatically. 
+
+Usage: networksetup -set6to4manual <networkservice> <relayaddress>
+	Set the service to get its 6 to 4 info manually. 
+	Specify <relayaddress> for the relay address.
+
+Usage: networksetup -getwebproxy <networkservice>
+	Display Web proxy (server, port, enabled value) info for <networkservice>.
+
+Usage: networksetup -setwebproxy <networkservice> <domain> <port number> <authenticated> <username> <password>
+	Set Web proxy for <networkservice> with <domain> and <port number>. Turns proxy on. Optionally, specify <on> or <off> for <authenticated> to enable and disable authenticated proxy support. Specify <username> and <password> if you turn authenticated proxy support on.
+
+Usage: networksetup -setwebproxystate <networkservice> <on off>
+	Set Web proxy to  either <on> or <off>.
+
+Usage: networksetup -getsecurewebproxy <networkservice>
+	Display Secure Web proxy (server, port, enabled value) info for <networkservice>.
+
+Usage: networksetup -setsecurewebproxy <networkservice> <domain> <port number> <authenticated> <username> <password>
+	Set Secure Web proxy for <networkservice> with <domain> and <port number>. Turns proxy on. Optionally, specify <on> or <off> for <authenticated> to enable and disable authenticated proxy support. Specify <username> and <password> if you turn authenticated proxy support on.
+
+Usage: networksetup -setsecurewebproxystate <networkservice> <on off>
+	Set SecureWeb proxy to  either <on> or <off>.
+
+Usage: networksetup -getsocksfirewallproxy <networkservice>
+	Display SOCKS Firewall proxy (server, port, enabled value) info for <networkservice>.
+---man---
+NETWORKSETUP(8) 	    System Manager's Manual	       NETWORKSETUP(8)
+
+NAME
+     networksetup – configuration tool for network settings in System
+     Preferences.
+
+SYNOPSIS
+     networksetup [-listnetworkserviceorder] [-listallnetworkservices]
+		  [-listallhardwareports] [-detectnewhardware]
+		  [-getmacaddress hardwareport] [-getcomputername]
+		  [-setcomputername computername] [-getinfo networkservice]
+		  [-setmanual networkservice ip subnet router]
+		  [-setdhcp networkservice [clientid]]
+		  [-setbootp networkservice]
+		  [-setmanualwithdhcprouter networkservice ip]
+		  [-getadditionalroutes networkservice]
+		  [-setadditionalroutes
+		  networkservice [dest1 mask1 gate1]
+		  [dest2 mask2 gate2] ... [destN maskN gateN]]
+		  [-setv4off networkservice] [-setv6off networkservice]
+		  [-setv6automatic networkservice]
+		  [-setv6linklocal networkservice]
+		  [-setv6manual networkservice address prefixLength router]
+		  [-getv6additionalroutes networkservice]
+		  [-setv6additionalroutes networkservice [dest1 prefixlength1 gate1] [dest2 prefixlength2 gate2] ... [destN prefixlengthN gateN]]
+		  [-getdnsservers networkservice]
+		  [-setdnsservers networkservice dns1 [dns2] [...]]
+		  [-getsearchdomains networkservice]
+		  [-setsearchdomains networkservice domain1 [domain2] [...]]
+		  [-create6to4service networkservicename]
+		  [-set6to4automatic networkservice]
+		  [-set6to4manual networkservice relayAddress]
+		  [-getwebproxy networkservice]
+		  [-setwebproxy networkservice
+		  domain portnumber authenticated username password]
+		  [-setwebproxystate networkservice on | off]
+		  [-getsecurewebproxy networkservice]
+		  [-setsecurewebproxy
+		  networkservice domain portnumber
+		  authenticated username password]
+		  [-setsecurewebproxystate networkservice on | off]
+		  [-getsocksfirewallproxy networkservice]
+		  [-setsocksfirewallproxy networkservice domain portnumber authenticated username password]
+		  [-setsocksfirewallproxystate networkservice on | off]
+		  [-getproxybypassdomains networkservice]
+		  [-setproxybypassdomains networkservice domain1 [domain2] [...]]
+		  [-getproxyautodiscovery networkservice]
+		  [-setproxyautodiscovery networkservice on | off]
+		  [-getairportnetwork device]
+		  [-setairportnetwork device network [password]]
+		  [-getairportpower device] [-setairportpower device on | off]
+		  [-listpreferredwirelessnetworks hardwareport]
+		  [-addpreferredwirelessnetworkatindex hardwareport network index securitytype [password]]
+		  [-removepreferredwirelessnetwork hardwareport network]
+		  [-removeallpreferredwirelessnetworks hardwareport]
+		  [-getnetworkserviceenabled networkservice]
+		  [-setnetworkserviceenabled networkservice on | off]
+		  [-createnetworkservice networkservicename hardwareport]
+		  [-renamenetworkservice networkservice newnetworkservicename]
+		  [-duplicatenetworkservice networkservice newnetworkservicename]
+		  [-removenetworkservice networkservice]
+		  [-ordernetworkservices service1 [service2] [service3] [...]]
+		  [-getMTU hardwareport] [-setMTU hardwarePort value]
+		  [-listvalidMTUrange hardwareport] [-getmedia hardwareport]
+		  [-setmedia hardwareport subtype [option1] [option2] [...]]
+		  [-listvalidmedia hardwareport]
+		  [-createVLAN name parentdevice tag]
+		  [-deleteVLAN name parentdevice tag] [-listVLANs]
+		  [-listdevicesthatsupportVLAN] [-isBondSupported device]
+		  [-createBond name [device1] [device2] [...]]
+		  [-deleteBond bond] [-addDeviceToBond device bond]
+		  [-removeDeviceFromBond device bond] [-listBonds]
+		  [-showBondStatus bond] [-listpppoeservices]
+		  [-showpppoestatus name]
+		  [-createpppoeservice device name
+		  account password [pppoeName]] [-deletepppoeservice service]
+		  [-setpppoeaccountname service account]
+		  [-setpppoepassword service password]
+		  [-connectpppoeservice service]
+		  [-disconnectpppoeservice service] [-listlocations]
+		  [-getcurrentlocation] [-createlocation location [populate]]
+		  [-deletelocation location] [-switchtolocation location]
+		  [-version] [-help] [-printcommands]
+
+DESCRIPTION
+     The networksetup command is used to configure network settings typically
+     configured in the System Preferences application.	The networksetup
+     command requires at least admin privileges to change network settings.
+     If the "Require an administrator password to access system-wide
+     preferences" option is selected in System Preferences > Security &
+     Privacy, then root privileges are required to change network settings.
+
+     Any flag that takes a password will accept "-" in place of the password
+     to indicate it should read the password from stdin.
+
+     A list of flags and their descriptions:
+
+     -listnetworkserviceorder
+	     Displays a list of network services in the order they are
+	     contacted for a connection, along with the corresponding port and
+	     device for each.  An asterisk (*) next to a service means the
+	     service is inactive.
+
+     -listallnetworkservices
+	     Displays a list of all the network services on the server's
+	     hardware ports.  An asterisk (*) denotes that a network service
+	     is disabled.
+
+     -listallhardwareports
+	     Displays list of hardware ports with corresponding device name
+	     and ethernet address.
+
+     -detectnewhardware
+	     Detects new network hardware and creates a default network
+	     service on the hardware.
+
+     -getmacaddress hardwareport
+	     Displays ethernet (or Wi-Fi) address for hardwareport or device
+	     specified.
+
+---whatis-candidates---
+[help rc=0]

@@ -1,0 +1,32 @@
+﻿=== CREATE MINIMAL REAL PREFERENCES.PLIST ===
+before:
+ls: 无法访问 '/var/mnt/rootfs/Library/Preferences/SystemConfiguration/preferences.plist': No such file or directory
+scutil_rc=0
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+-rw-r--r-- 1 root staff 230 Dec 23 23:59 /var/mnt/rootfs/Library/Preferences/SystemConfiguration/preferences.plist
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Version</key>
+	<integer>1</integer>
+</dict>
+</plist>
+--- listallhardwareports ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/bin/bash: line 1: 59043 Trace/BPT trap: 5       networksetup -listallhardwareports
+rc=133
+--- listallnetworkservices ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+rc=0
+--- detectnewhardware ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+2026-12-24 00:00:37.496 networksetup[59118:10970604] creating network configuration
+--- listallnetworkservices after detect ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+rc=0

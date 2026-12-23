@@ -1,0 +1,28 @@
+﻿=== NETWORKSETUP DETECT NEW HARDWARE ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+cp: /Library/Preferences/SystemConfiguration/preferences.plist: No such file or directory
+[detect rc=124]
+--- files after ---
+总计 4
+drwxr-xr-x  3 root admin  96 May 13  2023 .
+drwxr-xr-x 14 root wheel 448 Dec 23 19:15 ..
+-rw-r--r--  1 root admin 232 May 13  2023 com.apple.Boot.plist
+--- list hardwares ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+cp: /Library/Preferences/SystemConfiguration/preferences.plist: No such file or directory
+/bin/bash: line 1: 57754 Trace/BPT trap: 5       networksetup -listallhardwareports
+rc=133
+--- list services ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+cp: /Library/Preferences/SystemConfiguration/preferences.plist: No such file or directory
+rc=0
+--- getinfo Wi-Fi ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+cp: /Library/Preferences/SystemConfiguration/preferences.plist: No such file or directory
+Wi-Fi is not a recognized network service.
+** Error: The parameters were not valid.
+rc=4

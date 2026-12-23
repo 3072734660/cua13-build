@@ -1,0 +1,4 @@
+﻿=== CONFIGD CRASH LIST ===
+/private/var/mobile/Library/Logs/CrashReporter/configd-2026-12-23-235658.ips
+/private/var/mobile/Library/Logs/CrashReporter/configd-2026-12-23-235647.ips
+/private/var/mobile/Library/Logs/CrashReporter/configd-2026-12-23-235658.ips

@@ -87,6 +87,14 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   openssl3 3.6.5_1), and all four extensions now load. See
   [docs/RUBY_MACPORTS_FIX_20261223.md](docs/RUBY_MACPORTS_FIX_20261223.md) and
   [docs/RUBY_OPTIONAL_EXTS_FIX_20261223.md](docs/RUBY_OPTIONAL_EXTS_FIX_20261223.md).
+- **networksetup partial: created missing preferences.plist; listallhardwareports still crashes.**
+  scutil --prefs now gives a minimal Version=1 preferences.plist (previously absent);
+  `networksetup -getcomputername` → my-wjh-ipadpro rc 0, listallnetworkservices rc 0 (empty).
+  `-listallhardwareports` SIGTRAPs in CFEqual (ESR: pointer authentication trap DA) through
+  libmachook MacWSIORegistryEntrySearchCFProperty — the same stack as diskmanagementd's crash.
+  A macOS configd wrapper was tried, crashed in CFMachPortCreate (iPadOS configd shares the same
+  user/501 domain), and was removed. See
+  [docs/NETWORKSETUP_PARTIAL_20261223.md](docs/NETWORKSETUP_PARTIAL_20261223.md).
 
 ## What was needed for TCC
 
@@ -127,6 +135,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [scripts/mds/](scripts/mds) | partial macOS mds / mds_stores wrappers for Spotlight |
 | [scripts/perl/](scripts/perl) | MacPorts Perl 5.34 install, symlink, sign and verification scripts |
 | [scripts/ruby/](scripts/ruby) | MacPorts Ruby 3.3 install, dependency scan, sign and verification scripts |
+| [scripts/network/](scripts/network) | round-22 networksetup/scutil/configd investigation scripts (configd candidate rolled back) |
 | [docs/3D_WORKSPACE_AMFI_FIX_20261223.md](docs/3D_WORKSPACE_AMFI_FIX_20261223.md) | AMFI 0x20 fix for the 3d workspace's five apps |
 | [docs/FILES_MAPPING_PADMAC_FIX_20261223.md](docs/FILES_MAPPING_PADMAC_FIX_20261223.md) | Files ⇄ Desktop mapping, padmac rename, reverse folder upload |
 | [docs/ORCASLICER_CONFIG_WIZARD_FIX_20261223.md](docs/ORCASLICER_CONFIG_WIZARD_FIX_20261223.md) | blank/uncloseable OrcaSlicer configuration wizard |
@@ -136,6 +145,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/PERL_MACPORTS_FIX_20261223.md](docs/PERL_MACPORTS_FIX_20261223.md) | system Perl arm64e load failure → working MacPorts Perl 5.34 |
 | [docs/RUBY_MACPORTS_FIX_20261223.md](docs/RUBY_MACPORTS_FIX_20261223.md) | system Ruby arm64e stringio failure → working MacPorts Ruby 3.3 |
 | [docs/RUBY_OPTIONAL_EXTS_FIX_20261223.md](docs/RUBY_OPTIONAL_EXTS_FIX_20261223.md) | MacPorts libs completing Ruby openssl/zlib/psych/fiddle |
+| [docs/NETWORKSETUP_PARTIAL_20261223.md](docs/NETWORKSETUP_PARTIAL_20261223.md) | minimal preferences; networksetup partial; shared libmachook CFEqual PAC trap |
 
 ## Caveats
 

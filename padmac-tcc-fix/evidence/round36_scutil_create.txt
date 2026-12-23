@@ -1,0 +1,16 @@
+﻿=== SCUTIL CREATE MIN PREFS ===
+scutil_rc=0
+124 /var/mobile/round36_scutil_create.log
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+-rw-r--r-- 1 root wheel 268 Dec 23 23:59 /var/mnt/rootfs/private/tmp/cua13_r36_minprefs.plist
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Foo</key>
+	<string>bar</string>
+	<key>Version</key>
+	<integer>1</integer>
+</dict>
+</plist>

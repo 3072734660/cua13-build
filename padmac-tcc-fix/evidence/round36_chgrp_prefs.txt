@@ -1,0 +1,14 @@
+﻿before:
+-rw-r--r-- 1 0 20 230 Dec 23 23:59 /var/mnt/rootfs/Library/Preferences/SystemConfiguration/preferences.plist
+
+/var/mnt/rootfs/Library/Preferences/SystemConfiguration:
+总计 16
+-rw-r--r-- 1 0 80 232 May 13  2023 com.apple.Boot.plist
+-rw-r--r-- 1 0 20 230 Dec 23 23:59 preferences.plist
+-rw-r--r-- 1 0 80   6 Dec 24 00:00 preferences.plist-lock
+-rw-r--r-- 1 0 80 230 Dec 24 00:01 preferences.plist.old
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+chgrp_rc=0
+after:
+-rw-r--r-- 1 0 80 230 Dec 23 23:59 /var/mnt/rootfs/Library/Preferences/SystemConfiguration/preferences.plist

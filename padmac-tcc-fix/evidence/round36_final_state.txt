@@ -1,0 +1,17 @@
+﻿=== ROUND36 FINAL STATE ===
+{ sec = 1796902013, usec = 935002 } Thu Dec 10 19:26:53 2026
+-rw-r--r-- 1 root staff 230 Dec 23 23:59 /var/mnt/rootfs/Library/Preferences/SystemConfiguration/preferences.plist
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Version</key>
+	<integer>1</integer>
+</dict>
+</plist>
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+my-wjh-ipadpro
+getcomputername_rc=0
+listallnetworkservices_rc=0
+ls: 无法访问 '/var/jb/usr/macOS/LaunchDaemons/com.macwsguide.macos-configd.plist': No such file or directory

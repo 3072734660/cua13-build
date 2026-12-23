@@ -1,0 +1,29 @@
+﻿=== ROUND36 CONFIGD SURVEY ===
+--- host launchctl config/network ---
+-	0	com.apple.cfnetwork.cfnetworkagent
+22421	0	com.apple.networkserviceproxy
+18137	0	com.macwsguide.cfprefsd-agent
+22326	0	com.apple.configd
+-	0	com.apple.cfnetwork.AuthBrokerAgent
+-	0	com.apple.usb.networking.addNetworkInterface
+31741	0	UIKitApplication:com.apple.Preferences[1765][rb-legacy]
+18135	0	com.macwsguide.cfprefsd-daemon
+22387	0	com.apple.cfprefsd.xpc.daemon
+18139	0	com.macwsguide.cfprefsd-mobile-agent
+--- host processes configd ---
+22326 /usr/libexec/configd
+--- rootfs plist / binaries ---
+ls: 无法访问 '/var/mnt/rootfs/System/Library/LaunchDaemons/*SystemConfiguration*': No such file or directory
+-rw-r--r-- 1 root wheel 1469 May 13  2023 /var/mnt/rootfs/System/Library/LaunchDaemons/com.apple.configd.plist
+ls: 无法访问 '/var/mnt/rootfs/usr/sbin/configd': No such file or directory
+-rwxr-xr-x 1 root wheel 1183856 Dec 10 20:55 /var/mnt/rootfs/usr/libexec/configd
+--- search configd ---
+/var/mnt/rootfs/System/Library/LaunchDaemons/com.apple.configd.plist
+/var/mnt/rootfs/System/Library/Frameworks/SecureConfigDB.framework
+/var/mnt/rootfs/usr/libexec/configd
+--- inside chroot processes ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+22326 /usr/libexec/configd
+---
+-rw-r--r--  1 root  wheel  1469 May 13  2023 /System/Library/LaunchDaemons/com.apple.configd.plist

@@ -1,0 +1,28 @@
+﻿=== SCUTIL PREFS HELP ===
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+
+Available commands:
+
+ help                          : list available commands
+ f.read file                   : process commands from file
+ quit [!]                      : quit
+
+ d.init                        : initialize (empty) dictionary
+ d.show                        : show dictionary contents
+ d.add key [*#?%] val [v2 ...]  : add information to dictionary
+       (*=array, #=number, ?=boolean, %=hex data)
+ d.remove key                  : remove key from dictionary
+
+ commit                        : commit any changes
+ apply                         : apply any changes
+ synchronize            : synchronize a "preferences" session
+
+ list [path]                   : list preference paths
+ get path                      : get dict from preferences w/path
+ set path                      : set path in preferences w/current dict
+ set path link                 : set path in preferences w/link
+ remove path                   : remove path from preferences
+
+[scutil help rc=0]
+ls: 无法访问 '/var/mnt/rootfs/private/tmp/cua13_r36_test_prefs.plist': No such file or directory
