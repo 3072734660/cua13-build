@@ -1,0 +1,31 @@
+﻿=== ENABLE MACPORTS RUBY AS DEFAULT ===
+before:
+ls: 无法访问 '/var/mnt/rootfs/usr/local/bin/ruby': No such file or directory
+ls: 无法访问 '/var/mnt/rootfs/usr/local/bin/gem': No such file or directory
+ls: 无法访问 '/var/mnt/rootfs/usr/local/bin/bundle': No such file or directory
+ls: 无法访问 '/var/mnt/rootfs/usr/local/bin/erb': No such file or directory
+ls: 无法访问 '/var/mnt/rootfs/usr/local/bin/irb': No such file or directory
+lrwxr-xr-x 1 root wheel 21 Dec 23 23:41 /var/mnt/rootfs/usr/local/bin/gem -> /opt/local/bin/gem3.3
+lrwxr-xr-x 1 root wheel 22 Dec 23 23:41 /var/mnt/rootfs/usr/local/bin/ruby -> /opt/local/bin/ruby3.3
+--- default ruby ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/usr/local/bin/ruby
+/usr/local/bin/gem
+/usr/local/bin/bundle
+/usr/local/bin/erb
+/usr/local/bin/irb
+ruby 3.3.14 (2026-11-19 revision f4c37f481b) [arm64-darwin22]
+xyz
+{"ok":true}
+ruby_eval_rc=0
+3.5.22
+gem_rc=0
+[default ruby rc=0]
+--- optional openssl require (expected missing libs) ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+	from <internal:/opt/local/lib/ruby3.3/3.3.0/rubygems/core_ext/kernel_require.rb>:136:in `require'
+	from <internal:/opt/local/lib/ruby3.3/3.3.0/rubygems/core_ext/kernel_require.rb>:136:in `require'
+	from -e:1:in `<main>'
+[openssl rc=0]

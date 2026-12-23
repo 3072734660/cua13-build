@@ -1,0 +1,17 @@
+﻿=== RUBY FINAL VERIFY ===
+{ sec = 1796902013, usec = 935002 } Thu Dec 10 19:26:53 2026
+-r-xr-xr-x 1 root wheel 167344 Dec 10 20:52 /var/mnt/rootfs/usr/bin/ruby
+lrwxr-xr-x 1 root wheel     21 Dec 23 23:41 /var/mnt/rootfs/usr/local/bin/gem -> /opt/local/bin/gem3.3
+lrwxr-xr-x 1 root wheel     22 Dec 23 23:41 /var/mnt/rootfs/usr/local/bin/ruby -> /opt/local/bin/ruby3.3
+a46c96838a4b4b53a22f5e6bf1e73824e63f07bae4842b70637d677c44a22a12  /var/mnt/rootfs/usr/bin/ruby
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/usr/local/bin/ruby
+/usr/local/bin/gem
+ruby 3.3.14 (2026-11-19 revision f4c37f481b) [arm64-darwin22]
+xyz
+{"ok":true}
+eval_rc=0
+3.5.22
+gem_rc=0
+[final verify rc=0]

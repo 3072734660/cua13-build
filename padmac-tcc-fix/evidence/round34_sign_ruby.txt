@@ -1,0 +1,35 @@
+﻿=== SIGN MACPORTS RUBY TREE ===
+sign_rc=0
+160 /var/mobile/round34_sign_ruby.log
+  +trust  utf_16_32.bundle
+  +trust  big5.bundle
+  +trust  gb18030.bundle
+  +trust  gbk.bundle
+  +trust  iso2022.bundle
+  +trust  emoji_sjis_kddi.bundle
+  +trust  chinese.bundle
+  +trust  emoji_iso2022_kddi.bundle
+  +trust  japanese_euc.bundle
+  +trust  korean.bundle
+  +trust  escape.bundle
+  +trust  generator.bundle
+  +trust  parser.bundle
+  +trust  sizeof.bundle
+  +trust  escape.bundle
+  +trust  debug.bundle
+  +trust  rbs_extension.bundle
+  +trust  cparse.bundle
+
+Done. newly-trusted=98  already-trusted=56  skipped(non-Mach-O)=11  no-cdhash=0
+--- ruby version/eval/stringio ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+2
+abc
+arm64-darwin22
+[ruby eval rc=0]
+--- gem version ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/bin/bash: gem3.3: command not found
+[gem rc=127]

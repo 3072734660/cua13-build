@@ -1,0 +1,27 @@
+﻿=== TEST ARM64 COPUSUBTYPE STRINGIO ===
+-rwxr-xr-x 1 root wheel 188160 Dec 23 23:25 /var/mnt/rootfs/usr/local/lib/ruby-arm64/stringio.bundle
+--- sign ---
+Loaded 9977 existing trustcache entries.
+=== Signing custom path: /var/mnt/rootfs/usr/local/lib/ruby-arm64 (profile=system) ===
+
+==> /var/mnt/rootfs/usr/local/lib/ruby-arm64
+  +trust  stringio.bundle
+
+Done. newly-trusted=1  already-trusted=0  skipped(non-Mach-O)=0  no-cdhash=0
+sign_rc=0
+--- ruby require stringio via -I ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib/ruby/2.6.0/rubygems/specification.rb:18:in `require': dlopen(/usr/local/lib/ruby-arm64/stringio.bundle, 0x0009): tried: '/usr/local/lib/ruby-arm64/stringio.bundle' (fat file, but missing compatible architecture (have 'x86_64,arm64', need '')), '/System/Volumes/Preboot/Cryptexes/OS/usr/local/lib/ruby-arm64/stringio.bundle' (no such file), '/usr/local/lib/ruby-arm64/stringio.bundle' (fat file, but missing compatible architecture (have 'x86_64,arm64', need '')) - /usr/local/lib/ruby-arm64/stringio.bundle (LoadError)
+	from /System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib/ruby/2.6.0/rubygems/specification.rb:18:in `<top (required)>'
+	from /System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib/ruby/2.6.0/rubygems.rb:1365:in `require'
+	from /System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib/ruby/2.6.0/rubygems.rb:1365:in `<module:Gem>'
+	from /System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib/ruby/2.6.0/rubygems.rb:116:in `<top (required)>'
+	from <internal:gem_prelude>:2:in `require'
+	from <internal:gem_prelude>:2:in `<internal:gem_prelude>'
+[ruby require stringio rc=1]
+--- ruby basic still works ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+ruby 2.6.10p210 (2022-04-12 revision 67958) [universal.arm64e-darwin22]
+rc=0

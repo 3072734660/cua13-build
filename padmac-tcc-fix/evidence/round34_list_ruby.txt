@@ -1,0 +1,20 @@
+﻿=== LIST MACPORTS RUBY COMMANDS ===
+-rwxr-xr-x 1 root wheel   569 Nov 21 22:46 bundle3.3
+-rwxr-xr-x 1 root wheel   571 Nov 21 22:46 bundler3.3
+-rwxr-xr-x 1 root wheel   530 Nov 21 22:46 erb3.3
+-rwxr-xr-x 1 root wheel   258 Nov 21 22:46 gem3.3
+-rwxr-xr-x 1 root wheel   530 Nov 21 22:46 irb3.3
+-rwxr-xr-x 1 root wheel 51616 Dec 23 23:40 ruby3.3
+--- which with current PATH ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/usr/bin/ruby
+/usr/bin/gem
+/usr/bin/bundle
+/usr/bin/irb
+-rwxr-xr-x  1 root  wheel    569 Nov 21 22:46 bundle3.3
+-rwxr-xr-x  1 root  wheel    571 Nov 21 22:46 bundler3.3
+-rwxr-xr-x  1 root  wheel    530 Nov 21 22:46 erb3.3
+-rwxr-xr-x  1 root  wheel    258 Nov 21 22:46 gem3.3
+-rwxr-xr-x  1 root  wheel    530 Nov 21 22:46 irb3.3
+-rwxr-xr-x  1 root  wheel  51616 Dec 23 23:40 ruby3.3

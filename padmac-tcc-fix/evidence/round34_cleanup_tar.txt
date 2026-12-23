@@ -1,0 +1,5 @@
+﻿=== CLEANUP RUBY TARBALL ===
+-rw-r--r-- 1 mobile mobile 18519269 Dec 23 23:39 /var/mobile/ruby33-3.3.14_0+yjit.darwin_22.arm64.tbz2
+ls: 无法访问 '/var/mobile/ruby33-3.3.14_0+yjit.darwin_22.arm64.tbz2': No such file or directory
+-rwxr-xr-x 1 root wheel 51616 Dec 23 23:40 /var/mnt/rootfs/opt/local/bin/ruby3.3
+lrwxr-xr-x 1 root wheel    22 Dec 23 23:41 /var/mnt/rootfs/usr/local/bin/ruby -> /opt/local/bin/ruby3.3

@@ -1,0 +1,36 @@
+﻿=== INSTALL MACPORTS RUBY 3.3 INTO /opt/local ===
+before:
+ls: 无法访问 '/opt/local/bin/ruby3.3': No such file or directory
+-rw-r--r-- 1 mobile mobile 18519269 Dec 23 23:39 /var/mobile/ruby33-3.3.14_0+yjit.darwin_22.arm64.tbz2
+e40b4742524577a8c65c10f1586bf9c8ae4a31a20984c03109151eeed0f1bafa  /var/mobile/ruby33-3.3.14_0+yjit.darwin_22.arm64.tbz2
+3057 /var/mobile/round34_ruby_tar_list.txt
+conflicts:
+5 /var/mobile/round34_ruby_conflicts.txt
++PORTFILE
++CONTENTS
++DESC
++STATE
++COMMENT
+only MacPorts metadata collisions; extracting ./opt only
+--- extract ---
+tar_rc=0
+2523 /var/mobile/round34_ruby_extract.err
+-rwxr-xr-x 1 root wheel   34116 Nov 21 22:46 /var/mnt/rootfs/opt/local/bin/ruby3.3
+-rwxr-xr-x 1 root wheel 6313774 Nov 21 22:46 /var/mnt/rootfs/opt/local/lib/libruby.3.3.dylib
+--- version ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+ruby 3.3.14 (2026-11-19 revision f4c37f481b) [arm64-darwin22]
+[ruby version rc=0]
+--- eval/stringio ---
+chdir: No such file or directory
+[launchdchrootexec] target=/usr/bin/env arch=arm64e insert=/usr/local/lib/libmachook.dylib
+/opt/local/lib/ruby3.3/3.3.0/monitor.rb:10:in `require': dlopen(/opt/local/lib/ruby3.3/3.3.0/arm64-darwin22/monitor.bundle, 0x0009): tried: '/opt/local/lib/ruby3.3/3.3.0/arm64-darwin22/monitor.bundle' (code signature invalid in <D7BB1E9C-81E8-3DF2-BB3C-05442A4228C5> '/opt/local/lib/ruby3.3/3.3.0/arm64-darwin22/monitor.bundle' (errno=1) sliceOffset=0x00000000, codeBlobOffset=0x0000CF80, codeBlobSize=0x0000021B), '/System/Volumes/Preboot/Cryptexes/OS/opt/local/lib/ruby3.3/3.3.0/arm64-darwin22/monitor.bundle' (no such file), '/opt/local/lib/ruby3.3/3.3.0/arm64-darwin22/monitor.bundle' (code signature invalid in <D7BB1E9C-81E8-3DF2-BB3C-05442A4228C5> '/opt/local/lib/ruby3.3/3.3.0/arm64-darwin22/monitor.bundle' (errno=1) sliceOffset=0x00000000, codeBlobOffset=0x0000CF80, codeBlobSize=0x0000021B) - /opt/local/lib/ruby3.3/3.3.0/arm64-darwin22/monitor.bundle (LoadError)
+	from /opt/local/lib/ruby3.3/3.3.0/monitor.rb:10:in `<top (required)>'
+	from <internal:/opt/local/lib/ruby3.3/3.3.0/rubygems/core_ext/kernel_require.rb>:9:in `require'
+	from <internal:/opt/local/lib/ruby3.3/3.3.0/rubygems/core_ext/kernel_require.rb>:9:in `<top (required)>'
+	from /opt/local/lib/ruby3.3/3.3.0/rubygems.rb:1395:in `eval'
+	from /opt/local/lib/ruby3.3/3.3.0/rubygems.rb:1395:in `<top (required)>'
+	from <internal:gem_prelude>:2:in `require'
+	from <internal:gem_prelude>:2:in `<internal:gem_prelude>'
+[ruby eval rc=1]

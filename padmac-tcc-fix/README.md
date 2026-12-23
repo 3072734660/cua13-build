@@ -78,6 +78,12 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   `/opt/local/bin/perl5.34`, signed 52 new bundles with `sign_installed.sh`. Verified
   default `perl` = v5.34.3, `1+1`→2, `JSON::PP`, `Digest::SHA`, `POSIX`, `B`. See
   [docs/PERL_MACPORTS_FIX_20261223.md](docs/PERL_MACPORTS_FIX_20261223.md).
+- **Ruby fixed with MacPorts Ruby 3.3.** System Ruby 2.6.10 cannot load its arm64e
+  stringio.bundle. Installed `ruby33-3.3.14_0+yjit.darwin_22.arm64` under `/opt/local`
+  (only `./opt`; Perl files preserved), signed 98 new bundles, and symlinked
+  `ruby/gem/bundle/erb/irb` in `/usr/local/bin`. Verified default `ruby` 3.3.14,
+  stringio, JSON, RubyGems and gem 3.5.22. Optional openssl/zlib/psych/fiddle still need
+  MacPorts libs. See [docs/RUBY_MACPORTS_FIX_20261223.md](docs/RUBY_MACPORTS_FIX_20261223.md).
 
 ## What was needed for TCC
 
@@ -117,6 +123,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [scripts/diskmanagementd/](scripts/diskmanagementd) | partial macOS `diskmanagementd` wrapper plist |
 | [scripts/mds/](scripts/mds) | partial macOS mds / mds_stores wrappers for Spotlight |
 | [scripts/perl/](scripts/perl) | MacPorts Perl 5.34 install, symlink, sign and verification scripts |
+| [scripts/ruby/](scripts/ruby) | MacPorts Ruby 3.3 install, dependency scan, sign and verification scripts |
 | [docs/3D_WORKSPACE_AMFI_FIX_20261223.md](docs/3D_WORKSPACE_AMFI_FIX_20261223.md) | AMFI 0x20 fix for the 3d workspace's five apps |
 | [docs/FILES_MAPPING_PADMAC_FIX_20261223.md](docs/FILES_MAPPING_PADMAC_FIX_20261223.md) | Files ⇄ Desktop mapping, padmac rename, reverse folder upload |
 | [docs/ORCASLICER_CONFIG_WIZARD_FIX_20261223.md](docs/ORCASLICER_CONFIG_WIZARD_FIX_20261223.md) | blank/uncloseable OrcaSlicer configuration wizard |
@@ -124,6 +131,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/DISKMANAGEMENTD_PARTIAL_20261223.md](docs/DISKMANAGEMENTD_PARTIAL_20261223.md) | partial `diskutil list` recovery; daemon SIGTRAP and hdiutil gap remain |
 | [docs/SPOTLIGHT_MDS_PARTIAL_20261223.md](docs/SPOTLIGHT_MDS_PARTIAL_20261223.md) | Spotlights mds services now run; indexing still unknown |
 | [docs/PERL_MACPORTS_FIX_20261223.md](docs/PERL_MACPORTS_FIX_20261223.md) | system Perl arm64e load failure → working MacPorts Perl 5.34 |
+| [docs/RUBY_MACPORTS_FIX_20261223.md](docs/RUBY_MACPORTS_FIX_20261223.md) | system Ruby arm64e stringio failure → working MacPorts Ruby 3.3 |
 
 ## Caveats
 
