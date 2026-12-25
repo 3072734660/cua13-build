@@ -341,6 +341,14 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   hdiutil/diskimagesiod -9; say TTSPlugins arch mismatch + TTSAQ -50; System Events process
   -600. See
   [docs/REMAINING_GAPS_ROUND53_20261225.md](docs/REMAINING_GAPS_ROUND53_20261225.md).
+- **Round-71 regression smoke: fixed core items still work; unresolved list unchanged.**
+  dscl 117 users, dscacheutil 936 lines, system_profiler 417B, networksetup 23 lines,
+  osascript=2, MLX 0.29.3 CPU; default `perl` (/usr/local/bin/perl) and `ruby` work incl.
+  JSON::PP/StringIO. Using old `/usr/bin/perl` fails as before (not regression). One transient
+  `MACWS-JIT authorization failed` abort in `wc` cleared on retry; a new
+  `com.macwsguide.macos-locationd` PID26001 appeared without us loading it and load average
+  was 9–11. mdutil still unknown, diskutil list rc1. See
+  [docs/FINAL_SMOKE_ROUND71_20261225.md](docs/FINAL_SMOKE_ROUND71_20261225.md).
 
 ## What was needed for TCC
 
@@ -427,6 +435,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/HDIUTIL_DISKIMAGESIOD_RETRY_20261225.md](docs/HDIUTIL_DISKIMAGESIOD_RETRY_20261225.md) | round-69 hdiutil: diskimagesiod wrapper still -9 even with diskarb stable; create still Device not configured |
 | [docs/SPOTLIGHT_MDUTIL_MANUAL_STORE_DIR_20261225.md](docs/SPOTLIGHT_MDUTIL_MANUAL_STORE_DIR_20261225.md) | round-70 Spotlight: creating empty /.Spotlight-V100 does not fix mdutil unknown/-400; removed again |
 | [docs/REMAINING_GAPS_ROUND53_20261225.md](docs/REMAINING_GAPS_ROUND53_20261225.md) | round-53 consolidated summary of all unresolved blockers and evidence |
+| [docs/FINAL_SMOKE_ROUND71_20261225.md](docs/FINAL_SMOKE_ROUND71_20261225.md) | round-71 regression smoke: fixed core items work; mdutil/diskutil still fail; transient JIT abort |
 
 ## Caveats
 
