@@ -350,6 +350,12 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   `com.apple.diskarbitrationd` PID29031 also came up. hdiutil create still rc1 Device not
   configured; original-label diskimagesiod still -9 and was rolled back. See
   [docs/DISKUTIL_FIXED_ORIGINAL_LABEL_20261225.md](docs/DISKUTIL_FIXED_ORIGINAL_LABEL_20261225.md).
+- **say round-78: original label + -daemon AudioComponentRegistrar also fails.** Before the
+  test, a `com.apple.macosbooter.audio.AudioComponentRegistrar` PID25472 (-daemon) had appeared
+  without us loading it. Loading an original-label `com.apple.audio.AudioComponentRegistrar`
+  -daemon wrapper added PID30389; Fred/Albert still gave 4096B AIFF and missing_arch 20.
+  Our wrapper was unloaded/removed, leaving PID25472; say is still unfixed. See
+  [docs/SAY_ORIGINAL_LABEL_DAEMON_RETRY_20261225.md](docs/SAY_ORIGINAL_LABEL_DAEMON_RETRY_20261225.md).
 - **Round-71 regression smoke: fixed core items still work; unresolved list unchanged.**
   dscl 117 users, dscacheutil 936 lines, system_profiler 417B, networksetup 23 lines,
   osascript=2, MLX 0.29.3 CPU; default `perl` (/usr/local/bin/perl) and `ruby` work incl.
@@ -453,6 +459,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/SYSTEM_EVENTS_RETRY_AFTER_DS_FIX_20261225.md](docs/SYSTEM_EVENTS_RETRY_AFTER_DS_FIX_20261225.md) | round-72 System Events: name/version ok, process queries still -600 after dscl/DiskArb/mds fixes |
 | [docs/FINAL_ACCEPTANCE_CHECKLIST_ROUND56.md](docs/FINAL_ACCEPTANCE_CHECKLIST_ROUND56.md) | round-56 per-objective checklist: fixed/partial/unresolved with evidence |
 | [docs/DISKUTIL_FIXED_ORIGINAL_LABEL_20261225.md](docs/DISKUTIL_FIXED_ORIGINAL_LABEL_20261225.md) | round-74 diskutil FIXED with original label diskmanagementd; hdiutil still fails |
+| [docs/SAY_ORIGINAL_LABEL_DAEMON_RETRY_20261225.md](docs/SAY_ORIGINAL_LABEL_DAEMON_RETRY_20261225.md) | round-78 say: original label + -daemon AudioComponentRegistrar retry fails; macosbooter instance observed |
 
 ## Caveats
 
