@@ -178,6 +178,16 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   added a venv `.pth`: float32/float16 matmul, exp/sum/linalg.norm, `mlx.nn.Linear`
   and `nn.value_and_grad` all pass. See
   [docs/MLX_LOAD_CPU_ONLY_20261225.md](docs/MLX_LOAD_CPU_ONLY_20261225.md).
+- **Keychain/securityd crash fixed: csparser.bundle was not in trustcache (2026-12-25).**
+  `securityd+0x45008` was traced to `bl _abort` inside the initializer that compiles five
+  SecRequirements. A standalone arm64e C test of `SecRequirementCreateWithString("anchor apple")`
+  returned -50 until the Security.framework `csparser.bundle` CDHashes
+  (`6d6f72d8…`, `982017eb…`) were added to trustcache; then it returned 0. Keychain add no
+  longer hangs or SIGABRTs securityd (same PID, no new .ips), but now returns rc152
+  "Unable to obtain authorization for this operation." and rc206 for keychain settings/create.
+  Keychain writes are therefore still open, at the authorization layer rather than the old
+  crash/hang. No persistent file was changed; the trustcache entries are lost on reboot. See
+  [docs/SECURITYD_CSPARSER_TRUSTCACHE_20261225.md](docs/SECURITYD_CSPARSER_TRUSTCACHE_20261225.md).
 
 ## What was needed for TCC
 
@@ -244,6 +254,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/KEYCHAIN_WRITE_HANG_20261223.md](docs/KEYCHAIN_WRITE_HANG_20261223.md) | Keychain write hang, orphan cleanup and securityd SIGABRT crashes |
 | [docs/CMAKE_3_31_INSTALL_20261225.md](docs/CMAKE_3_31_INSTALL_20261225.md) | DSH stellaros CMake 3.31.6 + cc/c++/ar/ranlib repair and real builds |
 | [docs/MLX_LOAD_CPU_ONLY_20261225.md](docs/MLX_LOAD_CPU_ONLY_20261225.md) | DSH llm MLX trustcache fix + CMake CPU-only 0.29.3 running compute |
+| [docs/SECURITYD_CSPARSER_TRUSTCACHE_20261225.md](docs/SECURITYD_CSPARSER_TRUSTCACHE_20261225.md) | securityd SIGABRT root cause (csparser -50→0); Keychain write now rc152 auth layer |
 
 ## Caveats
 
