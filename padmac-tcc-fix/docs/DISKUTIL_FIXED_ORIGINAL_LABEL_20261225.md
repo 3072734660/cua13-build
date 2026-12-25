@@ -12,6 +12,10 @@ ctypes `bootstrap_look_up` 也成功拿到 `com.apple.diskmanagementd` port5635�
 把同一 ProgramArguments/MachServices 的 wrapper Label 改成 `com.apple.diskmanagementd` 后，
 `diskutil list` 直接 **rc0**，返回真实磁盘列表。
 
+**round75 延迟复核**（`round75_diskutil_state_check.txt`）：约 2 分钟后 diskmanagementd 29165、
+系统 diskarb 29031 等均仍 running（CPU0.0），`diskutil list` 仍 rc0 19 行/1066 B，
+`diskutil info disk0` rc0，uptime/SpringBoard 未变 → 修复持续。
+
 证据 `round74_dm_applelabel_test.txt`（一次性测试，load → diskutil rc0 → cleanup）：
 
 ```
