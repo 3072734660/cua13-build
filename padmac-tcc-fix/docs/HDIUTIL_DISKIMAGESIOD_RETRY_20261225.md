@@ -17,6 +17,13 @@ create 仍 Device not configured，之后回滚。现在 diskarbitrationd 已稳
 - 说明 diskarbitrationd 稳定没有改变 diskimagesiod 的 -9 结果；比 round43 只确认了
   “不是缺 DiskArb”这一排除项。
 
+## round76 补充排除：trustcache 仍在
+
+`round76_check_diskimages_trust.txt`：`ldid -h /usr/libexec/diskimagesiod` 的 arm64e CDHash
+`635d7900…` 仍能在 `jbctl trustcache info` 中命中 1；所以 round69 -9 **不是缺 trustcache
+/ AMFI 代码签名拒绝**。同 round74：即使用原 label `com.apple.diskimagesiod` 也 -9。
+-9 仍原因不明。系统 jobs 恢复后仍 `- 0` 未运行。
+
 ## 回滚与当前状态
 
 - 执行既有 `round43_rollback_diskimagesiod.sh`：unload rc0，plist 已删除（ls No such file），
