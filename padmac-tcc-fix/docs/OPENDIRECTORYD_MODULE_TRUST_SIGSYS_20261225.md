@@ -1,6 +1,7 @@
 # dscl / opendirectoryd 第二轮：模块 trustcache 修复了 fatal config abort，下一层是 SystemCache kauth SIGSYS（2026-12-25）
 
 **本轮进展：dscl 仍未修好（仍 rc70 eServerError，opendirectoryd 无法保持运行）。**
+**后续 round 56 已修好：见 [OPENDIRECTORYD_SHIM_FIX_20261225.md](OPENDIRECTORYD_SHIM_FIX_20261225.md)。**
 但把上一轮“nodeconfig 校验 fatal”推进到了下一层，找到并修复了真正的第一步根因：
 
 1. `OS_ACTIVITY_DT_MODE=YES OS_ACTIVITY_MODE=debug /usr/libexec/opendirectoryd`

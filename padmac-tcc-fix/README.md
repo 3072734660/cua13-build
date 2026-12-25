@@ -214,6 +214,17 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   `SIGSYS` (rc140) at `__identitysvc` from `SystemCache`'s kauth listener. `OD_DEBUG_MODE=1`
   did not switch it to debug services. dscl still rc70; no persistent change. See
   [docs/OPENDIRECTORYD_MODULE_TRUST_SIGSYS_20261225.md](docs/OPENDIRECTORYD_MODULE_TRUST_SIGSYS_20261225.md).
+- **dscl and dscacheutil fixed: arm64e `__identitysvc` interpose + launchd wrapper (2026-12-25).**
+  Direct opendirectoryd after the module trust fix survived only after a DYLD
+  `__identitysvc` interpose shim parks SystemCache's unsupported kauth worker thread.
+  A temporary LaunchDaemon wrapper with the original 7 MachServices (target `/bin/bash` →
+  shim launcher → `exec /usr/libexec/opendirectoryd`) gave PID 13502 and working dscl; the
+  persistent v4 install uses `/opt/local/libexec/macws-od/` and clean environment with PID 13943.
+  Verified: `dscl . -list /Users` rc0 117 lines, `/Groups` rc0 145 lines,
+  `dscl . -read /Users/root ...` rc0, `dscacheutil -q user` rc0 936 lines. No system binary or
+  original plist was changed. Trustcache is volatile and the shim worker is parked (not full
+  kauth semantics); see
+  [docs/OPENDIRECTORYD_SHIM_FIX_20261225.md](docs/OPENDIRECTORYD_SHIM_FIX_20261225.md).
 
 ## What was needed for TCC
 
@@ -284,6 +295,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/KEYCHAIN_AUTHORIZATION_SESSION_20261225.md](docs/KEYCHAIN_AUTHORIZATION_SESSION_20261225.md) | exact Keychain error -60008 errAuthorizationInternal; Aqua-session injection probes failed |
 | [docs/SYSTEM_PROFILER_TRUSTCACHE_FIX_20261225.md](docs/SYSTEM_PROFILER_TRUSTCACHE_FIX_20261225.md) | system_profiler fixed: 112 reporter CDHashes in trustcache → all 52 datatypes + real data |
 | [docs/OPENDIRECTORYD_MODULE_TRUST_SIGSYS_20261225.md](docs/OPENDIRECTORYD_MODULE_TRUST_SIGSYS_20261225.md) | OpenDirectory modules trustcache → new SIGSYS at SystemCache kauth/__identitysvc; dscl remains rc70 |
+| [docs/OPENDIRECTORYD_SHIM_FIX_20261225.md](docs/OPENDIRECTORYD_SHIM_FIX_20261225.md) | dscl/dscacheutil fixed via arm64e identitysvc interpose shim + launchd wrapper (PID 13943) |
 
 ## Caveats
 
