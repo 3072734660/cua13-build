@@ -261,6 +261,14 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   temporary wrapper gave a live process but say still saw Mach lookup No such process and
   TTSAQ -50. Wrapper unloaded/removed; only its two trustcache hashes remain this boot.
   See [docs/SAY_ARCH_AND_AUDIO_REGISTRAR_20261225.md](docs/SAY_ARCH_AND_AUDIO_REGISTRAR_20261225.md).
+- **Keychain round-61: creating a dedicated keychain / fixing search list / -A all fail.**
+  The default `/Users/root/Library/Keychains/login.keychain-db` exists (20,460 B) and HOME is
+  `/private/var/root`, but `security list-keychains` and `security create-keychain -p ...`
+  both fail with "parameters ... not valid" (rc206), and `add-generic-password -A` with an
+  explicit keychain still fails rc152 authorization. Setting search list/default keychain
+  also returns SecKeychainSetSearchList/SetDefault invalid. So no headless dedicated-keychain
+  workaround; no files changed. See
+  [docs/KEYCHAIN_CREATE_AND_SEARCHLIST_20261225.md](docs/KEYCHAIN_CREATE_AND_SEARCHLIST_20261225.md).
 
 ## What was needed for TCC
 
@@ -336,6 +344,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/DISKUTIL_HDIUTIL_KEYCHAIN_RECHECK_20261225.md](docs/DISKUTIL_HDIUTIL_KEYCHAIN_RECHECK_20261225.md) | round-58 recheck: Keychain rc152, hdiutil rc1; diskutil list rc1 again, wrappers reloaded then reverted |
 | [docs/SAY_TTS_PLUGIN_ARCH_20261225.md](docs/SAY_TTS_PLUGIN_ARCH_20261225.md) | round-59 say: TTS plugins fail compatible-arch check; No speech service/AudioComponentRegistrar missing |
 | [docs/SAY_ARCH_AND_AUDIO_REGISTRAR_20261225.md](docs/SAY_ARCH_AND_AUDIO_REGISTRAR_20261225.md) | round-60 say: confirmed arm64e, legacy voices still TTSAQ -50 (0 audio); AudioComponentRegistrar wrapper tried, removed |
+| [docs/KEYCHAIN_CREATE_AND_SEARCHLIST_20261225.md](docs/KEYCHAIN_CREATE_AND_SEARCHLIST_20261225.md) | round-61 Keychain: new keychain/search-list/-A all fail; no headless workaround |
 
 ## Caveats
 
