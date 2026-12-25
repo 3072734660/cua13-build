@@ -269,6 +269,13 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   also returns SecKeychainSetSearchList/SetDefault invalid. So no headless dedicated-keychain
   workaround; no files changed. See
   [docs/KEYCHAIN_CREATE_AND_SEARCHLIST_20261225.md](docs/KEYCHAIN_CREATE_AND_SEARCHLIST_20261225.md).
+- **say round-62: AudioComponentRegistrar agent mode + original label still not visible to
+  say; wrapper removed.** With original label `com.apple.audio.AudioComponentRegistrar`, no
+  `-daemon`, and MachServices main+Prefs, launchd showed PID19663 state=running. But Fred
+  stderr was byte-for-byte the same as round60 (84,950 B): AudioComponentRegistrar lookup
+  No such process ×2, TTSAQ err -50 ×3, 4096B AIFF. Unloaded and removed the plist; dscl still
+  117 lines / opendirectoryd PID 13943. See
+  [docs/SAY_AUDIO_REGISTRAR_AGENT_ATTEMPT_20261225.md](docs/SAY_AUDIO_REGISTRAR_AGENT_ATTEMPT_20261225.md).
 
 ## What was needed for TCC
 
@@ -345,6 +352,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/SAY_TTS_PLUGIN_ARCH_20261225.md](docs/SAY_TTS_PLUGIN_ARCH_20261225.md) | round-59 say: TTS plugins fail compatible-arch check; No speech service/AudioComponentRegistrar missing |
 | [docs/SAY_ARCH_AND_AUDIO_REGISTRAR_20261225.md](docs/SAY_ARCH_AND_AUDIO_REGISTRAR_20261225.md) | round-60 say: confirmed arm64e, legacy voices still TTSAQ -50 (0 audio); AudioComponentRegistrar wrapper tried, removed |
 | [docs/KEYCHAIN_CREATE_AND_SEARCHLIST_20261225.md](docs/KEYCHAIN_CREATE_AND_SEARCHLIST_20261225.md) | round-61 Keychain: new keychain/search-list/-A all fail; no headless workaround |
+| [docs/SAY_AUDIO_REGISTRAR_AGENT_ATTEMPT_20261225.md](docs/SAY_AUDIO_REGISTRAR_AGENT_ATTEMPT_20261225.md) | round-62 say: AudioComponentRegistrar agent mode/original label still not visible; removed |
 
 ## Caveats
 
