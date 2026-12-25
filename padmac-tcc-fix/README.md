@@ -196,6 +196,16 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   bsexec gives SIGTRAP. No persistent change this round; Keychain write remains at the
   authorization layer. See
   [docs/KEYCHAIN_AUTHORIZATION_SESSION_20261225.md](docs/KEYCHAIN_AUTHORIZATION_SESSION_20261225.md).
+- **system_profiler fixed: 52 reporter bundles were missing from trustcache (2026-12-25).**
+  The main binary and reporters are x86_64+arm64e; sample reporter CDHashes were absent from
+  trustcache, so `dlopen` was rejected and `-listDataTypes` stayed a 22-byte header. Added the
+  **112 unique CDHashes** of all 56 `Contents/MacOS` executables (including XPC services):
+  `jbctl trustcache add` success 112 / fail 0. After: `-listDataTypes` rc0, 1082 bytes,
+  52 datatypes; `SPHardwareDataType` returned real Hardware Overview (417 bytes), and
+  `SPSoftwareDataType` returned macOS 13.4 (22F66)/Darwin 22.3.0 (371 bytes). No files were
+  changed; trustcache is lost on reboot and must be re-applied from the saved 112-hash list.
+  See
+  [docs/SYSTEM_PROFILER_TRUSTCACHE_FIX_20261225.md](docs/SYSTEM_PROFILER_TRUSTCACHE_FIX_20261225.md).
 
 ## What was needed for TCC
 
@@ -264,6 +274,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/MLX_LOAD_CPU_ONLY_20261225.md](docs/MLX_LOAD_CPU_ONLY_20261225.md) | DSH llm MLX trustcache fix + CMake CPU-only 0.29.3 running compute |
 | [docs/SECURITYD_CSPARSER_TRUSTCACHE_20261225.md](docs/SECURITYD_CSPARSER_TRUSTCACHE_20261225.md) | securityd SIGABRT root cause (csparser -50→0); Keychain write now rc152 auth layer |
 | [docs/KEYCHAIN_AUTHORIZATION_SESSION_20261225.md](docs/KEYCHAIN_AUTHORIZATION_SESSION_20261225.md) | exact Keychain error -60008 errAuthorizationInternal; Aqua-session injection probes failed |
+| [docs/SYSTEM_PROFILER_TRUSTCACHE_FIX_20261225.md](docs/SYSTEM_PROFILER_TRUSTCACHE_FIX_20261225.md) | system_profiler fixed: 112 reporter CDHashes in trustcache → all 52 datatypes + real data |
 
 ## Caveats
 
