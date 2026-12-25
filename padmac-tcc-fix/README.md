@@ -299,6 +299,15 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   stderr with no bootstrap error; mds/diskarb stayed running. Job unloaded and original plist
   restored. Client still gets `[framework] Server not available`. See
   [docs/DISKMANAGEMENTD_BOOTSTRAP_CHECKIN_20261225.md](docs/DISKMANAGEMENTD_BOOTSTRAP_CHECKIN_20261225.md).
+- **diskutil round-66: domain warning also applies to working opendirectoryd; DiskManagement
+  framework binary unreadable on disk (likely dyld shared cache).** The installed
+  diskmanagementd wrapper has the correct `com.apple.diskmanagementd` MachService, and
+  `launchctl print` shows opendirectoryd also in user/501, so user/foreground is not the
+  differentiator. `/System/Library/PrivateFrameworks/DiskManagement.framework/DiskManagement`
+  symlink opens with FileNotFoundError (host find sees entry), so the framework is likely
+  cache-backed and its client service names cannot be scanned from disk. State unchanged:
+  diskarb/mds/mds_stores/opendirectoryd running, diskmanagementd unloaded. See
+  [docs/DISKMANAGEMENT_FRAMEWORK_CACHE_AND_DOMAIN_20261225.md](docs/DISKMANAGEMENT_FRAMEWORK_CACHE_AND_DOMAIN_20261225.md).
 
 ## What was needed for TCC
 
@@ -379,6 +388,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/SPOTLIGHT_DISKARB_MDS_RESTORED_20261225.md](docs/SPOTLIGHT_DISKARB_MDS_RESTORED_20261225.md) | round-63 Spotlight: mds trap = missing DiskArb; diskarb+mds+mds_stores running, mdutil still -400 |
 | [docs/DISKUTIL_DISKMANAGEMENT_SESSION_20261225.md](docs/DISKUTIL_DISKMANAGEMENT_SESSION_20261225.md) | round-64 diskutil: diskmanagementd running+endpoint but client gets Server not available; unloaded |
 | [docs/DISKMANAGEMENTD_BOOTSTRAP_CHECKIN_20261225.md](docs/DISKMANAGEMENTD_BOOTSTRAP_CHECKIN_20261225.md) | round-65 diskmanagementd: bootstrap_check_in strings; debug no failure message; still Server not available |
+| [docs/DISKMANAGEMENT_FRAMEWORK_CACHE_AND_DOMAIN_20261225.md](docs/DISKMANAGEMENT_FRAMEWORK_CACHE_AND_DOMAIN_20261225.md) | round-66 diskutil: domain warning shared by working opendirectoryd; framework binary cache-backed/unreadable |
 
 ## Caveats
 
