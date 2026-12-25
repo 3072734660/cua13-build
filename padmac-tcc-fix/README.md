@@ -335,6 +335,12 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   removed again (rmdir rc0). So the missing store dir is not the cause; volume recognition
   in mds remains the blocker. Four daemons still running. See
   [docs/SPOTLIGHT_MDUTIL_MANUAL_STORE_DIR_20261225.md](docs/SPOTLIGHT_MDUTIL_MANUAL_STORE_DIR_20261225.md).
+- **Round-53 consolidated status of remaining gaps:** Keychain still blocked on missing
+  Aqua/security session (-60008); Spotlight mds restored but volume state unknown/-400;
+  diskutil DiskManagement client `Server not available` after successful bootstrap lookup;
+  hdiutil/diskimagesiod -9; say TTSPlugins arch mismatch + TTSAQ -50; System Events process
+  -600. See
+  [docs/REMAINING_GAPS_ROUND53_20261225.md](docs/REMAINING_GAPS_ROUND53_20261225.md).
 
 ## What was needed for TCC
 
@@ -420,6 +426,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/DISKMANAGEMENT_BOOTSTRAP_LOOKUP_SUCCESS_20261225.md](docs/DISKMANAGEMENT_BOOTSTRAP_LOOKUP_SUCCESS_20261225.md) | round-68 diskutil: ctypes bootstrap_look_up succeeds for diskmanagementd; Server not available is post-lookup |
 | [docs/HDIUTIL_DISKIMAGESIOD_RETRY_20261225.md](docs/HDIUTIL_DISKIMAGESIOD_RETRY_20261225.md) | round-69 hdiutil: diskimagesiod wrapper still -9 even with diskarb stable; create still Device not configured |
 | [docs/SPOTLIGHT_MDUTIL_MANUAL_STORE_DIR_20261225.md](docs/SPOTLIGHT_MDUTIL_MANUAL_STORE_DIR_20261225.md) | round-70 Spotlight: creating empty /.Spotlight-V100 does not fix mdutil unknown/-400; removed again |
+| [docs/REMAINING_GAPS_ROUND53_20261225.md](docs/REMAINING_GAPS_ROUND53_20261225.md) | round-53 consolidated summary of all unresolved blockers and evidence |
 
 ## Caveats
 
