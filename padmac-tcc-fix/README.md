@@ -323,6 +323,12 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   a missing Mach service lookup; it happens after lookup (XPC handshake/another server).
   diskmanagementd was unloaded after the test; four daemons unchanged. See
   [docs/DISKMANAGEMENT_BOOTSTRAP_LOOKUP_SUCCESS_20261225.md](docs/DISKMANAGEMENT_BOOTSTRAP_LOOKUP_SUCCESS_20261225.md).
+- **hdiutil round-69: retry diskimagesiod wrapper with diskarb stable still exits -9; create
+  still Device not configured.** Old round43 wrapper loaded rc0 then immediately status -9
+  crash-loop; `hdiutil create -size 5m` still rc1 Device not configured and no dmg. Rolled
+  back via round43_rollback (wrapper plist removed, binary hash unchanged). Four base daemons
+  stayed running. See
+  [docs/HDIUTIL_DISKIMAGESIOD_RETRY_20261225.md](docs/HDIUTIL_DISKIMAGESIOD_RETRY_20261225.md).
 
 ## What was needed for TCC
 
@@ -406,6 +412,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/DISKMANAGEMENT_FRAMEWORK_CACHE_AND_DOMAIN_20261225.md](docs/DISKMANAGEMENT_FRAMEWORK_CACHE_AND_DOMAIN_20261225.md) | round-66 diskutil: domain warning shared by working opendirectoryd; framework binary cache-backed/unreadable |
 | [docs/ROUND67_CUSTOM_DAEMONS_DISAPPEARED_RESTORED_20261225.md](docs/ROUND67_CUSTOM_DAEMONS_DISAPPEARED_RESTORED_20261225.md) | round-67: custom daemon jobs disappeared without reboot; reloaded and verified; bootstrap_look_up compile failed |
 | [docs/DISKMANAGEMENT_BOOTSTRAP_LOOKUP_SUCCESS_20261225.md](docs/DISKMANAGEMENT_BOOTSTRAP_LOOKUP_SUCCESS_20261225.md) | round-68 diskutil: ctypes bootstrap_look_up succeeds for diskmanagementd; Server not available is post-lookup |
+| [docs/HDIUTIL_DISKIMAGESIOD_RETRY_20261225.md](docs/HDIUTIL_DISKIMAGESIOD_RETRY_20261225.md) | round-69 hdiutil: diskimagesiod wrapper still -9 even with diskarb stable; create still Device not configured |
 
 ## Caveats
 
