@@ -341,6 +341,15 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   hdiutil/diskimagesiod -9; say TTSPlugins arch mismatch + TTSAQ -50; System Events process
   -600. See
   [docs/REMAINING_GAPS_ROUND53_20261225.md](docs/REMAINING_GAPS_ROUND53_20261225.md).
+- **diskutil FIXED (round 74): diskmanagementd must use the original label
+  `com.apple.diskmanagementd`.** A wrapper with the old custom label ran and was lookup-able
+  but diskutil still failed Server not available. Relabeling the same wrapper to the original
+  Apple label made `diskutil list` rc0 (19 lines, real disk0/disk1/APFS volumes) and
+  `diskutil info disk0` rc0 (APPLE SSD AP1024Q). Installed KeepAlive plist at
+  `/var/jb/usr/macOS/LaunchDaemons/com.apple.diskmanagementd.plist`, PID29165; system
+  `com.apple.diskarbitrationd` PID29031 also came up. hdiutil create still rc1 Device not
+  configured; original-label diskimagesiod still -9 and was rolled back. See
+  [docs/DISKUTIL_FIXED_ORIGINAL_LABEL_20261225.md](docs/DISKUTIL_FIXED_ORIGINAL_LABEL_20261225.md).
 - **Round-71 regression smoke: fixed core items still work; unresolved list unchanged.**
   dscl 117 users, dscacheutil 936 lines, system_profiler 417B, networksetup 23 lines,
   osascript=2, MLX 0.29.3 CPU; default `perl` (/usr/local/bin/perl) and `ruby` work incl.
@@ -443,6 +452,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/FINAL_SMOKE_ROUND71_20261225.md](docs/FINAL_SMOKE_ROUND71_20261225.md) | round-71 regression smoke: fixed core items work; mdutil/diskutil still fail; transient JIT abort |
 | [docs/SYSTEM_EVENTS_RETRY_AFTER_DS_FIX_20261225.md](docs/SYSTEM_EVENTS_RETRY_AFTER_DS_FIX_20261225.md) | round-72 System Events: name/version ok, process queries still -600 after dscl/DiskArb/mds fixes |
 | [docs/FINAL_ACCEPTANCE_CHECKLIST_ROUND56.md](docs/FINAL_ACCEPTANCE_CHECKLIST_ROUND56.md) | round-56 per-objective checklist: fixed/partial/unresolved with evidence |
+| [docs/DISKUTIL_FIXED_ORIGINAL_LABEL_20261225.md](docs/DISKUTIL_FIXED_ORIGINAL_LABEL_20261225.md) | round-74 diskutil FIXED with original label diskmanagementd; hdiutil still fails |
 
 ## Caveats
 

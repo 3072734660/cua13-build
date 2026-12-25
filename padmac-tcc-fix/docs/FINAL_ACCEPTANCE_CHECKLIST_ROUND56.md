@@ -1,5 +1,9 @@
 # Objective 逐项验收清单（round 56，2026-12-25）
 
+> **round74 更新：diskutil 已修好**（原 label diskmanagementd：`diskutil list` rc0 19 行、
+> `diskutil info disk0` rc0；详见 DISKUTIL_FIXED_ORIGINAL_LABEL_20261225.md）；**hdiutil
+> 仍失败**。下表“diskutil 当前未修”为 round56 时历史状态，已被 round74 取代。
+
 状态依据 README + 最新 round71 smoke / round72 System Events recheck。**目标尚未全部完成，
 仍为 active。** 已修项多数依赖当前 boot trustcache 与已加载 daemon；重启后要重新加 trust/
 load（详见各文档）。

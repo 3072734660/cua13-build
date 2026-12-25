@@ -1,5 +1,10 @@
 # 仍未解决的兼容缺口与根因（round 53 综合，2026-12-25）
 
+> **round74 更新：diskutil 已修好**（原 label `com.apple.diskmanagementd` 的 diskmanagementd
+> wrapper，`diskutil list` rc0 19 行、`diskutil info disk0` rc0；详见
+> `DISKUTIL_FIXED_ORIGINAL_LABEL_20261225.md`）。**hdiutil create 仍未修好**。以下第 3 节
+> 的 diskutil 记录是 round53 时的历史状态。
+
 目标仍为 **active**；以下项目尚未关闭。已修复项/证据见 README 和 docs/ 各文档。本文件在
 round 53 时汇总余下根因，后续若有变化以最新 round 文档为准。
 
