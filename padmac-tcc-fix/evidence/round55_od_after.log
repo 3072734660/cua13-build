@@ -1,0 +1,774 @@
+2026-12-25 21:38:26.639892+0800 opendirectoryd[11458:12501731] [default] opendirectoryd (build 877.100) launched...
+2026-12-25 21:38:26.645786+0800 opendirectoryd[11458:12501731] [default] Initialized builtin sandbox profile
+2026-12-25 21:38:26.645809+0800 opendirectoryd[11458:12501731] [default] watchdog: configuring opendirectoryd to report deamon health
+2026-12-25 21:38:26.646556+0800 opendirectoryd[11458:12501731] [default] Initialization: Registering request APIs
+2026-12-25 21:38:26.647671+0800 opendirectoryd[11458:12501731] [default] Initialization: Initializing triggers
+2026-12-25 21:38:26.647698+0800 opendirectoryd[11458:12501731] [default] Initialize trigger support
+2026-12-25 21:38:26.647736+0800 opendirectoryd[11458:12501731] [default] Failed to open file /Library/Preferences/OpenDirectory/triggers.plist [2: No such file or directory]
+2026-12-25 21:38:26.647748+0800 opendirectoryd[11458:12501731] [default] Initialization: Register XPC interface for odutil
+2026-12-25 21:38:26.647795+0800 opendirectoryd[11458:12501731] [default] created endpoint for mach service 'com.apple.private.opendirectoryd.rpc'
+2026-12-25 21:38:26.647819+0800 opendirectoryd[11458:12501731] [session] set default handler for RPC 'reset_cache'
+2026-12-25 21:38:26.647829+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'reset_cache' for service 'com.apple.private.opendirectoryd.rpc'
+2026-12-25 21:38:26.647837+0800 opendirectoryd[11458:12501731] [session] set default handler for RPC 'reset_online'
+2026-12-25 21:38:26.647843+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'reset_online' for service 'com.apple.private.opendirectoryd.rpc'
+2026-12-25 21:38:26.647850+0800 opendirectoryd[11458:12501731] [session] set default handler for RPC 'reset_statistics'
+2026-12-25 21:38:26.647855+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'reset_statistics' for service 'com.apple.private.opendirectoryd.rpc'
+2026-12-25 21:38:26.647863+0800 opendirectoryd[11458:12501731] [session] set default handler for RPC 'show'
+2026-12-25 21:38:26.647925+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'show' for service 'com.apple.private.opendirectoryd.rpc'
+2026-12-25 21:38:26.648102+0800 opendirectoryd[11458:12501731] [session] starting endpoint for service 'com.apple.private.opendirectoryd.rpc'
+2026-12-25 21:38:26.648118+0800 opendirectoryd[11458:12501731] [default] Initialization: Initializing cache module and preloading cache with existing users & groups
+2026-12-25 21:38:26.651523+0800 opendirectoryd[11458:12501731] [default] Loaded bundle at path '/System/Library/OpenDirectory/Modules/SystemCache.bundle'
+2026-12-25 21:38:26.651587+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol odm_configuration_loaded in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_configuration_loaded): symbol not found
+2026-12-25 21:38:26.651869+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol odm_copy_auth_information in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_copy_auth_information): symbol not found
+2026-12-25 21:38:26.651886+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol odm_copy_details in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_copy_details): symbol not found
+2026-12-25 21:38:26.651901+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol odm_connection_options in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_connection_options): symbol not found
+2026-12-25 21:38:26.651916+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol odm_create_connection_options in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_create_connection_options): symbol not found
+2026-12-25 21:38:26.651939+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol odm_create_connection_with_options in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_create_connection_with_options): symbol not found
+2026-12-25 21:38:26.651953+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol odm_locate_service in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_locate_service): symbol not found
+2026-12-25 21:38:26.651966+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol odm_parse_dynamic_destination in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_parse_dynamic_destination): symbol not found
+2026-12-25 21:38:26.651980+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol odm_recorddelete_auth in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_recorddelete_auth): symbol not found
+2026-12-25 21:38:26.652030+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_SessionCreate in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_SessionCreate): symbol not found
+2026-12-25 21:38:26.652066+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_SessionCopyNodeNames in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_SessionCopyNodeNames): symbol not found
+2026-12-25 21:38:26.652083+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_SessionRelease in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_SessionRelease): symbol not found
+2026-12-25 21:38:26.652111+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeCreateWithName in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_NodeCreateWithName): symbol not found
+2026-12-25 21:38:26.652127+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeRelease in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_NodeRelease): symbol not found
+2026-12-25 21:38:26.652159+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeCreateWithNameAndOptions in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_NodeCreateWithNameAndOptions): symbol not found
+2026-12-25 21:38:26.652178+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_ContextRelease in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_ContextRelease): symbol not found
+2026-12-25 21:38:26.652191+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordVerifyPassword in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_RecordVerifyPassword): symbol not found
+2026-12-25 21:38:26.652203+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordVerifyPasswordExtended in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_RecordVerifyPasswordExtended): symbol not found
+2026-12-25 21:38:26.652215+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordChangePassword in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_RecordChangePassword): symbol not found
+2026-12-25 21:38:26.652234+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeVerifyCredentialsExtended in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_NodeVerifyCredentialsExtended): symbol not found
+2026-12-25 21:38:26.652247+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeCopySubnodeNames in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_NodeCopySubnodeNames): symbol not found
+2026-12-25 21:38:26.652259+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeCopyUnreachableSubnodeNames in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_NodeCopyUnreachableSubnodeNames): symbol not found
+2026-12-25 21:38:26.652271+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeCopyDetails in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_NodeCopyDetails): symbol not found
+2026-12-25 21:38:26.652283+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeCopySupportedRecordTypes in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_NodeCopySupportedRecordTypes): symbol not found
+2026-12-25 21:38:26.652295+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeCopySupportedAttributes in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_NodeCopySupportedAttributes): symbol not found
+2026-12-25 21:38:26.652307+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeSetCredentials in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_NodeSetCredentials): symbol not found
+2026-12-25 21:38:26.652319+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeSetCredentialsExtended in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_NodeSetCredentialsExtended): symbol not found
+2026-12-25 21:38:26.652331+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeCreateRecord in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_NodeCreateRecord): symbol not found
+2026-12-25 21:38:26.652343+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeCustomCall in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_NodeCustomCall): symbol not found
+2026-12-25 21:38:26.652354+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_QueryCreateWithNode in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_QueryCreateWithNode): symbol not found
+2026-12-25 21:38:26.652372+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_QuerySynchronize in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_QuerySynchronize): symbol not found
+2026-12-25 21:38:26.652383+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_QueryCancel in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_QueryCancel): symbol not found
+2026-12-25 21:38:26.652395+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordSetValue in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_RecordSetValue): symbol not found
+2026-12-25 21:38:26.652411+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordAddValue in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_RecordAddValue): symbol not found
+2026-12-25 21:38:26.652422+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordRemoveValue in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_RecordRemoveValue): symbol not found
+2026-12-25 21:38:26.652434+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordDelete in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_RecordDelete): symbol not found
+2026-12-25 21:38:26.652445+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeCustomFunction in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_NodeCustomFunction): symbol not found
+2026-12-25 21:38:26.652457+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordCopyPolicies in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_RecordCopyPolicies): symbol not found
+2026-12-25 21:38:26.652468+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordCopyEffectivePolicies in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_RecordCopyEffectivePolicies): symbol not found
+2026-12-25 21:38:26.652480+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordCopySupportedPolicies in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_RecordCopySupportedPolicies): symbol not found
+2026-12-25 21:38:26.652492+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordSetPolicies in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_RecordSetPolicies): symbol not found
+2026-12-25 21:38:26.652507+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordRemovePolicy in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_RecordRemovePolicy): symbol not found
+2026-12-25 21:38:26.652519+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeCopyPolicies in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_NodeCopyPolicies): symbol not found
+2026-12-25 21:38:26.652531+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeCopySupportedPolicies in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_NodeCopySupportedPolicies): symbol not found
+2026-12-25 21:38:26.652542+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeSetPolicies in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_NodeSetPolicies): symbol not found
+2026-12-25 21:38:26.652555+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeRemovePolicy in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_NodeRemovePolicy): symbol not found
+2026-12-25 21:38:26.652559+0800 opendirectoryd[11458:12501731] [default] Failed to open file /Library/Preferences/com.apple.opendirectoryd.cache.plist [2: No such file or directory]
+2026-12-25 21:38:26.652572+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordCopyPasswordPolicy in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_RecordCopyPasswordPolicy): symbol not found
+2026-12-25 21:38:26.652591+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordAddAccountPolicy in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_RecordAddAccountPolicy): symbol not found
+2026-12-25 21:38:26.652603+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordRemoveAccountPolicy in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_RecordRemoveAccountPolicy): symbol not found
+2026-12-25 21:38:26.652615+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordSetAccountPolicies in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_RecordSetAccountPolicies): symbol not found
+2026-12-25 21:38:26.652627+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordCopyAccountPolicies in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_RecordCopyAccountPolicies): symbol not found
+2026-12-25 21:38:26.652639+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordAuthenticationAllowed in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_RecordAuthenticationAllowed): symbol not found
+2026-12-25 21:38:26.652651+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordPasswordChangeAllowed in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_RecordPasswordChangeAllowed): symbol not found
+2026-12-25 21:38:26.652664+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordWillPasswordExpire in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_RecordWillPasswordExpire): symbol not found
+2026-12-25 21:38:26.652675+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordWillAuthenticationsExpire in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_RecordWillAuthenticationsExpire): symbol not found
+2026-12-25 21:38:26.652688+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordSecondsUntilPasswordExpires in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_RecordSecondsUntilPasswordExpires): symbol not found
+2026-12-25 21:38:26.652700+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordSecondsUntilAuthenticationsExpire in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_RecordSecondsUntilAuthenticationsExpire): symbol not found
+2026-12-25 21:38:26.652712+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeAddAccountPolicy in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_NodeAddAccountPolicy): symbol not found
+2026-12-25 21:38:26.652724+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeRemoveAccountPolicy in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_NodeRemoveAccountPolicy): symbol not found
+2026-12-25 21:38:26.652736+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeSetAccountPolicies in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_NodeSetAccountPolicies): symbol not found
+2026-12-25 21:38:26.652759+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeCopyAccountPolicies in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_NodeCopyAccountPolicies): symbol not found
+2026-12-25 21:38:26.652771+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodePasswordContentCheck in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_NodePasswordContentCheck): symbol not found
+2026-12-25 21:38:26.652805+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordCopyPasswordContentSummary in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_RecordCopyPasswordContentSummary): symbol not found
+2026-12-25 21:38:26.652819+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeReplaceUserRecord in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_NodeReplaceUserRecord): symbol not found
+2026-12-25 21:38:26.652834+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeSetCredentialsWithSecureToken in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_NodeSetCredentialsWithSecureToken): symbol not found
+2026-12-25 21:38:26.652848+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordVerifyPasswordWithOptions in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_RecordVerifyPasswordWithOptions): symbol not found
+2026-12-25 21:38:26.653003+0800 opendirectoryd[11458:12501731] [session] Trigger - new attribute trigger watching for 'opendirectoryd:records;modify;[^;]+;dsRecTypeStandard:Users;[^;]+;(dsAttrTypeStandard:RealName|dsAttrTypeStandard:GeneratedUID|dsAttrTypeStandard:Keywords|dsAttrTypeStandard:AppleMetaNodeLocation|dsAttrTypeStandard:AppleMetaRecordName|dsAttrTypeStandard:Password|dsAttrTypeStandard:PrimaryGroupID|dsAttrTypeStandard:RecordName|dsAttrTypeStandard:RecordType|dsAttrTypeStandard:SMBSID|dsAttrTypeStandard:SMBRID|dsAttrTypeStandard:TimeToLive|dsAttrTypeStandard:AltSecurityIdentities|dsAttrTypeStandard:AuthenticationAuthority|dsAttrTypeStandard:CopyTimestamp|dsAttrTypeStandard:OriginalNodeName|dsAttrTypeStandard:NFSHomeDirectory|dsAttrTypeStandard:UserShell|dsAttrTypeStandard:UniqueID|dsAttrTypeStandard:PrimaryNTDomain)'
+2026-12-25 21:38:26.653519+0800 opendirectoryd[11458:12501731] [session] Trigger - new attribute trigger watching for 'opendirectoryd:records;modify;[^;]+;dsRecTypeStandard:Groups;[^;]+;(dsAttrTypeStandard:RealName|dsAttrTypeStandard:GeneratedUID|dsAttrTypeStandard:Keywords|dsAttrTypeStandard:AppleMetaNodeLocation|dsAttrTypeStandard:AppleMetaRecordName|dsAttrTypeStandard:Password|dsAttrTypeStandard:PrimaryGroupID|dsAttrTypeStandard:RecordName|dsAttrTypeStandard:RecordType|dsAttrTypeStandard:SMBSID|dsAttrTypeStandard:SMBRID|dsAttrTypeStandard:TimeToLive|dsAttrTypeStandard:NestedGroups|dsAttrTypeStandard:GroupMembership)'
+2026-12-25 21:38:26.653695+0800 opendirectoryd[11458:12501731] [session] Trigger - new attribute trigger watching for 'opendirectoryd:records;modify;[^;]+;dsRecTypeStandard:Users;[^;]+;(dsAttrTypeStandard:RealName|dsAttrTypeStandard:Password|dsAttrTypeStandard:RecordName|dsAttrTypeStandard:PrimaryGroupID|dsAttrTypeStandard:NFSHomeDirectory|dsAttrTypeStandard:UserShell|dsAttrTypeStandard:UniqueID)'
+2026-12-25 21:38:26.653790+0800 opendirectoryd[11458:12501731] [session] Trigger - new attribute trigger watching for 'opendirectoryd:records;modify;[^;]+;dsRecTypeStandard:Groups;[^;]+;(dsAttrTypeStandard:Password|dsAttrTypeStandard:RecordName|dsAttrTypeStandard:PrimaryGroupID|dsAttrTypeStandard:GroupMembership)'
+2026-12-25 21:38:26.653860+0800 opendirectoryd[11458:12501731] [session] Trigger - new attribute trigger watching for 'opendirectoryd:records;modify;[^;]+;dsRecTypeStandard:Users;[^;]+;(dsAttrTypeStandard:GeneratedUID|dsAttrTypeStandard:PrimaryGroupID|dsAttrTypeStandard:RecordName)'
+2026-12-25 21:38:26.653925+0800 opendirectoryd[11458:12501731] [session] Trigger - new attribute trigger watching for 'opendirectoryd:records;modify;[^;]+;dsRecTypeStandard:Groups;[^;]+;(dsAttrTypeStandard:PrimaryGroupID|dsAttrTypeStandard:GroupMembers|dsAttrTypeStandard:GroupMembership)'
+2026-12-25 21:38:26.653986+0800 opendirectoryd[11458:12501731] [session] Trigger - new attribute trigger watching for 'opendirectoryd:records;modify;[^;]+;dsRecTypeStandard:Groups;[^;]+;(dsAttrTypeStandard:GeneratedUID|dsAttrTypeStandard:NestedGroups)'
+2026-12-25 21:38:26.654036+0800 opendirectoryd[11458:12501731] [session] Trigger - new search node trigger watching for 'opendirectoryd:search;modify;.*'
+2026-12-25 21:38:26.654058+0800 opendirectoryd[11458:12501731] [session] Trigger - new search node trigger watching for 'opendirectoryd:search;online;.*'
+2026-12-25 21:38:26.654078+0800 opendirectoryd[11458:12501731] [session] Trigger - new record trigger watching for 'opendirectoryd:records;delete;[^;]+;dsRecTypeStandard:Users;.*'
+2026-12-25 21:38:26.654107+0800 opendirectoryd[11458:12501731] [session] Trigger - new record trigger watching for 'opendirectoryd:records;delete;[^;]+;dsRecTypeStandard:Groups;.*'
+2026-12-25 21:38:26.654706+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol odm_reset_statistics in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_reset_statistics): symbol not found
+2026-12-25 21:38:26.654729+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol odm_register_requesttypes in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, odm_register_requesttypes): symbol not found
+2026-12-25 21:38:26.654734+0800 opendirectoryd[11458:12501731] [default] Initialization: Loading base node configurations
+2026-12-25 21:38:26.654777+0800 opendirectoryd[11458:12501731] [session] Trigger - new node trigger watching for 'opendirectoryd:nodes;(register|unregister);.*'
+2026-12-25 21:38:26.654819+0800 opendirectoryd[11458:12501731] [session] Scanning for configurations in '/System/Library/OpenDirectory/Configurations/'
+2026-12-25 21:38:26.654894+0800 opendirectoryd[11458:12501731] [default] Found configuration for node name '/Search' at path '/System/Library/OpenDirectory/Configurations/Search.plist'
+2026-12-25 21:38:26.654925+0800 opendirectoryd[11458:12501731] [default] Failed to open file /Library/Preferences/OpenDirectory/DynamicData//Search.plist [2: No such file or directory]
+2026-12-25 21:38:26.654931+0800 opendirectoryd[11458:12501731] [session] no dynamic data found at '/Library/Preferences/OpenDirectory/DynamicData//Search.plist'
+2026-12-25 21:38:26.654935+0800 opendirectoryd[11458:12501731] [session] Flagging configuration '/Search' as a system-owned configuration that cannot be deleted
+2026-12-25 21:38:26.654955+0800 opendirectoryd[11458:12501731] [session] Registered node with name '/Search'
+2026-12-25 21:38:26.654994+0800 opendirectoryd[11458:12501731] [default] Found configuration for node name '/Active Directory' at path '/System/Library/OpenDirectory/Configurations/Active Directory.plist'
+2026-12-25 21:38:26.655008+0800 opendirectoryd[11458:12501731] [default] Failed to open file /System/Library/OpenDirectory/DynamicData/Active Directory.plist [2: No such file or directory]
+2026-12-25 21:38:26.655013+0800 opendirectoryd[11458:12501731] [session] no dynamic data found at '/System/Library/OpenDirectory/DynamicData/Active Directory.plist'
+2026-12-25 21:38:26.655016+0800 opendirectoryd[11458:12501731] [session] Flagging configuration '/Active Directory' as locked for changes
+2026-12-25 21:38:26.655020+0800 opendirectoryd[11458:12501731] [session] Flagging configuration '/Active Directory' as a system-owned configuration that cannot be deleted
+2026-12-25 21:38:26.655030+0800 opendirectoryd[11458:12501731] [session] Registered node with name '/Active Directory' as hidden
+2026-12-25 21:38:26.655070+0800 opendirectoryd[11458:12501731] [default] Found configuration for node name '/LDAPv3' at path '/System/Library/OpenDirectory/Configurations/LDAPv3.plist'
+2026-12-25 21:38:26.655083+0800 opendirectoryd[11458:12501731] [default] Failed to open file /System/Library/OpenDirectory/DynamicData/LDAPv3.plist [2: No such file or directory]
+2026-12-25 21:38:26.655086+0800 opendirectoryd[11458:12501731] [session] no dynamic data found at '/System/Library/OpenDirectory/DynamicData/LDAPv3.plist'
+2026-12-25 21:38:26.655092+0800 opendirectoryd[11458:12501731] [session] Flagging configuration '/LDAPv3' as locked for changes
+2026-12-25 21:38:26.655096+0800 opendirectoryd[11458:12501731] [session] Flagging configuration '/LDAPv3' as a system-owned configuration that cannot be deleted
+2026-12-25 21:38:26.655100+0800 opendirectoryd[11458:12501731] [session] Registered node with name '/LDAPv3' as hidden
+2026-12-25 21:38:26.655085+0800 opendirectoryd[11458:12501735] [session] Trigger - fired node event 'register' for '/Search'
+2026-12-25 21:38:26.655124+0800 opendirectoryd[11458:12501735] [session] Trigger - fired node event 'register' for '/Active Directory'
+2026-12-25 21:38:26.655148+0800 opendirectoryd[11458:12501731] [default] Found configuration for node name '/Contacts' at path '/System/Library/OpenDirectory/Configurations/Contacts.plist'
+2026-12-25 21:38:26.655169+0800 opendirectoryd[11458:12501731] [default] Failed to open file /Library/Preferences/OpenDirectory/DynamicData//Contacts.plist [2: No such file or directory]
+2026-12-25 21:38:26.655172+0800 opendirectoryd[11458:12501737] [session] Trigger - fired node event 'register' for '/LDAPv3'
+2026-12-25 21:38:26.655178+0800 opendirectoryd[11458:12501731] [session] no dynamic data found at '/Library/Preferences/OpenDirectory/DynamicData//Contacts.plist'
+2026-12-25 21:38:26.655182+0800 opendirectoryd[11458:12501731] [session] Flagging configuration '/Contacts' as a system-owned configuration that cannot be deleted
+2026-12-25 21:38:26.655188+0800 opendirectoryd[11458:12501731] [session] Registered node with name '/Contacts'
+2026-12-25 21:38:26.655220+0800 opendirectoryd[11458:12501731] [default] Found configuration for node name '/Configure' at path '/System/Library/OpenDirectory/Configurations/Configure.plist'
+2026-12-25 21:38:26.655230+0800 opendirectoryd[11458:12501738] [session] Trigger - fired node event 'register' for '/Contacts'
+2026-12-25 21:38:26.655232+0800 opendirectoryd[11458:12501731] [default] Failed to open file /System/Library/OpenDirectory/DynamicData/Configure.plist [2: No such file or directory]
+2026-12-25 21:38:26.655243+0800 opendirectoryd[11458:12501731] [session] no dynamic data found at '/System/Library/OpenDirectory/DynamicData/Configure.plist'
+2026-12-25 21:38:26.655246+0800 opendirectoryd[11458:12501731] [session] Flagging configuration '/Configure' as locked for changes
+2026-12-25 21:38:26.655250+0800 opendirectoryd[11458:12501731] [session] Flagging configuration '/Configure' as a system-owned configuration that cannot be deleted
+2026-12-25 21:38:26.655253+0800 opendirectoryd[11458:12501731] [session] Registered node with name '/Configure' as hidden
+2026-12-25 21:38:26.655287+0800 opendirectoryd[11458:12501735] [session] Trigger - notified opendirectoryd:nodes;register;/LDAPv3
+2026-12-25 21:38:26.655298+0800 opendirectoryd[11458:12501735] [session] Trigger - fired node event 'register' for '/Configure'
+2026-12-25 21:38:26.655308+0800 opendirectoryd[11458:12501736] [session] Trigger - notified opendirectoryd:nodes;register;/Active Directory
+2026-12-25 21:38:26.655323+0800 opendirectoryd[11458:12501733] [session] Trigger - notified opendirectoryd:nodes;register;/Search
+2026-12-25 21:38:26.655392+0800 opendirectoryd[11458:12501737] [session] Trigger - notified opendirectoryd:nodes;register;/Contacts
+2026-12-25 21:38:26.655457+0800 opendirectoryd[11458:12501738] [session] Trigger - notified opendirectoryd:nodes;register;/Configure
+2026-12-25 21:38:26.655790+0800 opendirectoryd[11458:12501731] [default] Found configuration for node name '/Local' at path '/System/Library/OpenDirectory/Configurations/Local.plist'
+2026-12-25 21:38:26.655803+0800 opendirectoryd[11458:12501731] [default] Failed to open file /System/Library/OpenDirectory/DynamicData/Local.plist [2: No such file or directory]
+2026-12-25 21:38:26.655807+0800 opendirectoryd[11458:12501731] [session] no dynamic data found at '/System/Library/OpenDirectory/DynamicData/Local.plist'
+2026-12-25 21:38:26.655810+0800 opendirectoryd[11458:12501731] [session] Flagging configuration '/Local' as locked for changes
+2026-12-25 21:38:26.655814+0800 opendirectoryd[11458:12501731] [session] Flagging configuration '/Local' as a system-owned configuration that cannot be deleted
+2026-12-25 21:38:26.655817+0800 opendirectoryd[11458:12501731] [session] Registered node with name '/Local' as hidden
+2026-12-25 21:38:26.655835+0800 opendirectoryd[11458:12501733] [session] Trigger - fired node event 'register' for '/Local'
+2026-12-25 21:38:26.655931+0800 opendirectoryd[11458:12501738] [session] Trigger - notified opendirectoryd:nodes;register;/Local
+2026-12-25 21:38:26.656014+0800 opendirectoryd[11458:12501731] [default] Initialization: Opening /Local/Default
+2026-12-25 21:38:26.656514+0800 opendirectoryd[11458:12501731] [session] loading configuration for '/Local' from '/System/Library/OpenDirectory/Configurations/Local.plist'
+2026-12-25 21:38:26.656534+0800 opendirectoryd[11458:12501731] [mappings] insert a native map for 'afpuseraliases' -> 'dsRecTypeStandard:AFPUserAliases'
+2026-12-25 21:38:26.656539+0800 opendirectoryd[11458:12501731] [mappings] inserted record map for dsRecTypeStandard:AFPUserAliases
+2026-12-25 21:38:26.656546+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GeneratedUID' -> generateduid
+2026-12-25 21:38:26.656553+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RecordName' -> name
+2026-12-25 21:38:26.656559+0800 opendirectoryd[11458:12501731] [mappings] insert a native map for 'config' -> 'dsRecTypeStandard:Config'
+2026-12-25 21:38:26.656563+0800 opendirectoryd[11458:12501731] [mappings] inserted record map for dsRecTypeStandard:Config
+2026-12-25 21:38:26.656567+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:DataStamp' -> data_stamp
+2026-12-25 21:38:26.656572+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:PasswordServerLocation' -> passwordserverlocation
+2026-12-25 21:38:26.656578+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Keywords' -> keywords
+2026-12-25 21:38:26.656583+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GeneratedUID' -> generateduid
+2026-12-25 21:38:26.656588+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RecordName' -> name
+2026-12-25 21:38:26.656595+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:KDCAuthKey' -> kdcauthkey
+2026-12-25 21:38:26.656600+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:PasswordServerList' -> passwordserverlist
+2026-12-25 21:38:26.656605+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Comment' -> comment
+2026-12-25 21:38:26.656610+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:KDCConfigData' -> kdcconfigdata
+2026-12-25 21:38:26.656615+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:XMLPlist' -> XMLPlist
+2026-12-25 21:38:26.656620+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RealName' -> realname
+2026-12-25 21:38:26.656625+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:TimeToLive' -> timetolive
+2026-12-25 21:38:26.656635+0800 opendirectoryd[11458:12501731] [mappings] insert a native map for 'protocols' -> 'dsRecTypeStandard:Protocols'
+2026-12-25 21:38:26.656638+0800 opendirectoryd[11458:12501731] [mappings] inserted record map for dsRecTypeStandard:Protocols
+2026-12-25 21:38:26.656643+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GeneratedUID' -> generateduid
+2026-12-25 21:38:26.656647+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RecordName' -> name
+2026-12-25 21:38:26.656652+0800 opendirectoryd[11458:12501731] [mappings] insert a native map for 'rpc' -> 'dsRecTypeStandard:RPC'
+2026-12-25 21:38:26.656656+0800 opendirectoryd[11458:12501731] [mappings] inserted record map for dsRecTypeStandard:RPC
+2026-12-25 21:38:26.656660+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GeneratedUID' -> generateduid
+2026-12-25 21:38:26.656665+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RecordName' -> name
+2026-12-25 21:38:26.656670+0800 opendirectoryd[11458:12501731] [mappings] insert a native map for 'sharepoints' -> 'dsRecTypeStandard:SharePoints'
+2026-12-25 21:38:26.656673+0800 opendirectoryd[11458:12501731] [mappings] inserted record map for dsRecTypeStandard:SharePoints
+2026-12-25 21:38:26.656678+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GeneratedUID' -> generateduid
+2026-12-25 21:38:26.656682+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RecordName' -> name
+2026-12-25 21:38:26.656687+0800 opendirectoryd[11458:12501731] [mappings] insert a native map for 'users' -> 'dsRecTypeStandard:Users'
+2026-12-25 21:38:26.656691+0800 opendirectoryd[11458:12501731] [mappings] inserted record map for dsRecTypeStandard:Users
+2026-12-25 21:38:26.656695+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Department' -> department
+2026-12-25 21:38:26.656700+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:EMailContacts' -> emailcontacts
+2026-12-25 21:38:26.656705+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Keywords' -> keywords
+2026-12-25 21:38:26.656710+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Picture' -> picture
+2026-12-25 21:38:26.656714+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:OriginalHomeDirectory' -> original_home_loc
+2026-12-25 21:38:26.656719+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:CopyTimestamp' -> copy_timestamp
+2026-12-25 21:38:26.656724+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBKickoffTime' -> smb_kickoff_time
+2026-12-25 21:38:26.656729+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MCXSettings' -> mcx_settings
+2026-12-25 21:38:26.656733+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:LastName' -> lastname
+2026-12-25 21:38:26.656738+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:HomeDirectorySoftQuota' -> homedirectorysoftquota
+2026-12-25 21:38:26.656747+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RealName' -> realname
+2026-12-25 21:38:26.656753+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:UserPKCS12Data' -> userpkcs12data
+2026-12-25 21:38:26.656757+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:AdminLimits' -> admin_limits
+2026-12-25 21:38:26.656762+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Expire' -> expire
+2026-12-25 21:38:26.656767+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:PrimaryGroupID' -> gid
+2026-12-25 21:38:26.656776+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MailAttribute' -> applemail
+2026-12-25 21:38:26.656781+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:UniqueID' -> uid
+2026-12-25 21:38:26.656786+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GeneratedUID' -> generateduid
+2026-12-25 21:38:26.656791+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Birthday' -> birthday
+2026-12-25 21:38:26.656795+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Relationships' -> relationships
+2026-12-25 21:38:26.656801+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MCXFlags' -> mcx_flags
+2026-12-25 21:38:26.656806+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:AddressLine1' -> address1
+2026-12-25 21:38:26.656812+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:PostalAddress' -> postaladdress
+2026-12-25 21:38:26.656820+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:FirstName' -> firstname
+2026-12-25 21:38:26.656831+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBLogoffTime' -> smb_logoff_time
+2026-12-25 21:38:26.656838+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:NamePrefix' -> nameprefix
+2026-12-25 21:38:26.656844+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBProfilePath' -> smb_profile_path
+2026-12-25 21:38:26.656853+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:AltSecurityIdentities' -> altsecurityidentities
+2026-12-25 21:38:26.656858+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:JPEGPhoto' -> jpegphoto
+2026-12-25 21:38:26.656864+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:OriginalAuthenticationAuthority' -> original_authentication_authority
+2026-12-25 21:38:26.656870+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:OriginalNFSHomeDirectory' -> original_home
+2026-12-25 21:38:26.656875+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBScriptPath' -> smb_script_path
+2026-12-25 21:38:26.656880+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:State' -> state
+2026-12-25 21:38:26.656896+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBLogonTime' -> smb_logon_time
+2026-12-25 21:38:26.656901+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Country' -> country
+2026-12-25 21:38:26.656906+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:HomeDirectoryQuota' -> homedirectoryquota
+2026-12-25 21:38:26.656912+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:PostalAddressContacts' -> postaladdresscontacts
+2026-12-25 21:38:26.656917+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Street' -> street
+2026-12-25 21:38:26.656923+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:NameSuffix' -> namesuffix
+2026-12-25 21:38:26.656928+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBAccountFlags' -> smb_acctFlags
+2026-12-25 21:38:26.656933+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBGroupRID' -> smb_group_rid
+2026-12-25 21:38:26.656948+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Company' -> company
+2026-12-25 21:38:26.656954+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Comment' -> comment
+2026-12-25 21:38:26.656959+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBUserWorkstations' -> smb_user_workstations
+2026-12-25 21:38:26.656964+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:PasswordPolicyOptions' -> passwordpolicyoptions
+2026-12-25 21:38:26.656969+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MobileNumber' -> mobilenumber
+2026-12-25 21:38:26.656974+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:EMailAddress' -> mail
+2026-12-25 21:38:26.656979+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBRID' -> smb_rid
+2026-12-25 21:38:26.656984+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:HomePhoneNumber' -> homephonenumber
+2026-12-25 21:38:26.656993+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBHomeDrive' -> smb_home_drive
+2026-12-25 21:38:26.656999+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:PagerNumber' -> pagernumber
+2026-12-25 21:38:26.657004+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Password' -> passwd
+2026-12-25 21:38:26.657009+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:HomeDirectory' -> home_loc
+2026-12-25 21:38:26.657014+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MapGUID' -> mapguid
+2026-12-25 21:38:26.657019+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBSID' -> smb_sid
+2026-12-25 21:38:26.657024+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:City' -> city
+2026-12-25 21:38:26.657029+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MapCoordinates' -> mapcoordinates
+2026-12-25 21:38:26.657034+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:PostalCode' -> zip
+2026-12-25 21:38:26.657038+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:PrintServiceUserData' -> appleprintservice
+2026-12-25 21:38:26.657043+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:NickName' -> nickname
+2026-12-25 21:38:26.657048+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBPasswordLastSet' -> smb_pwd_last_set
+2026-12-25 21:38:26.657053+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:UserCertificate' -> usercertificate
+2026-12-25 21:38:26.657058+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:UserSMIMECertificate' -> usersmimecertificate
+2026-12-25 21:38:26.657065+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:OrganizationInfo' -> organizationinfo
+2026-12-25 21:38:26.657070+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RecordName' -> name
+2026-12-25 21:38:26.657075+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:UserShell' -> shell
+2026-12-25 21:38:26.657080+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:FAXNumber' -> faxnumber
+2026-12-25 21:38:26.657085+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:IMHandle' -> imhandle
+2026-12-25 21:38:26.657090+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:PhoneNumber' -> phonenumber
+2026-12-25 21:38:26.657101+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:OrganizationName' -> orgname
+2026-12-25 21:38:26.657106+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:AuthenticationHint' -> hint
+2026-12-25 21:38:26.657111+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Change' -> change
+2026-12-25 21:38:26.657116+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:WeblogURI' -> webloguri
+2026-12-25 21:38:26.657121+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MapURI' -> mapURI
+2026-12-25 21:38:26.657126+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:XMLPlist' -> XMLPlist
+2026-12-25 21:38:26.657130+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:URL' -> URL
+2026-12-25 21:38:26.657136+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:AuthenticationAuthority' -> authentication_authority
+2026-12-25 21:38:26.657140+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBPrimaryGroupSID' -> smb_primary_group_sid
+2026-12-25 21:38:26.657145+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:JobTitle' -> jobtitle
+2026-12-25 21:38:26.657150+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:ServicesLocator' -> serviceslocator
+2026-12-25 21:38:26.657155+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:OriginalNodeName' -> original_node_name
+2026-12-25 21:38:26.657160+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBHome' -> smb_home
+2026-12-25 21:38:26.657165+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:NFSHomeDirectory' -> home
+2026-12-25 21:38:26.657169+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Building' -> building
+2026-12-25 21:38:26.657174+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:PhoneContacts' -> phonecontacts
+2026-12-25 21:38:26.657179+0800 opendirectoryd[11458:12501731] [mappings] insert a native map for 'presetcomputers' -> 'dsRecTypeStandard:PresetComputers'
+2026-12-25 21:38:26.657183+0800 opendirectoryd[11458:12501731] [mappings] inserted record map for dsRecTypeStandard:PresetComputers
+2026-12-25 21:38:26.657187+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Group' -> groups
+2026-12-25 21:38:26.657192+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GeneratedUID' -> generateduid
+2026-12-25 21:38:26.657197+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Comment' -> comment
+2026-12-25 21:38:26.657202+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Keywords' -> keywords
+2026-12-25 21:38:26.657211+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MCXSettings' -> mcx_settings
+2026-12-25 21:38:26.657216+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RecordName' -> name
+2026-12-25 21:38:26.657221+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:PrimaryComputerList' -> primarycomputerlist
+2026-12-25 21:38:26.657226+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:NetworkView' -> networkview
+2026-12-25 21:38:26.657231+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MCXFlags' -> mcx_flags
+2026-12-25 21:38:26.657236+0800 opendirectoryd[11458:12501731] [mappings] insert a native map for 'presetgroups' -> 'dsRecTypeStandard:PresetGroups'
+2026-12-25 21:38:26.657243+0800 opendirectoryd[11458:12501731] [mappings] inserted record map for dsRecTypeStandard:PresetGroups
+2026-12-25 21:38:26.657248+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GroupMembership' -> users
+2026-12-25 21:38:26.657253+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MCXFlags' -> mcx_flags
+2026-12-25 21:38:26.657299+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:ServicesLocator' -> serviceslocator
+2026-12-25 21:38:26.657340+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:NestedGroups' -> nestedgroups
+2026-12-25 21:38:26.657350+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Keywords' -> keywords
+2026-12-25 21:38:26.657355+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:URL' -> URL
+2026-12-25 21:38:26.657360+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GeneratedUID' -> generateduid
+2026-12-25 21:38:26.657372+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:PrimaryGroupID' -> gid
+2026-12-25 21:38:26.657387+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:JPEGPhoto' -> jpegphoto
+2026-12-25 21:38:26.657395+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RecordName' -> name
+2026-12-25 21:38:26.657402+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:HomeDirectory' -> home_loc
+2026-12-25 21:38:26.657408+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MCXSettings' -> mcx_settings
+2026-12-25 21:38:26.657414+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RealName' -> realname
+2026-12-25 21:38:26.657420+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Comment' -> comment
+2026-12-25 21:38:26.657426+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:HomeLocOwner' -> home_loc_owner
+2026-12-25 21:38:26.657432+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GroupServices' -> groupservices
+2026-12-25 21:38:26.657438+0800 opendirectoryd[11458:12501731] [mappings] insert a native map for 'hosts' -> 'dsRecTypeStandard:Hosts'
+2026-12-25 21:38:26.657442+0800 opendirectoryd[11458:12501731] [mappings] inserted record map for dsRecTypeStandard:Hosts
+2026-12-25 21:38:26.657447+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GeneratedUID' -> generateduid
+2026-12-25 21:38:26.657452+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RecordName' -> name
+2026-12-25 21:38:26.657457+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:IPAddress' -> ip_address
+2026-12-25 21:38:26.657462+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:IPv6Address' -> ipv6_address
+2026-12-25 21:38:26.657467+0800 opendirectoryd[11458:12501731] [mappings] insert a native map for 'services' -> 'dsRecTypeStandard:Services'
+2026-12-25 21:38:26.657471+0800 opendirectoryd[11458:12501731] [mappings] inserted record map for dsRecTypeStandard:Services
+2026-12-25 21:38:26.657475+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GeneratedUID' -> generateduid
+2026-12-25 21:38:26.657480+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RecordName' -> name
+2026-12-25 21:38:26.657485+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Port' -> port
+2026-12-25 21:38:26.657496+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Comment' -> comment
+2026-12-25 21:38:26.657501+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Protocols' -> protocols
+2026-12-25 21:38:26.657505+0800 opendirectoryd[11458:12501731] [mappings] insert a native map for 'presetcomputerlists' -> 'dsRecTypeStandard:PresetComputerLists'
+2026-12-25 21:38:26.657509+0800 opendirectoryd[11458:12501731] [mappings] inserted record map for dsRecTypeStandard:PresetComputerLists
+2026-12-25 21:38:26.657514+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GeneratedUID' -> generateduid
+2026-12-25 21:38:26.657518+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Keywords' -> keywords
+2026-12-25 21:38:26.657523+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Group' -> groups
+2026-12-25 21:38:26.657528+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MCXFlags' -> mcx_flags
+2026-12-25 21:38:26.657563+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MCXSettings' -> mcx_settings
+2026-12-25 21:38:26.657578+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RecordName' -> name
+2026-12-25 21:38:26.657585+0800 opendirectoryd[11458:12501731] [mappings] insert a native map for 'presetusers' -> 'dsRecTypeStandard:PresetUsers'
+2026-12-25 21:38:26.657590+0800 opendirectoryd[11458:12501731] [mappings] inserted record map for dsRecTypeStandard:PresetUsers
+2026-12-25 21:38:26.657596+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Change' -> change
+2026-12-25 21:38:26.657602+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GeneratedUID' -> generateduid
+2026-12-25 21:38:26.657607+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RealName' -> realname
+2026-12-25 21:38:26.657612+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:HomeDirectoryQuota' -> homedirectoryquota
+2026-12-25 21:38:26.657617+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GroupMembership' -> users
+2026-12-25 21:38:26.657622+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Picture' -> picture
+2026-12-25 21:38:26.657628+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Password' -> passwd
+2026-12-25 21:38:26.657632+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Comment' -> comment
+2026-12-25 21:38:26.657637+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MailAttribute' -> applemail
+2026-12-25 21:38:26.657642+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Keywords' -> keywords
+2026-12-25 21:38:26.657648+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:AuthenticationAuthority' -> authentication_authority
+2026-12-25 21:38:26.657653+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:HomeDirectorySoftQuota' -> homedirectorysoftquota
+2026-12-25 21:38:26.657661+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MCXFlags' -> mcx_flags
+2026-12-25 21:38:26.657668+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:PrimaryGroupID' -> gid
+2026-12-25 21:38:26.657673+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Expire' -> expire
+2026-12-25 21:38:26.657678+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:JPEGPhoto' -> jpegphoto
+2026-12-25 21:38:26.657689+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MCXSettings' -> mcx_settings
+2026-12-25 21:38:26.657694+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RecordName' -> name
+2026-12-25 21:38:26.657699+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:ServicesLocator' -> serviceslocator
+2026-12-25 21:38:26.657703+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:PasswordPolicyOptions' -> passwordpolicyoptions
+2026-12-25 21:38:26.657708+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:HomeDirectory' -> home_loc
+2026-12-25 21:38:26.657713+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:UserShell' -> shell
+2026-12-25 21:38:26.657718+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GroupMembers' -> groupmembers
+2026-12-25 21:38:26.657727+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:PrintServiceUserData' -> appleprintservice
+2026-12-25 21:38:26.657732+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:AdminLimits' -> admin_limits
+2026-12-25 21:38:26.657737+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:NFSHomeDirectory' -> home
+2026-12-25 21:38:26.657743+0800 opendirectoryd[11458:12501731] [mappings] insert a native map for 'automountmap' -> 'dsRecTypeStandard:AutomountMap'
+2026-12-25 21:38:26.657747+0800 opendirectoryd[11458:12501731] [mappings] inserted record map for dsRecTypeStandard:AutomountMap
+2026-12-25 21:38:26.657752+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Comment' -> comment
+2026-12-25 21:38:26.657756+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GeneratedUID' -> generateduid
+2026-12-25 21:38:26.657762+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RecordName' -> name
+2026-12-25 21:38:26.657767+0800 opendirectoryd[11458:12501731] [mappings] insert a native map for 'automount' -> 'dsRecTypeStandard:Automount'
+2026-12-25 21:38:26.657771+0800 opendirectoryd[11458:12501731] [mappings] inserted record map for dsRecTypeStandard:Automount
+2026-12-25 21:38:26.657775+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GeneratedUID' -> generateduid
+2026-12-25 21:38:26.657780+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RecordName' -> name
+2026-12-25 21:38:26.657784+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:AutomountInformation' -> automountinformation
+2026-12-25 21:38:26.657789+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Comment' -> comment
+2026-12-25 21:38:26.657793+0800 opendirectoryd[11458:12501731] [mappings] insert a native map for 'networks' -> 'dsRecTypeStandard:Networks'
+2026-12-25 21:38:26.657798+0800 opendirectoryd[11458:12501731] [mappings] inserted record map for dsRecTypeStandard:Networks
+2026-12-25 21:38:26.657804+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GeneratedUID' -> generateduid
+2026-12-25 21:38:26.657808+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RecordName' -> name
+2026-12-25 21:38:26.657813+0800 opendirectoryd[11458:12501731] [mappings] insert a native map for 'ethernets' -> 'dsRecTypeStandard:Ethernets'
+2026-12-25 21:38:26.657816+0800 opendirectoryd[11458:12501731] [mappings] inserted record map for dsRecTypeStandard:Ethernets
+2026-12-25 21:38:26.657820+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GeneratedUID' -> generateduid
+2026-12-25 21:38:26.657830+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RecordName' -> name
+2026-12-25 21:38:26.657835+0800 opendirectoryd[11458:12501731] [mappings] insert a native map for 'computergroups' -> 'dsRecTypeStandard:ComputerGroups'
+2026-12-25 21:38:26.657838+0800 opendirectoryd[11458:12501731] [mappings] inserted record map for dsRecTypeStandard:ComputerGroups
+2026-12-25 21:38:26.657842+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GeneratedUID' -> generateduid
+2026-12-25 21:38:26.657847+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:TimeToLive' -> timetolive
+2026-12-25 21:38:26.657851+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RealName' -> realname
+2026-12-25 21:38:26.657856+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GroupMembership' -> users
+2026-12-25 21:38:26.657860+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Picture' -> picture
+2026-12-25 21:38:26.657865+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBSID' -> smb_sid
+2026-12-25 21:38:26.657869+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Comment' -> comment
+2026-12-25 21:38:26.657873+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:NestedGroups' -> nestedgroups
+2026-12-25 21:38:26.657878+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:URL' -> URL
+2026-12-25 21:38:26.657882+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBGroupRID' -> smb_group_rid
+2026-12-25 21:38:26.657887+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GroupServices' -> groupservices
+2026-12-25 21:38:26.657891+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Keywords' -> keywords
+2026-12-25 21:38:26.657896+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:PrimaryGroupID' -> gid
+2026-12-25 21:38:26.657900+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:HomeLocOwner' -> home_loc_owner
+2026-12-25 21:38:26.657904+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MCXFlags' -> mcx_flags
+2026-12-25 21:38:26.657909+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:XMLPlist' -> XMLPlist
+2026-12-25 21:38:26.657913+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MCXSettings' -> mcx_settings
+2026-12-25 21:38:26.657918+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:ContactGUID' -> contactguid
+2026-12-25 21:38:26.657922+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:JPEGPhoto' -> jpegphoto
+2026-12-25 21:38:26.657926+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RecordName' -> name
+2026-12-25 21:38:26.657931+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:ServicesLocator' -> serviceslocator
+2026-12-25 21:38:26.657935+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBRID' -> smb_rid
+2026-12-25 21:38:26.657940+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:HomeDirectory' -> home_loc
+2026-12-25 21:38:26.657944+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GroupMembers' -> groupmembers
+2026-12-25 21:38:26.657950+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:EMailAddress' -> mail
+2026-12-25 21:38:26.657958+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:OwnerGUID' -> ownerguid
+2026-12-25 21:38:26.657962+0800 opendirectoryd[11458:12501731] [mappings] insert a native map for 'mounts' -> 'dsRecTypeStandard:Mounts'
+2026-12-25 21:38:26.657966+0800 opendirectoryd[11458:12501731] [mappings] inserted record map for dsRecTypeStandard:Mounts
+2026-12-25 21:38:26.657970+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:VFSDumpFreq' -> dump_freq
+2026-12-25 21:38:26.657974+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:VFSType' -> vfstype
+2026-12-25 21:38:26.657979+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:VFSLinkDir' -> dir
+2026-12-25 21:38:26.657983+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GeneratedUID' -> generateduid
+2026-12-25 21:38:26.657987+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RecordName' -> name
+2026-12-25 21:38:26.657991+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:VFSPassNo' -> passno
+2026-12-25 21:38:26.657996+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:VFSOpts' -> opts
+2026-12-25 21:38:26.658005+0800 opendirectoryd[11458:12501731] [mappings] insert a native map for 'computers' -> 'dsRecTypeStandard:Computers'
+2026-12-25 21:38:26.658008+0800 opendirectoryd[11458:12501731] [mappings] inserted record map for dsRecTypeStandard:Computers
+2026-12-25 21:38:26.658013+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MCXSettings' -> mcx_settings
+2026-12-25 21:38:26.658017+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GeneratedUID' -> generateduid
+2026-12-25 21:38:26.658022+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Keywords' -> keywords
+2026-12-25 21:38:26.658026+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:KerberosServices' -> kerberosServices
+2026-12-25 21:38:26.658031+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:UniqueID' -> uid
+2026-12-25 21:38:26.658035+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBSID' -> smb_sid
+2026-12-25 21:38:26.658040+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:TimeToLive' -> timetolive
+2026-12-25 21:38:26.658044+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:HardwareUUID' -> hardwareuuid
+2026-12-25 21:38:26.658048+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:AltSecurityIdentities' -> altsecurityidentities
+2026-12-25 21:38:26.658052+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:ENetAddress' -> en_address
+2026-12-25 21:38:26.658057+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBGroupRID' -> smb_group_rid
+2026-12-25 21:38:26.658061+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBLogoffTime' -> smb_logoff_time
+2026-12-25 21:38:26.658066+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MCXFlags' -> mcx_flags
+2026-12-25 21:38:26.658070+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBAccountFlags' -> smb_acctFlags
+2026-12-25 21:38:26.658074+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:URL' -> URL
+2026-12-25 21:38:26.658079+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:PrimaryGroupID' -> gid
+2026-12-25 21:38:26.658083+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RealName' -> realname
+2026-12-25 21:38:26.658091+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:IPAddressAndENetAddress' -> ipaddressandenetaddress
+2026-12-25 21:38:26.658096+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBLogonTime' -> smb_logon_time
+2026-12-25 21:38:26.658100+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:PrimaryComputerList' -> primarycomputerlist
+2026-12-25 21:38:26.658105+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Group' -> groups
+2026-12-25 21:38:26.658109+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:IPAddress' -> ip_address
+2026-12-25 21:38:26.658113+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBPrimaryGroupSID' -> smb_primary_group_sid
+2026-12-25 21:38:26.658118+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:IPv6Address' -> ipv6_address
+2026-12-25 21:38:26.658122+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:AuthenticationAuthority' -> authentication_authority
+2026-12-25 21:38:26.658126+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Category' -> category
+2026-12-25 21:38:26.658131+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RecordName' -> name
+2026-12-25 21:38:26.658135+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:NodeSASLRealm' -> saslRealm
+2026-12-25 21:38:26.658140+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBRID' -> smb_rid
+2026-12-25 21:38:26.658145+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:XMLPlist' -> XMLPlist
+2026-12-25 21:38:26.658151+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:NetworkView' -> networkview
+2026-12-25 21:38:26.658156+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBKickoffTime' -> smb_kickoff_time
+2026-12-25 21:38:26.658161+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBPasswordLastSet' -> smb_pwd_last_set
+2026-12-25 21:38:26.658165+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Comment' -> comment
+2026-12-25 21:38:26.658170+0800 opendirectoryd[11458:12501731] [mappings] insert a native map for 'netgroups' -> 'dsRecTypeStandard:NetGroups'
+2026-12-25 21:38:26.658173+0800 opendirectoryd[11458:12501731] [mappings] inserted record map for dsRecTypeStandard:NetGroups
+2026-12-25 21:38:26.658177+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GeneratedUID' -> generateduid
+2026-12-25 21:38:26.658182+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RecordName' -> name
+2026-12-25 21:38:26.658186+0800 opendirectoryd[11458:12501731] [mappings] insert a native map for 'aliases' -> 'dsRecTypeStandard:Aliases'
+2026-12-25 21:38:26.658192+0800 opendirectoryd[11458:12501731] [mappings] inserted record map for dsRecTypeStandard:Aliases
+2026-12-25 21:38:26.658196+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GeneratedUID' -> generateduid
+2026-12-25 21:38:26.658200+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RecordName' -> name
+2026-12-25 21:38:26.658205+0800 opendirectoryd[11458:12501731] [mappings] insert a native map for 'people' -> 'dsRecTypeStandard:People'
+2026-12-25 21:38:26.658208+0800 opendirectoryd[11458:12501731] [mappings] inserted record map for dsRecTypeStandard:People
+2026-12-25 21:38:26.658213+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:AddressLine1' -> address1
+2026-12-25 21:38:26.658222+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:WeblogURI' -> webloguri
+2026-12-25 21:38:26.658226+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:PagerNumber' -> pagernumber
+2026-12-25 21:38:26.658232+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GeneratedUID' -> generateduid
+2026-12-25 21:38:26.658237+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:JPEGPhoto' -> jpegphoto
+2026-12-25 21:38:26.658241+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Keywords' -> keywords
+2026-12-25 21:38:26.658246+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MapGUID' -> mapguid
+2026-12-25 21:38:26.658251+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:PostalCode' -> zip
+2026-12-25 21:38:26.658255+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:PhoneContacts' -> phonecontacts
+2026-12-25 21:38:26.658259+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:OrganizationInfo' -> organizationinfo
+2026-12-25 21:38:26.658264+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MailAttribute' -> applemail
+2026-12-25 21:38:26.658268+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:IMHandle' -> imhandle
+2026-12-25 21:38:26.658272+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Building' -> building
+2026-12-25 21:38:26.658277+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Relationships' -> relationships
+2026-12-25 21:38:26.658281+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Street' -> street
+2026-12-25 21:38:26.658286+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:LastName' -> lastname
+2026-12-25 21:38:26.658290+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Country' -> country
+2026-12-25 21:38:26.658294+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:PostalAddressContacts' -> postaladdresscontacts
+2026-12-25 21:38:26.658299+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:NameSuffix' -> namesuffix
+2026-12-25 21:38:26.658303+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MobileNumber' -> mobilenumber
+2026-12-25 21:38:26.658308+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Picture' -> picture
+2026-12-25 21:38:26.658313+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:PhoneNumber' -> phonenumber
+2026-12-25 21:38:26.658317+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:State' -> state
+2026-12-25 21:38:26.658322+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:PostalAddress' -> postaladdress
+2026-12-25 21:38:26.658326+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Company' -> company
+2026-12-25 21:38:26.658331+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:OrganizationName' -> orgname
+2026-12-25 21:38:26.658335+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:URL' -> URL
+2026-12-25 21:38:26.658340+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:EMailAddress' -> mail
+2026-12-25 21:38:26.658345+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RealName' -> realname
+2026-12-25 21:38:26.658355+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:JobTitle' -> jobtitle
+2026-12-25 21:38:26.658361+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Birthday' -> birthday
+2026-12-25 21:38:26.658366+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MapURI' -> mapURI
+2026-12-25 21:38:26.658371+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:NamePrefix' -> nameprefix
+2026-12-25 21:38:26.658375+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:City' -> city
+2026-12-25 21:38:26.658380+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:ServicesLocator' -> serviceslocator
+2026-12-25 21:38:26.658384+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:HomePhoneNumber' -> homephonenumber
+2026-12-25 21:38:26.658388+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:FirstName' -> firstname
+2026-12-25 21:38:26.658399+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:NickName' -> nickname
+2026-12-25 21:38:26.658406+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Department' -> department
+2026-12-25 21:38:26.658411+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RecordName' -> name
+2026-12-25 21:38:26.658415+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:XMLPlist' -> XMLPlist
+2026-12-25 21:38:26.658420+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:FAXNumber' -> faxnumber
+2026-12-25 21:38:26.658424+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MapCoordinates' -> mapcoordinates
+2026-12-25 21:38:26.658429+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Comment' -> comment
+2026-12-25 21:38:26.658433+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:EMailContacts' -> emailcontacts
+2026-12-25 21:38:26.658438+0800 opendirectoryd[11458:12501731] [mappings] insert a native map for 'presetcomputergroups' -> 'dsRecTypeStandard:PresetComputerGroups'
+2026-12-25 21:38:26.658441+0800 opendirectoryd[11458:12501731] [mappings] inserted record map for dsRecTypeStandard:PresetComputerGroups
+2026-12-25 21:38:26.658447+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RecordName' -> name
+2026-12-25 21:38:26.658451+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GeneratedUID' -> generateduid
+2026-12-25 21:38:26.658455+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Comment' -> comment
+2026-12-25 21:38:26.658460+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Keywords' -> keywords
+2026-12-25 21:38:26.658464+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MCXSettings' -> mcx_settings
+2026-12-25 21:38:26.658468+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:NestedGroups' -> nestedgroups
+2026-12-25 21:38:26.658472+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:PrimaryGroupID' -> gid
+2026-12-25 21:38:26.658477+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:JPEGPhoto' -> jpegphoto
+2026-12-25 21:38:26.658481+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GroupMembership' -> users
+2026-12-25 21:38:26.658485+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MCXFlags' -> mcx_flags
+2026-12-25 21:38:26.658493+0800 opendirectoryd[11458:12501731] [mappings] insert a native map for 'computerlists' -> 'dsRecTypeStandard:ComputerLists'
+2026-12-25 21:38:26.658496+0800 opendirectoryd[11458:12501731] [mappings] inserted record map for dsRecTypeStandard:ComputerLists
+2026-12-25 21:38:26.658500+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Computers' -> computers
+2026-12-25 21:38:26.658505+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Group' -> groups
+2026-12-25 21:38:26.658509+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GeneratedUID' -> generateduid
+2026-12-25 21:38:26.658514+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RecordName' -> name
+2026-12-25 21:38:26.658518+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Keywords' -> keywords
+2026-12-25 21:38:26.658522+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MCXSettings' -> mcx_settings
+2026-12-25 21:38:26.658526+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MCXFlags' -> mcx_flags
+2026-12-25 21:38:26.658530+0800 opendirectoryd[11458:12501731] [mappings] insert a native map for 'groups' -> 'dsRecTypeStandard:Groups'
+2026-12-25 21:38:26.658534+0800 opendirectoryd[11458:12501731] [mappings] inserted record map for dsRecTypeStandard:Groups
+2026-12-25 21:38:26.658538+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GeneratedUID' -> generateduid
+2026-12-25 21:38:26.658542+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:TimeToLive' -> timetolive
+2026-12-25 21:38:26.658550+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RealName' -> realname
+2026-12-25 21:38:26.658554+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GroupMembership' -> users
+2026-12-25 21:38:26.658558+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Picture' -> picture
+2026-12-25 21:38:26.658563+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBSID' -> smb_sid
+2026-12-25 21:38:26.658570+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Password' -> passwd
+2026-12-25 21:38:26.658575+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Comment' -> comment
+2026-12-25 21:38:26.658580+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:NestedGroups' -> nestedgroups
+2026-12-25 21:38:26.658585+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:URL' -> URL
+2026-12-25 21:38:26.658589+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:Keywords' -> keywords
+2026-12-25 21:38:26.658594+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GroupServices' -> groupservices
+2026-12-25 21:38:26.658602+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:PrimaryGroupID' -> gid
+2026-12-25 21:38:26.658608+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MCXFlags' -> mcx_flags
+2026-12-25 21:38:26.658613+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:HomeLocOwner' -> home_loc_owner
+2026-12-25 21:38:26.658618+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBGroupRID' -> smb_group_rid
+2026-12-25 21:38:26.658622+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:XMLPlist' -> XMLPlist
+2026-12-25 21:38:26.658629+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:RecordName' -> name
+2026-12-25 21:38:26.658634+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:ContactGUID' -> contactguid
+2026-12-25 21:38:26.658638+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:JPEGPhoto' -> jpegphoto
+2026-12-25 21:38:26.658643+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:MCXSettings' -> mcx_settings
+2026-12-25 21:38:26.658647+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:ServicesLocator' -> serviceslocator
+2026-12-25 21:38:26.658651+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:SMBRID' -> smb_rid
+2026-12-25 21:38:26.658656+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:HomeDirectory' -> home_loc
+2026-12-25 21:38:26.658660+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:GroupMembers' -> groupmembers
+2026-12-25 21:38:26.658665+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:EMailAddress' -> mail
+2026-12-25 21:38:26.658669+0800 opendirectoryd[11458:12501731] [mappings] inserted attribute map for 'dsAttrTypeStandard:OwnerGUID' -> ownerguid
+2026-12-25 21:38:26.660646+0800 opendirectoryd[11458:12501731] [default] Loaded bundle at path '/System/Library/OpenDirectory/Modules/PlistFile.bundle'
+2026-12-25 21:38:26.660734+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol odm_connection_options in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_connection_options): symbol not found
+2026-12-25 21:38:26.660750+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol odm_create_connection_options in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_create_connection_options): symbol not found
+2026-12-25 21:38:26.660772+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol odm_locate_service in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_locate_service): symbol not found
+2026-12-25 21:38:26.660787+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol odm_parse_dynamic_destination in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_parse_dynamic_destination): symbol not found
+2026-12-25 21:38:26.660800+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol odm_recorddelete_auth in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_recorddelete_auth): symbol not found
+2026-12-25 21:38:26.660844+0800 opendirectoryd[11458:12501734] [loading] dlsym cannot find symbol odm_SessionCreate in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_SessionCreate): symbol not found
+2026-12-25 21:38:26.660863+0800 opendirectoryd[11458:12501734] [loading] dlsym cannot find symbol odm_SessionCopyNodeNames in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_SessionCopyNodeNames): symbol not found
+2026-12-25 21:38:26.660877+0800 opendirectoryd[11458:12501734] [loading] dlsym cannot find symbol odm_SessionRelease in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_SessionRelease): symbol not found
+2026-12-25 21:38:26.660891+0800 opendirectoryd[11458:12501734] [loading] dlsym cannot find symbol odm_NodeCreateWithName in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_NodeCreateWithName): symbol not found
+2026-12-25 21:38:26.660912+0800 opendirectoryd[11458:12501734] [loading] dlsym cannot find symbol odm_NodeRelease in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_NodeRelease): symbol not found
+2026-12-25 21:38:26.660925+0800 opendirectoryd[11458:12501734] [loading] dlsym cannot find symbol odm_NodeCreateWithNameAndOptions in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_NodeCreateWithNameAndOptions): symbol not found
+2026-12-25 21:38:26.660938+0800 opendirectoryd[11458:12501734] [loading] dlsym cannot find symbol odm_ContextRelease in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_ContextRelease): symbol not found
+2026-12-25 21:38:26.660973+0800 opendirectoryd[11458:12501734] [loading] dlsym cannot find symbol odm_NodeCopySubnodeNames in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_NodeCopySubnodeNames): symbol not found
+2026-12-25 21:38:26.661010+0800 opendirectoryd[11458:12501734] [loading] dlsym cannot find symbol odm_NodeCopyUnreachableSubnodeNames in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_NodeCopyUnreachableSubnodeNames): symbol not found
+2026-12-25 21:38:26.661023+0800 opendirectoryd[11458:12501734] [loading] dlsym cannot find symbol odm_NodeCopyDetails in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_NodeCopyDetails): symbol not found
+2026-12-25 21:38:26.661034+0800 opendirectoryd[11458:12501734] [loading] dlsym cannot find symbol odm_NodeCopySupportedRecordTypes in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_NodeCopySupportedRecordTypes): symbol not found
+2026-12-25 21:38:26.661062+0800 opendirectoryd[11458:12501734] [loading] dlsym cannot find symbol odm_NodeCopySupportedAttributes in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_NodeCopySupportedAttributes): symbol not found
+2026-12-25 21:38:26.661127+0800 opendirectoryd[11458:12501734] [loading] dlsym cannot find symbol odm_NodeCustomFunction in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_NodeCustomFunction): symbol not found
+2026-12-25 21:38:26.661138+0800 opendirectoryd[11458:12501734] [loading] dlsym cannot find symbol odm_RecordCopyPolicies in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_RecordCopyPolicies): symbol not found
+2026-12-25 21:38:26.661149+0800 opendirectoryd[11458:12501734] [loading] dlsym cannot find symbol odm_RecordCopyEffectivePolicies in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_RecordCopyEffectivePolicies): symbol not found
+2026-12-25 21:38:26.661160+0800 opendirectoryd[11458:12501734] [loading] dlsym cannot find symbol odm_RecordCopySupportedPolicies in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_RecordCopySupportedPolicies): symbol not found
+2026-12-25 21:38:26.661176+0800 opendirectoryd[11458:12501734] [loading] dlsym cannot find symbol odm_RecordSetPolicies in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_RecordSetPolicies): symbol not found
+2026-12-25 21:38:26.661189+0800 opendirectoryd[11458:12501734] [loading] dlsym cannot find symbol odm_RecordRemovePolicy in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_RecordRemovePolicy): symbol not found
+2026-12-25 21:38:26.661206+0800 opendirectoryd[11458:12501734] [loading] dlsym cannot find symbol odm_NodeCopyPolicies in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_NodeCopyPolicies): symbol not found
+2026-12-25 21:38:26.661217+0800 opendirectoryd[11458:12501734] [loading] dlsym cannot find symbol odm_NodeCopySupportedPolicies in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_NodeCopySupportedPolicies): symbol not found
+2026-12-25 21:38:26.661229+0800 opendirectoryd[11458:12501734] [loading] dlsym cannot find symbol odm_NodeSetPolicies in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_NodeSetPolicies): symbol not found
+2026-12-25 21:38:26.661240+0800 opendirectoryd[11458:12501734] [loading] dlsym cannot find symbol odm_NodeRemovePolicy in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_NodeRemovePolicy): symbol not found
+2026-12-25 21:38:26.661250+0800 opendirectoryd[11458:12501734] [loading] dlsym cannot find symbol odm_RecordCopyPasswordPolicy in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_RecordCopyPasswordPolicy): symbol not found
+2026-12-25 21:38:26.661340+0800 opendirectoryd[11458:12501731] [session] Trigger - new attribute trigger watching for 'opendirectoryd:records;modify;/Local/Default;dsRecTypeStandard:Config;CIFSServer;dsAttrTypeStandard:XMLPlist'
+2026-12-25 21:38:26.662771+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol odm_register_rpc_types in CFBundle 0x13e31a2d0 </System/Library/OpenDirectory/Modules/PlistFile.bundle> (bundle, loaded): dlsym(0x320000980fa2d1, odm_register_rpc_types): symbol not found
+2026-12-25 21:38:26.662810+0800 opendirectoryd[11458:12501731] [default] Failed to open file /Library/Preferences/OpenDirectory/DynamicData/3F0022F0-EAFC-4596-BDC7-9E75E3DD2C86.plist [2: No such file or directory]
+2026-12-25 21:38:26.662840+0800 opendirectoryd[11458:12501734] [session] calling odm_configuration_loaded for module 'PlistFile' using moduleconfig 0x13e2345c0
+2026-12-25 21:38:26.663022+0800 opendirectoryd[11458:12501731] [session] Registering for network changes
+2026-12-25 21:38:26.663422+0800 opendirectoryd[11458:12501734] [session] Registered subnode with name '/Local/Default'
+2026-12-25 21:38:26.663423+0800 opendirectoryd[11458:12501738] [session] calling odm_configuration_loaded for module 'PlistFile' using moduleconfig 0x13e31b830
+2026-12-25 21:38:26.663450+0800 opendirectoryd[11458:12501734] [session] Trigger - fired node event 'register' for '/Local/Default'
+2026-12-25 21:38:26.663593+0800 opendirectoryd[11458:12501733] [session] Trigger - notified opendirectoryd:nodes;register;/Local/Default
+2026-12-25 21:38:26.663711+0800 opendirectoryd[11458:12501733] [session] /Local/Default nodestate: starting check
+2026-12-25 21:38:26.664722+0800 opendirectoryd[11458:12501738] [session] calling odm_configuration_loaded for module 'PlistFile' using moduleconfig 0x13e31c230
+2026-12-25 21:38:26.664792+0800 opendirectoryd[11458:12501738] [session] /Local/Default service discovery: not needed, no discovery functions
+2026-12-25 21:38:26.664803+0800 opendirectoryd[11458:12501733] [session] /Local/Default service discovery: successfully completed
+2026-12-25 21:38:26.665012+0800 opendirectoryd[11458:12501733] [session] tracking connection 'B3A5060D-B350-4CE9-B577-BA3323BFF743'
+2026-12-25 21:38:26.665014+0800 opendirectoryd[11458:12501734] [session] Registering for power changes
+2026-12-25 21:38:26.665024+0800 opendirectoryd[11458:12501736] [session] initiating reconnect for B3A5060D-B350-4CE9-B577-BA3323BFF743
+2026-12-25 21:38:26.665042+0800 opendirectoryd[11458:12501733] [session] found an existing shared connection 'B3A5060D-B350-4CE9-B577-BA3323BFF743' in pool
+2026-12-25 21:38:26.665055+0800 opendirectoryd[11458:12501733] [session] /Local/Default nodestate: is now online
+2026-12-25 21:38:26.665147+0800 opendirectoryd[11458:12501733] [session] Trigger - notified opendirectoryd:nodes;online;/Local/Default
+2026-12-25 21:38:26.665179+0800 opendirectoryd[11458:12501734] [session] Registering for network power changes
+2026-12-25 21:38:26.666257+0800 opendirectoryd[11458:12501731] [pipeline] submitting request to internal pipeline
+2026-12-25 21:38:26.666262+0800 opendirectoryd[11458:12501731] [session] Internal: ODNodeCreateWithNameAndOptions request, SessionID: 00000000-0000-0000-0000-000000000000, Name: /Local/Default, Options: 0x0
+2026-12-25 21:38:26.666285+0800 opendirectoryd[11458:12501734] [session] found an existing shared connection 'B3A5060D-B350-4CE9-B577-BA3323BFF743' in pool
+2026-12-25 21:38:26.666292+0800 opendirectoryd[11458:12501734] [session] node assigned UUID - 499EC5AE-F1FA-4818-9A71-BA0188622F88
+2026-12-25 21:38:26.666310+0800 opendirectoryd[11458:12501733] [session] odtrigger_process_response
+2026-12-25 21:38:26.666324+0800 opendirectoryd[11458:12501733] [session] ODNodeCreateWithNameAndOptions completed
+2026-12-25 21:38:26.666333+0800 opendirectoryd[11458:12501733] [object-lifetime] Finalizing response object 0x0x13d617bf0, request is complete
+2026-12-25 21:38:26.666333+0800 opendirectoryd[11458:12501731] [default] Initialization: /Local/Default opened
+2026-12-25 21:38:26.666341+0800 opendirectoryd[11458:12501733] [object-lifetime] Finalizing request 1 object 0x0x13e40b370
+2026-12-25 21:38:26.666341+0800 opendirectoryd[11458:12501731] [default] Initialization: Opening /Search
+2026-12-25 21:38:26.666701+0800 opendirectoryd[11458:12501731] [session] loading configuration for '/Search' from '/Library/Preferences/OpenDirectory/Configurations//Search.plist'
+2026-12-25 21:38:26.667497+0800 opendirectoryd[11458:12501731] [default] Loaded bundle at path '/System/Library/OpenDirectory/Modules/search.bundle'
+2026-12-25 21:38:26.667528+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol odm_copy_auth_information in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_copy_auth_information): symbol not found
+2026-12-25 21:38:26.667555+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol odm_create_connection_options in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_create_connection_options): symbol not found
+2026-12-25 21:38:26.667571+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol odm_locate_service in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_locate_service): symbol not found
+2026-12-25 21:38:26.667583+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol odm_parse_dynamic_destination in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_parse_dynamic_destination): symbol not found
+2026-12-25 21:38:26.667594+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol odm_recorddelete_auth in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_recorddelete_auth): symbol not found
+2026-12-25 21:38:26.667622+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_SessionCreate in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_SessionCreate): symbol not found
+2026-12-25 21:38:26.667637+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_SessionCopyNodeNames in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_SessionCopyNodeNames): symbol not found
+2026-12-25 21:38:26.667662+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_SessionRelease in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_SessionRelease): symbol not found
+2026-12-25 21:38:26.667674+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeCreateWithName in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_NodeCreateWithName): symbol not found
+2026-12-25 21:38:26.667686+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeRelease in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_NodeRelease): symbol not found
+2026-12-25 21:38:26.667697+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeCreateWithNameAndOptions in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_NodeCreateWithNameAndOptions): symbol not found
+2026-12-25 21:38:26.667709+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_ContextRelease in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_ContextRelease): symbol not found
+2026-12-25 21:38:26.667734+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordVerifyPassword in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_RecordVerifyPassword): symbol not found
+2026-12-25 21:38:26.667746+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordVerifyPasswordExtended in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_RecordVerifyPasswordExtended): symbol not found
+2026-12-25 21:38:26.667757+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordChangePassword in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_RecordChangePassword): symbol not found
+2026-12-25 21:38:26.667769+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeVerifyCredentialsExtended in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_NodeVerifyCredentialsExtended): symbol not found
+2026-12-25 21:38:26.667819+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeCopyDetails in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_NodeCopyDetails): symbol not found
+2026-12-25 21:38:26.667840+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeSetCredentials in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_NodeSetCredentials): symbol not found
+2026-12-25 21:38:26.667855+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeSetCredentialsExtended in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_NodeSetCredentialsExtended): symbol not found
+2026-12-25 21:38:26.667866+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeCreateRecord in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_NodeCreateRecord): symbol not found
+2026-12-25 21:38:26.667899+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordSetValue in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_RecordSetValue): symbol not found
+2026-12-25 21:38:26.667911+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordAddValue in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_RecordAddValue): symbol not found
+2026-12-25 21:38:26.667928+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordRemoveValue in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_RecordRemoveValue): symbol not found
+2026-12-25 21:38:26.667939+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordDelete in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_RecordDelete): symbol not found
+2026-12-25 21:38:26.667949+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeCustomFunction in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_NodeCustomFunction): symbol not found
+2026-12-25 21:38:26.667960+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordCopyPolicies in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_RecordCopyPolicies): symbol not found
+2026-12-25 21:38:26.667981+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordCopyEffectivePolicies in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_RecordCopyEffectivePolicies): symbol not found
+2026-12-25 21:38:26.667982+0800 opendirectoryd[11458:12501731] [session] Trigger - new node trigger watching for 'opendirectoryd:nodes;unregister;.*'
+2026-12-25 21:38:26.667996+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordCopySupportedPolicies in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_RecordCopySupportedPolicies): symbol not found
+2026-12-25 21:38:26.668015+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordSetPolicies in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_RecordSetPolicies): symbol not found
+2026-12-25 21:38:26.668025+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordRemovePolicy in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_RecordRemovePolicy): symbol not found
+2026-12-25 21:38:26.668039+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeCopyPolicies in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_NodeCopyPolicies): symbol not found
+2026-12-25 21:38:26.668053+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol odm_register_rpc_types in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_register_rpc_types): symbol not found
+2026-12-25 21:38:26.668075+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeCopySupportedPolicies in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_NodeCopySupportedPolicies): symbol not found
+2026-12-25 21:38:26.668076+0800 opendirectoryd[11458:12501731] [default] Failed to open file /Library/Preferences/OpenDirectory/DynamicData/A840FC81-A6CD-4665-899E-F8B52B1C6EC4.plist [2: No such file or directory]
+2026-12-25 21:38:26.668094+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeSetPolicies in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_NodeSetPolicies): symbol not found
+2026-12-25 21:38:26.668117+0800 opendirectoryd[11458:12501734] [session] /Search nodestate: starting check
+2026-12-25 21:38:26.668117+0800 opendirectoryd[11458:12501735] [session] calling odm_configuration_loaded for module 'search' using moduleconfig 0x13d62ff90
+2026-12-25 21:38:26.668130+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeRemovePolicy in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_NodeRemovePolicy): symbol not found
+2026-12-25 21:38:26.668150+0800 opendirectoryd[11458:12501735] [session] Trigger - new node trigger watching for 'opendirectoryd:nodes;online;/Local/Default'
+2026-12-25 21:38:26.668151+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordCopyPasswordPolicy in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_RecordCopyPasswordPolicy): symbol not found
+2026-12-25 21:38:26.668167+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordAddAccountPolicy in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_RecordAddAccountPolicy): symbol not found
+2026-12-25 21:38:26.668176+0800 opendirectoryd[11458:12501735] [session] Trigger - new node trigger watching for 'opendirectoryd:nodes;offline;/Local/Default'
+2026-12-25 21:38:26.668180+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordRemoveAccountPolicy in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_RecordRemoveAccountPolicy): symbol not found
+2026-12-25 21:38:26.668192+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordSetAccountPolicies in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_RecordSetAccountPolicies): symbol not found
+2026-12-25 21:38:26.668202+0800 opendirectoryd[11458:12501735] [session] Trigger - new node trigger watching for 'opendirectoryd:nodes;optionsChanged;/Search'
+2026-12-25 21:38:26.668203+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordCopyAccountPolicies in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_RecordCopyAccountPolicies): symbol not found
+2026-12-25 21:38:26.668219+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordAuthenticationAllowed in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_RecordAuthenticationAllowed): symbol not found
+2026-12-25 21:38:26.668226+0800 opendirectoryd[11458:12501735] [session] Trigger - new node trigger watching for 'opendirectoryd:nodes;unregister;/Search'
+2026-12-25 21:38:26.668230+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordPasswordChangeAllowed in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_RecordPasswordChangeAllowed): symbol not found
+2026-12-25 21:38:26.668245+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordWillPasswordExpire in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_RecordWillPasswordExpire): symbol not found
+2026-12-25 21:38:26.668248+0800 opendirectoryd[11458:12501735] [session] /Search service discovery: not needed, no discovery functions
+2026-12-25 21:38:26.668256+0800 opendirectoryd[11458:12501734] [session] /Search service discovery: successfully completed
+2026-12-25 21:38:26.668268+0800 opendirectoryd[11458:12501734] [session] tracking connection 'ADB29DD8-2556-4F67-B2AF-6DA6715E38A3'
+2026-12-25 21:38:26.668278+0800 opendirectoryd[11458:12501737] [session] initiating reconnect for ADB29DD8-2556-4F67-B2AF-6DA6715E38A3
+2026-12-25 21:38:26.668260+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordWillAuthenticationsExpire in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_RecordWillAuthenticationsExpire): symbol not found
+2026-12-25 21:38:26.668289+0800 opendirectoryd[11458:12501734] [session] /Search nodestate: is now online
+2026-12-25 21:38:26.668361+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordSecondsUntilPasswordExpires in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_RecordSecondsUntilPasswordExpires): symbol not found
+2026-12-25 21:38:26.668377+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordSecondsUntilAuthenticationsExpire in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_RecordSecondsUntilAuthenticationsExpire): symbol not found
+2026-12-25 21:38:26.668390+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeAddAccountPolicy in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_NodeAddAccountPolicy): symbol not found
+2026-12-25 21:38:26.668401+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeRemoveAccountPolicy in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_NodeRemoveAccountPolicy): symbol not found
+2026-12-25 21:38:26.668413+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeSetAccountPolicies in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_NodeSetAccountPolicies): symbol not found
+2026-12-25 21:38:26.668424+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeCopyAccountPolicies in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_NodeCopyAccountPolicies): symbol not found
+2026-12-25 21:38:26.668431+0800 opendirectoryd[11458:12501737] [session] Trigger - notified opendirectoryd:nodes;online;/Search
+2026-12-25 21:38:26.668449+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodePasswordContentCheck in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_NodePasswordContentCheck): symbol not found
+2026-12-25 21:38:26.668462+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordCopyPasswordContentSummary in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_RecordCopyPasswordContentSummary): symbol not found
+2026-12-25 21:38:26.668474+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeReplaceUserRecord in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_NodeReplaceUserRecord): symbol not found
+2026-12-25 21:38:26.668486+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_NodeSetCredentialsWithSecureToken in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_NodeSetCredentialsWithSecureToken): symbol not found
+2026-12-25 21:38:26.668497+0800 opendirectoryd[11458:12501733] [loading] dlsym cannot find symbol odm_RecordVerifyPasswordWithOptions in CFBundle 0x13d624510 </System/Library/OpenDirectory/Modules/search.bundle> (bundle, loaded): dlsym(0x3d0000980ff951, odm_RecordVerifyPasswordWithOptions): symbol not found
+2026-12-25 21:38:26.669162+0800 opendirectoryd[11458:12501731] [pipeline] submitting request to internal pipeline
+2026-12-25 21:38:26.669169+0800 opendirectoryd[11458:12501731] [session] Internal: ODNodeCreateWithNameAndOptions request, SessionID: 00000000-0000-0000-0000-000000000000, Name: /Search, Options: 0x0
+2026-12-25 21:38:26.669187+0800 opendirectoryd[11458:12501736] [session] Disconnecting ADB29DD8-2556-4F67-B2AF-6DA6715E38A3
+2026-12-25 21:38:26.669220+0800 opendirectoryd[11458:12501736] [session] tracking connection '1419CE9C-15D5-40D7-8049-3437FDC55117'
+2026-12-25 21:38:26.669230+0800 opendirectoryd[11458:12501733] [session] reaping connection 'ADB29DD8-2556-4F67-B2AF-6DA6715E38A3'
+2026-12-25 21:38:26.669232+0800 opendirectoryd[11458:12501735] [session] initiating reconnect for 1419CE9C-15D5-40D7-8049-3437FDC55117
+2026-12-25 21:38:26.669246+0800 opendirectoryd[11458:12501733] [object-lifetime] Finalizing connection object 'ADB29DD8-2556-4F67-B2AF-6DA6715E38A3' - 0x13e237360
+2026-12-25 21:38:26.669248+0800 opendirectoryd[11458:12501736] [session] node assigned UUID - 17179E8A-4BAB-4B30-97EE-5557F9C05F0D
+2026-12-25 21:38:26.669269+0800 opendirectoryd[11458:12501735] [session] odtrigger_process_response
+2026-12-25 21:38:26.669280+0800 opendirectoryd[11458:12501735] [session] ODNodeCreateWithNameAndOptions completed
+2026-12-25 21:38:26.669289+0800 opendirectoryd[11458:12501735] [object-lifetime] Finalizing response object 0x0x13e2368b0, request is complete
+2026-12-25 21:38:26.669294+0800 opendirectoryd[11458:12501735] [object-lifetime] Finalizing request 2 object 0x0x13e237760
+2026-12-25 21:38:26.669297+0800 opendirectoryd[11458:12501731] [default] Initialization: /Search opened
+2026-12-25 21:38:26.669302+0800 opendirectoryd[11458:12501731] [default] Initialization: Initializing augments
+2026-12-25 21:38:26.669329+0800 opendirectoryd[11458:12501731] [default] Initialize augmentation support
+2026-12-25 21:38:26.669346+0800 opendirectoryd[11458:12501731] [session] Trigger - new search node trigger watching for 'opendirectoryd:search;(online|delete);.*'
+2026-12-25 21:38:26.669374+0800 opendirectoryd[11458:12501731] [session] Trigger - new attribute trigger watching for 'opendirectoryd:records;modify;[^;]+;dsRecTypeStandard:Config;augmentconfiguration;dsAttrTypeStandard:XMLPlist'
+2026-12-25 21:38:26.669418+0800 opendirectoryd[11458:12501731] [default] Initialization: Initializing the cache and registering for kauth & libinfo events
+2026-12-25 21:38:26.669458+0800 opendirectoryd[11458:12501731] [default] created endpoint for mach service 'com.apple.system.opendirectoryd.membership'
+2026-12-25 21:38:26.669491+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_mbr_cache_flush_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_mbr_cache_flush_introspect): symbol not found
+2026-12-25 21:38:26.669510+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'mbr_cache_flush' for service 'com.apple.system.opendirectoryd.membership'
+2026-12-25 21:38:26.669537+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'mbr_check_membership' for service 'com.apple.system.opendirectoryd.membership'
+2026-12-25 21:38:26.669558+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'mbr_check_service_membership' for service 'com.apple.system.opendirectoryd.membership'
+2026-12-25 21:38:26.669584+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_mbr_getgroups_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_mbr_getgroups_introspect): symbol not found
+2026-12-25 21:38:26.669599+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'mbr_getgroups' for service 'com.apple.system.opendirectoryd.membership'
+2026-12-25 21:38:26.669621+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'mbr_identifier_translate' for service 'com.apple.system.opendirectoryd.membership'
+2026-12-25 21:38:26.669643+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'mbr_set_identifier_ttl' for service 'com.apple.system.opendirectoryd.membership'
+2026-12-25 21:38:26.669715+0800 opendirectoryd[11458:12501731] [session] starting endpoint for service 'com.apple.system.opendirectoryd.membership'
+2026-12-25 21:38:26.669903+0800 opendirectoryd[11458:12501731] [default] created endpoint for mach service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.669947+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getpwnam_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getpwnam_introspect): symbol not found
+2026-12-25 21:38:26.669963+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getpwnam' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.669989+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getpwuuid_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getpwuuid_introspect): symbol not found
+2026-12-25 21:38:26.670005+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getpwuuid' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.670029+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getpwuid_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getpwuid_introspect): symbol not found
+2026-12-25 21:38:26.670042+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getpwuid' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.670065+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getpwent_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getpwent_introspect): symbol not found
+2026-12-25 21:38:26.670078+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getpwent' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.670103+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getgrnam_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getgrnam_introspect): symbol not found
+2026-12-25 21:38:26.670116+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getgrnam' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.670139+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getgruuid_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getgruuid_introspect): symbol not found
+2026-12-25 21:38:26.670153+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getgruuid' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.670178+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getgrgid_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getgrgid_introspect): symbol not found
+2026-12-25 21:38:26.670203+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getgrgid' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.670235+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getgrent_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getgrent_introspect): symbol not found
+2026-12-25 21:38:26.670249+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getgrent' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.670272+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getgrouplist_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getgrouplist_introspect): symbol not found
+2026-12-25 21:38:26.670295+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getgrouplist' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.670319+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getservbyname_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getservbyname_introspect): symbol not found
+2026-12-25 21:38:26.670331+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getservbyname' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.670354+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getservbyport_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getservbyport_introspect): symbol not found
+2026-12-25 21:38:26.670366+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getservbyport' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.670389+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getservent_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getservent_introspect): symbol not found
+2026-12-25 21:38:26.670401+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getservent' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.670424+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getprotobyname_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getprotobyname_introspect): symbol not found
+2026-12-25 21:38:26.670436+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getprotobyname' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.670465+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getprotobynumber_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getprotobynumber_introspect): symbol not found
+2026-12-25 21:38:26.670477+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getprotobynumber' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.670499+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getprotoent_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getprotoent_introspect): symbol not found
+2026-12-25 21:38:26.670515+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getprotoent' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.670538+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getrpcbyname_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getrpcbyname_introspect): symbol not found
+2026-12-25 21:38:26.670550+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getrpcbyname' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.670574+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getrpcbynumber_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getrpcbynumber_introspect): symbol not found
+2026-12-25 21:38:26.670586+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getrpcbynumber' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.670613+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getrpcent_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getrpcent_introspect): symbol not found
+2026-12-25 21:38:26.670630+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getrpcent' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.670652+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getfsbyname_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getfsbyname_introspect): symbol not found
+2026-12-25 21:38:26.670664+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getfsbyname' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.670687+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getfsent_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getfsent_introspect): symbol not found
+2026-12-25 21:38:26.670700+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getfsent' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.670722+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_alias_getbyname_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_alias_getbyname_introspect): symbol not found
+2026-12-25 21:38:26.670735+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'alias_getbyname' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.670757+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_alias_getent_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_alias_getent_introspect): symbol not found
+2026-12-25 21:38:26.670773+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'alias_getent' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.670795+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getnetent_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getnetent_introspect): symbol not found
+2026-12-25 21:38:26.670808+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getnetent' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.670832+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getnetbyname_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getnetbyname_introspect): symbol not found
+2026-12-25 21:38:26.670843+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getnetbyname' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.670901+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getnetbyaddr_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getnetbyaddr_introspect): symbol not found
+2026-12-25 21:38:26.670918+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getnetbyaddr' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.670946+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_innetgr_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_innetgr_introspect): symbol not found
+2026-12-25 21:38:26.670959+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'innetgr' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.670997+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getnetgrent_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getnetgrent_introspect): symbol not found
+2026-12-25 21:38:26.671011+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getnetgrent' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.671036+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getbootpbyhw_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getbootpbyhw_introspect): symbol not found
+2026-12-25 21:38:26.671051+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getbootpbyhw' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.671076+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getbootpbyaddr_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getbootpbyaddr_introspect): symbol not found
+2026-12-25 21:38:26.671089+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getbootpbyaddr' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.671113+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process__flushcache_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process__flushcache_introspect): symbol not found
+2026-12-25 21:38:26.671130+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC '_flushcache' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.671160+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getpwnam_ext_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getpwnam_ext_introspect): symbol not found
+2026-12-25 21:38:26.671173+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getpwnam_ext' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.671197+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getpwnam_initext_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getpwnam_initext_introspect): symbol not found
+2026-12-25 21:38:26.671209+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getpwnam_initext' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.671231+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getgrnam_ext_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getgrnam_ext_introspect): symbol not found
+2026-12-25 21:38:26.671243+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getgrnam_ext' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.671266+0800 opendirectoryd[11458:12501731] [loading] dlsym cannot find symbol process_getgrnam_initext_introspect in CFBundle 0x13e406ee0 </System/Library/OpenDirectory/Modules/SystemCache.bundle> (bundle, loaded): dlsym(0x6a8000980ff751, process_getgrnam_initext_introspect): symbol not found
+2026-12-25 21:38:26.671279+0800 opendirectoryd[11458:12501731] [session] Registered RPC over XPC 'getgrnam_initext' for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.671346+0800 opendirectoryd[11458:12501731] [session] starting endpoint for service 'com.apple.system.opendirectoryd.libinfo'
+2026-12-25 21:38:26.671373+0800 opendirectoryd[11458:12501731] [session] Registered RPC 'kauth_map_identifier' for module 'SystemCache'
+2026-12-25 21:38:26.671394+0800 opendirectoryd[11458:12501731] [session] Registered RPC 'kauth_membership_check' for module 'SystemCache'
+2026-12-25 21:38:26.671414+0800 opendirectoryd[11458:12501731] [session] Trigger - new search node trigger watching for 'opendirectoryd:search;(modify|online);.*'

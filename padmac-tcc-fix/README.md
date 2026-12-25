@@ -206,6 +206,14 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   changed; trustcache is lost on reboot and must be re-applied from the saved 112-hash list.
   See
   [docs/SYSTEM_PROFILER_TRUSTCACHE_FIX_20261225.md](docs/SYSTEM_PROFILER_TRUSTCACHE_FIX_20261225.md).
+- **dscl/opendirectoryd: module trustcache fixes fatal nodeconfig abort; next blocker is kauth
+  SIGSYS (2026-12-25).** With `OS_ACTIVITY_DT_MODE=YES`, stderr showed the real cause of the
+  old abort: `SystemCache.bundle`/`PlistFile.bundle` dlopen failed, then `No modules for
+  Local.plist - aborting`. Trustcache of 15 OpenDirectory module bundles (30 unique CDHash,
+  all add rc0) lets opendirectoryd load modules and pass the old abort, but it then gets
+  `SIGSYS` (rc140) at `__identitysvc` from `SystemCache`'s kauth listener. `OD_DEBUG_MODE=1`
+  did not switch it to debug services. dscl still rc70; no persistent change. See
+  [docs/OPENDIRECTORYD_MODULE_TRUST_SIGSYS_20261225.md](docs/OPENDIRECTORYD_MODULE_TRUST_SIGSYS_20261225.md).
 
 ## What was needed for TCC
 
@@ -275,6 +283,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/SECURITYD_CSPARSER_TRUSTCACHE_20261225.md](docs/SECURITYD_CSPARSER_TRUSTCACHE_20261225.md) | securityd SIGABRT root cause (csparser -50→0); Keychain write now rc152 auth layer |
 | [docs/KEYCHAIN_AUTHORIZATION_SESSION_20261225.md](docs/KEYCHAIN_AUTHORIZATION_SESSION_20261225.md) | exact Keychain error -60008 errAuthorizationInternal; Aqua-session injection probes failed |
 | [docs/SYSTEM_PROFILER_TRUSTCACHE_FIX_20261225.md](docs/SYSTEM_PROFILER_TRUSTCACHE_FIX_20261225.md) | system_profiler fixed: 112 reporter CDHashes in trustcache → all 52 datatypes + real data |
+| [docs/OPENDIRECTORYD_MODULE_TRUST_SIGSYS_20261225.md](docs/OPENDIRECTORYD_MODULE_TRUST_SIGSYS_20261225.md) | OpenDirectory modules trustcache → new SIGSYS at SystemCache kauth/__identitysvc; dscl remains rc70 |
 
 ## Caveats
 
