@@ -234,6 +234,16 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   error; no importer trust was attempted. Both wrappers were unloaded again, restoring the
   disabled baseline and leaving no mds processes. No persistent file changed. See
   [docs/SPOTLIGHT_MDS_CRASH_RELOAD_20261225.md](docs/SPOTLIGHT_MDS_CRASH_RELOAD_20261225.md).
+- **round-58 recheck: dscl fix does not revive Keychain/hdiutil; diskutil list is currently
+  rc1 again.** After dscl/dscacheutil were fixed, Keychain add is still rc152/-60008 and
+  hdiutil create is still rc1 `Device not configured`. Unexpectedly `diskutil list` was found
+  returning rc1 "unable to use the DiskManagement framework" because the previously used
+  diskmanagementd/diskarbitrationd wrapper jobs were not loaded. Reloading them (old plists)
+  gave running PIDs but only moved the error to "Could not start up a DiskManagement session";
+  no new crash reports. Both were unloaded to restore the start-of-round state. Earlier
+  rc0 round-31 result is not reproducible in the current boot state; not yet root-caused.
+  dscl/opendirectoryd (PID 13943) remained healthy. See
+  [docs/DISKUTIL_HDIUTIL_KEYCHAIN_RECHECK_20261225.md](docs/DISKUTIL_HDIUTIL_KEYCHAIN_RECHECK_20261225.md).
 
 ## What was needed for TCC
 
@@ -306,6 +316,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/OPENDIRECTORYD_MODULE_TRUST_SIGSYS_20261225.md](docs/OPENDIRECTORYD_MODULE_TRUST_SIGSYS_20261225.md) | OpenDirectory modules trustcache → new SIGSYS at SystemCache kauth/__identitysvc; dscl remains rc70 |
 | [docs/OPENDIRECTORYD_SHIM_FIX_20261225.md](docs/OPENDIRECTORYD_SHIM_FIX_20261225.md) | dscl/dscacheutil fixed via arm64e identitysvc interpose shim + launchd wrapper (PID 13943) |
 | [docs/SPOTLIGHT_MDS_CRASH_RELOAD_20261225.md](docs/SPOTLIGHT_MDS_CRASH_RELOAD_20261225.md) | round-57 mds reload: SIGTRAP in MDSObject startupOnMain; jobs unloaded back to disabled |
+| [docs/DISKUTIL_HDIUTIL_KEYCHAIN_RECHECK_20261225.md](docs/DISKUTIL_HDIUTIL_KEYCHAIN_RECHECK_20261225.md) | round-58 recheck: Keychain rc152, hdiutil rc1; diskutil list rc1 again, wrappers reloaded then reverted |
 
 ## Caveats
 
