@@ -442,6 +442,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/REMAINING_GAPS_ROUND53_20261225.md](docs/REMAINING_GAPS_ROUND53_20261225.md) | round-53 consolidated summary of all unresolved blockers and evidence |
 | [docs/FINAL_SMOKE_ROUND71_20261225.md](docs/FINAL_SMOKE_ROUND71_20261225.md) | round-71 regression smoke: fixed core items work; mdutil/diskutil still fail; transient JIT abort |
 | [docs/SYSTEM_EVENTS_RETRY_AFTER_DS_FIX_20261225.md](docs/SYSTEM_EVENTS_RETRY_AFTER_DS_FIX_20261225.md) | round-72 System Events: name/version ok, process queries still -600 after dscl/DiskArb/mds fixes |
+| [docs/FINAL_ACCEPTANCE_CHECKLIST_ROUND56.md](docs/FINAL_ACCEPTANCE_CHECKLIST_ROUND56.md) | round-56 per-objective checklist: fixed/partial/unresolved with evidence |
 
 ## Caveats
 
