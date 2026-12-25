@@ -349,6 +349,11 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   `com.macwsguide.macos-locationd` PID26001 appeared without us loading it and load average
   was 9–11. mdutil still unknown, diskutil list rc1. See
   [docs/FINAL_SMOKE_ROUND71_20261225.md](docs/FINAL_SMOKE_ROUND71_20261225.md).
+- **System Events round-72 retry after dscl/DiskArb/mds fixes: process queries still -600.**
+  Manually launched System Events PID27943 stayed alive; name and version returned rc0, but
+  `count processes`, `exists process "Finder"`, `get name of every process` all still returned
+  -600. No residual process; no persistent change. See
+  [docs/SYSTEM_EVENTS_RETRY_AFTER_DS_FIX_20261225.md](docs/SYSTEM_EVENTS_RETRY_AFTER_DS_FIX_20261225.md).
 
 ## What was needed for TCC
 
@@ -436,6 +441,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/SPOTLIGHT_MDUTIL_MANUAL_STORE_DIR_20261225.md](docs/SPOTLIGHT_MDUTIL_MANUAL_STORE_DIR_20261225.md) | round-70 Spotlight: creating empty /.Spotlight-V100 does not fix mdutil unknown/-400; removed again |
 | [docs/REMAINING_GAPS_ROUND53_20261225.md](docs/REMAINING_GAPS_ROUND53_20261225.md) | round-53 consolidated summary of all unresolved blockers and evidence |
 | [docs/FINAL_SMOKE_ROUND71_20261225.md](docs/FINAL_SMOKE_ROUND71_20261225.md) | round-71 regression smoke: fixed core items work; mdutil/diskutil still fail; transient JIT abort |
+| [docs/SYSTEM_EVENTS_RETRY_AFTER_DS_FIX_20261225.md](docs/SYSTEM_EVENTS_RETRY_AFTER_DS_FIX_20261225.md) | round-72 System Events: name/version ok, process queries still -600 after dscl/DiskArb/mds fixes |
 
 ## Caveats
 
