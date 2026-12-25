@@ -285,6 +285,13 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   /` still -400 and no `.Spotlight-V100`. Thus Spotlight daemon restored but volume indexing
   still blocked. See
   [docs/SPOTLIGHT_DISKARB_MDS_RESTORED_20261225.md](docs/SPOTLIGHT_DISKARB_MDS_RESTORED_20261225.md).
+- **diskutil round-64: with diskarb+mds stable, diskmanagementd runs with an endpoint but
+  diskutil still reports Server not available.** Reloading the existing diskmanagementd
+  wrapper gave PID21138, state=running, endpoint port 0xa9d77; but `diskutil list` rc1
+  "Could not start up a DiskManagement session", and OS_ACTIVITY debug showed
+  `[framework] Server not available`. The daemon was unloaded again; diskarb/mds/mds_stores/
+  opendirectoryd remain running. See
+  [docs/DISKUTIL_DISKMANAGEMENT_SESSION_20261225.md](docs/DISKUTIL_DISKMANAGEMENT_SESSION_20261225.md).
 
 ## What was needed for TCC
 
@@ -363,6 +370,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/KEYCHAIN_CREATE_AND_SEARCHLIST_20261225.md](docs/KEYCHAIN_CREATE_AND_SEARCHLIST_20261225.md) | round-61 Keychain: new keychain/search-list/-A all fail; no headless workaround |
 | [docs/SAY_AUDIO_REGISTRAR_AGENT_ATTEMPT_20261225.md](docs/SAY_AUDIO_REGISTRAR_AGENT_ATTEMPT_20261225.md) | round-62 say: AudioComponentRegistrar agent mode/original label still not visible; removed |
 | [docs/SPOTLIGHT_DISKARB_MDS_RESTORED_20261225.md](docs/SPOTLIGHT_DISKARB_MDS_RESTORED_20261225.md) | round-63 Spotlight: mds trap = missing DiskArb; diskarb+mds+mds_stores running, mdutil still -400 |
+| [docs/DISKUTIL_DISKMANAGEMENT_SESSION_20261225.md](docs/DISKUTIL_DISKMANAGEMENT_SESSION_20261225.md) | round-64 diskutil: diskmanagementd running+endpoint but client gets Server not available; unloaded |
 
 ## Caveats
 
