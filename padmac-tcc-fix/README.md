@@ -356,6 +356,12 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   -daemon wrapper added PID30389; Fred/Albert still gave 4096B AIFF and missing_arch 20.
   Our wrapper was unloaded/removed, leaving PID25472; say is still unfixed. See
   [docs/SAY_ORIGINAL_LABEL_DAEMON_RETRY_20261225.md](docs/SAY_ORIGINAL_LABEL_DAEMON_RETRY_20261225.md).
+- **Round-63 FINAL STATUS:** diskutil list/info now verified rc0 (19-line list) and upstream
+  daemons stable; Keychain, Spotlight indexing (mdutil unknown/-400), hdiutil create
+  (diskimagesiod -9), say/audio, System Events process -600, and networksetup detect remain
+  unresolved. See
+  [docs/FINAL_STATUS_ROUND63_20261225.md](docs/FINAL_STATUS_ROUND63_20261225.md) for the
+  final verified snapshot and root-cause pointers.
 - **Round-71 regression smoke: fixed core items still work; unresolved list unchanged.**
   dscl 117 users, dscacheutil 936 lines, system_profiler 417B, networksetup 23 lines,
   osascript=2, MLX 0.29.3 CPU; default `perl` (/usr/local/bin/perl) and `ruby` work incl.
@@ -460,6 +466,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/FINAL_ACCEPTANCE_CHECKLIST_ROUND56.md](docs/FINAL_ACCEPTANCE_CHECKLIST_ROUND56.md) | round-56 per-objective checklist: fixed/partial/unresolved with evidence |
 | [docs/DISKUTIL_FIXED_ORIGINAL_LABEL_20261225.md](docs/DISKUTIL_FIXED_ORIGINAL_LABEL_20261225.md) | round-74 diskutil FIXED with original label diskmanagementd; hdiutil still fails |
 | [docs/SAY_ORIGINAL_LABEL_DAEMON_RETRY_20261225.md](docs/SAY_ORIGINAL_LABEL_DAEMON_RETRY_20261225.md) | round-78 say: original label + -daemon AudioComponentRegistrar retry fails; macosbooter instance observed |
+| [docs/FINAL_STATUS_ROUND63_20261225.md](docs/FINAL_STATUS_ROUND63_20261225.md) | round-63 final status: diskutil fixed; remaining blockers and exact current snapshot |
 
 ## Caveats
 
