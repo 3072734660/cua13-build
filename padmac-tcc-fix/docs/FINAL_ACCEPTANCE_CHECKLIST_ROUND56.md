@@ -1,5 +1,9 @@
 # Objective 逐项验收清单（round 56，2026-12-25）
 
+> **round88–98 更新：Keychain 已修好**（先解锁 locked login keychain， add/find/delete rc0；
+> no-timeout + 常驻 30s 自动解锁，securityd SIGKILL 后自动恢复已实测）。下表 Keychain
+> “未修”是 round56 时历史状态。
+
 > **round74 更新：diskutil 已修好**（原 label diskmanagementd：`diskutil list` rc0 19 行、
 > `diskutil info disk0` rc0；详见 DISKUTIL_FIXED_ORIGINAL_LABEL_20261225.md）；**hdiutil
 > 仍失败**。下表“diskutil 当前未修”为 round56 时历史状态，已被 round74 取代。
@@ -14,9 +18,9 @@ load（详见各文档）。
 | `osascript` | 已修 | round71 smoke：`osascript -e 'return 1+1'` → 2；AppleScript/Finder scripting 早前通过；docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md |
 | Perl / Ruby | 已修（默认入口） | round71：`perl`→/usr/local/bin/perl（42、JSON::PP ok），`ruby`→/usr/local/bin/ruby（42、StringIO ok）；docs/PERL_MACPORTS_FIX_20261223.md、RUBY_MACPORTS_FIX_20261223.md、RUBY_OPTIONAL_EXTS_FIX_20261223.md |
 | chroot sudo | 已修 | PATH 修复后 `sudo -n id -u`→0；docs/RUN_BASH_PATH_FIX_20261223.md |
-| Keychain | **未修** | add rc152/-60008 无 Aqua session；新建 keychain/search list/-A 也失败；docs/KEYCHAIN_CREATE_AND_SEARCHLIST_20261225.md、REMAINING_GAPS_ROUND53_20261225.md |
+| Keychain | **已修（legacy 文件型；DP 仍有边界）** | round88–98：GetStatus=0x2 locked → 解锁后 add/find/delete rc0；no-timeout + 常驻 30s 自动解锁，手动锁定和 macOS securityd SIGKILL 后均恢复；docs/KEYCHAIN_FIXED_UNLOCK_AUTOUNLOCK_20261225.md |
 | Spotlight | **部分/未完全** | mds 已恢复 running（diskarb 修复），但 `mdutil -s /` unknown，`-i on` -400，无 .Spotlight-V100；docs/SPOTLIGHT_DISKARB_MDS_RESTORED_20261225.md、SPOTLIGHT_MDUTIL_MANUAL_STORE_DIR_20261225.md |
-| diskutil | **当前未修**（历史 round25/31 曾 rc0，现 boot 回退） | round71 smoke `diskutil list` rc1；Server not available 在成功 bootstrap_look_up 之后；docs/DISKUTIL_DISKMANAGEMENT_SESSION_20261225.md、DISKMANAGEMENT_BOOTSTRAP_LOOKUP_SUCCESS_20261225.md |
+| diskutil | **已修**（round74，原 label diskmanagementd） | `diskutil list` rc0 19 行、`diskutil info disk0` rc0；docs/DISKUTIL_FIXED_ORIGINAL_LABEL_20261225.md |
 | hdiutil | **未修** | round69：create rc1 Device not configured；diskimagesiod wrapper -9 已 rollback；docs/HDIUTIL_DISKIMAGESIOD_RETRY_20261225.md |
 | networksetup | 核心已修；detect 仍慢 | round71 `-listallhardwareports` 23 行；getinfo/list 早前通过；`-detectnewhardware` 超时；docs/NETWORKSETUP_PARTIAL_20261223.md、LIBCMACHOOK_CFSTR_FIX_20261223.md |
 | locale | 已修 | 默认 run_bash `LANG=LC_ALL=en_US.UTF-8`、`locale charmap`→UTF-8；docs/RUN_BASH_PATH_FIX_20261223.md |

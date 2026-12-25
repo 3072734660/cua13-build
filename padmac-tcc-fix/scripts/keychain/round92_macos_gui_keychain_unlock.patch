@@ -1,0 +1,28 @@
+--- a/var/jb/usr/macOS/bin/macos_gui.sh
++++ b/var/jb/usr/macOS/bin/macos_gui.sh
+@@ -79,6 +79,7 @@
+ 
+ GUI_LAUNCHD_DIR=/var/jb/usr/macOS/gui-launchd   # script-owned; NOT auto-scanned at boot
+ WATCHDOG_PLIST="$GUI_LAUNCHD_DIR/com.macwsguide.watchdog.plist"
++KEYCHAIN_UNLOCK_PLIST="$GUI_LAUNCHD_DIR/com.macwsguide.keychain-unlock.plist"
+ VSCODE_ASSET_DIR=/var/jb/usr/macOS/share/vscode
+ VNC_PLIST="$GUI_LAUNCHD_DIR/com.macwsguide.osxvnc.plist"
+ VNC_POINTER_PROXY_SOCKET="$ROOTFS/private/tmp/macws_vnc_pointer_proxy.sock"
+@@ -4911,6 +4912,17 @@
+     # was first blamed on securityd recurred without it; every stalled start
+     # happened while the iPad was locked / screen blank (workspace-power sleep).
+     launchctl load "$SECURITYD_PLIST" 2>/dev/null || log "WARN: securityd plist did not load"
++    # 2026-12-25: reopening the Ventura securityd relocks the login keychain.
++    # Launch a narrowly scoped unlock monitor after securityd.  It only
++    # unlocks this chroot's local login keychain and re-checks every 30 seconds
++    # while the GUI stack is up; cleanup_macos already unloads the whole GUI
++    # launch directory, so no orphan survives a normal stop.
++    if [ -f "$KEYCHAIN_UNLOCK_PLIST" ]; then
++        launchctl load "$KEYCHAIN_UNLOCK_PLIST" 2>/dev/null ||
++            log "WARN: keychain auto-unlock plist did not load"
++    else
++        log "WARN: keychain auto-unlock plist is missing"
++    fi
+     log "TIMING start-macos stage=windowserver seconds=$((SECONDS - macos_stage_started)) total=$((SECONDS - macos_started))"
+     macos_stage_started=$SECONDS
+ 

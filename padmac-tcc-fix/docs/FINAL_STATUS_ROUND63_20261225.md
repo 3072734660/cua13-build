@@ -1,5 +1,11 @@
 # 最终状态（round 63，2026-12-25）
 
+> **round88–98 更新：Keychain 已修好。** 根因修正为 login keychain 处于 locked/read-only
+> （`SecKeychainGetStatus`=0/状态0x2）；用已知本机测试密码解锁后 add/find/delete 均 rc0，
+> 并加 no-timeout 与常驻 30s 自动解锁 job；SIGKILL macOS securityd 后自动恢复已实测。
+> 以下“仍未解 1. Keychain”是 round63 时历史状态；详见
+> [KEYCHAIN_FIXED_UNLOCK_AUTOUNLOCK_20261225.md](KEYCHAIN_FIXED_UNLOCK_AUTOUNLOCK_20261225.md)。
+
 目标仍未全部完成（active）。本文件为最终验收摘要，详细修复/证据见 README 与各 docs；
 round53 的 REMAINING_GAPS 与 round56 checklist 中 diskutil 的记录已被 round74 修复取代。
 

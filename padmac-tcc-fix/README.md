@@ -9,6 +9,17 @@ Screen Recording grants actually work on that device. They are not part of the n
 
 ## Result (device-verified)
 
+- **Keychain fixed (2026-12-25, round 88–98).** The last blocker was not a missing Aqua session:
+  the native arm64e API test showed `AuthorizationCreate`=0 and `SecKeychainGetStatus`=0 with
+  status `0x2` (locked/read-only). Unlocking the existing local login keychain with its documented
+  local-only test password made `security add-generic-password` → **rc0**, `find -w` return the
+  value, and `delete` → rc0. Its auto-lock settings were changed to `no-timeout`, and a root-only
+  (`0600`) resident monitor (`com.macwsguide.keychain-unlock`, loaded by a small `macos_gui.sh`
+  patch after securityd) now re-unlocks every 30 seconds. Verified under manual lock and after
+  SIGKILLing only the macOS securityd (new PID appeared on demand, keychain still read/wrote,
+  SpringBoard PID 84802 unchanged, uptime 15 days). Data Protection Keychain
+  (`kSecUseDataProtectionKeychain`) still returns -25291 and is a separate legacy-API boundary.
+  See [docs/KEYCHAIN_FIXED_UNLOCK_AUTOUNLOCK_20261225.md](docs/KEYCHAIN_FIXED_UNLOCK_AUTOUNLOCK_20261225.md).
 - **System Settings white screen fixed.** The ExtensionKit panes now load (15 extensions alive,
   Appearance content rendered). Required both the chroot `/private/var/mobile` traverse permissions
   (711) and the `/private/var/mnt/rootfs/System -> /System` vnode alias.

@@ -1,5 +1,11 @@
 # 仍未解决的兼容缺口与根因（round 53 综合，2026-12-25）
 
+> **round88–98 更新：Keychain 已修好。** 解锁既有本地 login keychain（本机测试密码）后
+> add/find/delete 均 rc0；设置为 `no-timeout` 并加常驻自动解锁 job，安全锁定与 macOS
+> securityd SIGKILL 后均自动恢复。以下第 1 节是 round53 的“疑似无 Aqua session”历史记录，
+> 不是当前根因；详见
+> [KEYCHAIN_FIXED_UNLOCK_AUTOUNLOCK_20261225.md](KEYCHAIN_FIXED_UNLOCK_AUTOUNLOCK_20261225.md)。
+
 > **round74 更新：diskutil 已修好**（原 label `com.apple.diskmanagementd` 的 diskmanagementd
 > wrapper，`diskutil list` rc0 19 行、`diskutil info disk0` rc0；详见
 > `DISKUTIL_FIXED_ORIGINAL_LABEL_20261225.md`）。**hdiutil create 仍未修好**。以下第 3 节
