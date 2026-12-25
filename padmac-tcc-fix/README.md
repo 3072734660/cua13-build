@@ -159,6 +159,25 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   by PID) and two securityd crashes show main-thread SIGABRT through `_dispatch_once_callout`.
   A timeout on the outer `sudo run_bash` does not kill the chroot child. See
   [docs/KEYCHAIN_WRITE_HANG_20261223.md](docs/KEYCHAIN_WRITE_HANG_20261223.md).
+- **DSH stellaros follow-up: CMake installed and real builds work (2026-12-25).** The iPad
+  DSH session `session-9998a02c…` recorded `bash: cmake: command not found`. Installed the
+  Kitware CMake 3.31.6 universal2 wheel under `/opt/local/libexec/cmake-3.31.6`, symlinked
+  `cmake/ctest/cpack/ccmake` into `/usr/local/bin`, re-signed the three tools AMFI killed
+  (`ctest`, `cpack`, `ccmake`), and fixed the pre-existing broken compiler/archiver defaults
+  with `/usr/local/bin/cc`, `c++` (CLT clang + SDKROOT) and signed LLVM `ar`/`ranlib`.
+  A real `cmake -G Ninja` executable project and a static-library project both configure,
+  compile, link and run. See
+  [docs/CMAKE_3_31_INSTALL_20261225.md](docs/CMAKE_3_31_INSTALL_20261225.md).
+- **DSH llm follow-up: MLX loads and CPU compute works (2026-12-25).** The llm session
+  `session-e3ee4070…` ended with MLX 0.29.3 SIGBUS/code-signature failures. Missing
+  trustcache entries caused the `r--` (no-execute) `__TEXT` crash at
+  `_GLOBAL__sub_I_fft.cpp`; adding the two CDHashes fixed import, then a 13.4 macOS gate
+  patch let it reach Metal. The official wheel's Metal kernels still fail with
+  `Target OS is incompatible` on padmac 13.4. Installed and verified a CMake-built
+  **CPU-only MLX 0.29.3** (`MLX_BUILD_METAL=OFF`), made it the default `mlxlib` and
+  added a venv `.pth`: float32/float16 matmul, exp/sum/linalg.norm, `mlx.nn.Linear`
+  and `nn.value_and_grad` all pass. See
+  [docs/MLX_LOAD_CPU_ONLY_20261225.md](docs/MLX_LOAD_CPU_ONLY_20261225.md).
 
 ## What was needed for TCC
 
@@ -223,6 +242,8 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/SYSTEM_EVENTS_PROCESS_QUERIES_20261223.md](docs/SYSTEM_EVENTS_PROCESS_QUERIES_20261223.md) | round-32 System Events connects; process collection queries still -600 |
 | [docs/SYSTEM_EVENTS_PROCESS_INTERNALS_20261223.md](docs/SYSTEM_EVENTS_PROCESS_INTERNALS_20261223.md) | round-33 System Events process imports and launchd session probe |
 | [docs/KEYCHAIN_WRITE_HANG_20261223.md](docs/KEYCHAIN_WRITE_HANG_20261223.md) | Keychain write hang, orphan cleanup and securityd SIGABRT crashes |
+| [docs/CMAKE_3_31_INSTALL_20261225.md](docs/CMAKE_3_31_INSTALL_20261225.md) | DSH stellaros CMake 3.31.6 + cc/c++/ar/ranlib repair and real builds |
+| [docs/MLX_LOAD_CPU_ONLY_20261225.md](docs/MLX_LOAD_CPU_ONLY_20261225.md) | DSH llm MLX trustcache fix + CMake CPU-only 0.29.3 running compute |
 
 ## Caveats
 

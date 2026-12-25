@@ -1,0 +1,137 @@
+{"app_name":"Python","timestamp":"2026-12-25 00:29:48.00 +0800","app_version":"","slice_uuid":"fe2e8d02-bada-3599-b514-25eb287bcdc5","build_version":"","platform":1,"share_with_app_devs":0,"is_first_party":1,"bug_type":"309","os_version":"iPhone OS 16.3.1 (20D67)","roots_installed":0,"incident_id":"FDE737E3-314E-4D30-A920-364E302760B5","name":"Python"}
+{
+  "uptime" : 720000,
+  "procRole" : "Unspecified",
+  "version" : 2,
+  "userID" : 0,
+  "deployVersion" : 210,
+  "modelCode" : "iPad13,5",
+  "coalitionID" : 31238,
+  "osVersion" : {
+    "isEmbedded" : true,
+    "train" : "iPhone OS 16.3.1",
+    "releaseType" : "User",
+    "build" : "20D67"
+  },
+  "captureTime" : "2026-12-25 00:29:45.5978 +0800",
+  "incident" : "FDE737E3-314E-4D30-A920-364E302760B5",
+  "pid" : 56637,
+  "cpuType" : "ARM-64",
+  "roots_installed" : 0,
+  "bug_type" : "309",
+  "procLaunch" : "2026-12-25 00:29:44.4971 +0800",
+  "procStartAbsTime" : 17417620654383,
+  "procExitAbsTime" : 17417647060611,
+  "procName" : "Python",
+  "procPath" : "\/private\/tmp\/macpad-python.KQV8LeXw\/expanded\/Python_Framework.pkg\/Payload\/Versions\/3.13\/Resources\/Python.app\/Contents\/MacOS\/Python",
+  "parentProc" : "bash",
+  "parentPid" : 56635,
+  "coalitionName" : "com.macpad.dsh-web",
+  "crashReporterKey" : "6a555109887ebf228b3712952c688938eee973a6",
+  "wasUnlockedSinceBoot" : 1,
+  "isLocked" : 0,
+  "vmRegionInfo" : "0x10e9524c4 is in 0x10e234000-0x10ef84000;  bytes after start: 7464132  bytes before end: 6495035\n      REGION TYPE                 START - END      [ VSIZE] PRT\/MAX SHRMOD  REGION DETAIL\n      Dispatch continuations   109000000-10d000000 [ 64.0M] rw-\/rwx SM=PRV  \n      GAP OF 0x1234000 BYTES\n--->  __TEXT                   10e234000-10ef84000 [ 13.3M] r--\/rw- SM=COW  ...\/libmlx.dylib\n      __DATA_CONST             10ef84000-10efb0000 [  176K] r--\/rw- SM=COW  ...\/libmlx.dylib",
+  "exception" : {"codes":"0x0000000000000002, 0x000000010e9524c4","rawCodes":[2,4539622596],"type":"EXC_BAD_ACCESS","signal":"SIGBUS","subtype":"KERN_PROTECTION_FAILURE at 0x000000010e9524c4"},
+  "vmregioninfo" : "0x10e9524c4 is in 0x10e234000-0x10ef84000;  bytes after start: 7464132  bytes before end: 6495035\n      REGION TYPE                 START - END      [ VSIZE] PRT\/MAX SHRMOD  REGION DETAIL\n      Dispatch continuations   109000000-10d000000 [ 64.0M] rw-\/rwx SM=PRV  \n      GAP OF 0x1234000 BYTES\n--->  __TEXT                   10e234000-10ef84000 [ 13.3M] r--\/rw- SM=COW  ...\/libmlx.dylib\n      __DATA_CONST             10ef84000-10efb0000 [  176K] r--\/rw- SM=COW  ...\/libmlx.dylib",
+  "faultingThread" : 0,
+  "threads" : [{"triggered":true,"id":11774555,"threadState":{"x":[{"value":0},{"value":0},{"value":4698438320},{"value":4698438312},{"value":0},{"value":111},{"value":0},{"value":2240},{"value":8740563902262468441},{"value":8740563899467710809},{"value":4957828608},{"value":0},{"value":128},{"value":1},{"value":30968},{"value":39},{"value":328},{"value":8108035936},{"value":0},{"value":10},{"value":8029249024,"symbolLocation":0,"symbol":"_main_thread"},{"value":259},{"value":8029249248,"symbolLocation":224,"symbol":"_main_thread"},{"value":0},{"value":0},{"value":4532158808},{"value":6096409024},{"value":4532159208},{"value":6096413312}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6502530088},"cpsr":{"value":1073745920},"fp":{"value":4698438368},"sp":{"value":4698438336},"esr":{"value":1442840704,"description":" Address size fault"},"pc":{"value":6502303524,"matchesCrashFrame":1},"far":{"value":6501311564}},"queue":"com.apple.main-thread","frames":[{"imageOffset":38692,"symbol":"__pthread_kill","symbolLocation":8,"imageIndex":0},{"imageOffset":27688,"symbol":"pthread_kill","symbolLocation":288,"imageIndex":1},{"imageOffset":259180,"imageIndex":2},{"imageOffset":3217204,"symbol":"faulthandler_fatal_error","symbolLocation":400,"imageIndex":3},{"imageOffset":14884,"symbol":"_sigtramp","symbolLocation":56,"imageIndex":4},{"imageOffset":139744,"symbol":"invocation function for block in dyld4::Loader::findAndRunAllInitializers(dyld4::RuntimeState&) const::$_0::operator()() const","symbolLocation":168,"imageIndex":5},{"imageOffset":409236,"symbol":"invocation function for block in dyld3::MachOAnalyzer::forEachInitializer(Diagnostics&, dyld3::MachOAnalyzer::VMAddrConverter const&, void (unsigned int) block_pointer, void const*) const","symbolLocation":340,"imageIndex":5},{"imageOffset":356772,"symbol":"invocation function for block in dyld3::MachOFile::forEachSection(void (dyld3::MachOFile::SectionInfo const&, bool, bool&) block_pointer) const","symbolLocation":528,"imageIndex":5},{"imageOffset":8920,"symbol":"dyld3::MachOFile::forEachLoadCommand(Diagnostics&, void (load_command const*, bool&) block_pointer) const","symbolLocation":296,"imageIndex":5},{"imageOffset":352716,"symbol":"dyld3::MachOFile::forEachSection(void (dyld3::MachOFile::SectionInfo const&, bool, bool&) block_pointer) const","symbolLocation":192,"imageIndex":5},{"imageOffset":407896,"symbol":"dyld3::MachOAnalyzer::forEachInitializer(Diagnostics&, dyld3::MachOAnalyzer::VMAddrConverter const&, void (unsigned int) block_pointer, void const*) const","symbolLocation":516,"imageIndex":5},{"imageOffset":125028,"symbol":"dyld4::Loader::findAndRunAllInitializers(dyld4::RuntimeState&) const","symbolLocation":448,"imageIndex":5},{"imageOffset":125976,"symbol":"dyld4::Loader::runInitializersBottomUp(dyld4::RuntimeState&, dyld3::Array<dyld4::Loader const*>&) const","symbolLocation":220,"imageIndex":5},{"imageOffset":125940,"symbol":"dyld4::Loader::runInitializersBottomUp(dyld4::RuntimeState&, dyld3::Array<dyld4::Loader const*>&) const","symbolLocation":184,"imageIndex":5},{"imageOffset":139884,"symbol":"dyld4::Loader::runInitializersBottomUpPlusUpwardLinks(dyld4::RuntimeState&) const::$_1::operator()() const","symbolLocation":112,"imageIndex":5},{"imageOffset":126360,"symbol":"dyld4::Loader::runInitializersBottomUpPlusUpwardLinks(dyld4::RuntimeState&) const","symbolLocation":304,"imageIndex":5},{"imageOffset":249176,"symbol":"dyld4::APIs::dlopen_from(char const*, int, void*)","symbolLocation":1440,"imageIndex":5},{"imageOffset":2816024,"symbol":"_imp_create_dynamic","symbolLocation":888,"imageIndex":3},{"imageOffset":1111596,"symbol":"cfunction_vectorcall_FASTCALL","symbolLocation":96,"imageIndex":3},{"imageOffset":2340316,"symbol":"_PyEval_EvalFrameDefault","symbolLocation":61312,"imageIndex":3},{"imageOffset":573136,"symbol":"_PyObject_VectorcallTstate.824","symbolLocation":72,"imageIndex":3},{"imageOffset":582408,"symbol":"object_vacall","symbolLocation":244,"imageIndex":3},{"imageOffset":582044,"symbol":"PyObject_CallMethodObjArgs","symbolLocation":108,"imageIndex":3},{"imageOffset":2803524,"symbol":"PyImport_ImportModuleLevelObject","symbolLocation":5244,"imageIndex":3},{"imageOffset":2402580,"symbol":"_PyEval_EvalFrameDefault","symbolLocation":123576,"imageIndex":3},{"imageOffset":2268292,"symbol":"PyEval_EvalCode","symbolLocation":132,"imageIndex":3},{"imageOffset":3027608,"symbol":"run_eval_code_obj","symbolLocation":100,"imageIndex":3},{"imageOffset":3025896,"symbol":"run_mod","symbolLocation":168,"imageIndex":3},{"imageOffset":3035712,"symbol":"_PyRun_SimpleStringFlagsWithName","symbolLocation":252,"imageIndex":3},{"imageOffset":3197632,"symbol":"Py_RunMain","symbolLocation":828,"imageIndex":3},{"imageOffset":3203916,"symbol":"pymain_main","symbolLocation":436,"imageIndex":3},{"imageOffset":3204264,"symbol":"Py_BytesMain","symbolLocation":40,"imageIndex":3},{"imageOffset":24360,"symbol":"start","symbolLocation":2236,"imageIndex":5}]},{"id":11774559,"frames":[{"imageOffset":7564,"symbol":"start_wqthread","symbolLocation":0,"imageIndex":1}]}],
+  "usedImages" : [
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6502264832,
+    "size" : 237544,
+    "uuid" : "42f503e2-9273-360a-a086-c1b19bbd3962",
+    "path" : "\/usr\/lib\/system\/libsystem_kernel.dylib",
+    "name" : "libsystem_kernel.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6502502400,
+    "size" : 53248,
+    "uuid" : "46d35233-a051-3f4f-bba4-ba56dddc4d1a",
+    "path" : "\/usr\/lib\/system\/libsystem_pthread.dylib",
+    "name" : "libsystem_pthread.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6501052416,
+    "size" : 520184,
+    "uuid" : "95a70e20-1df3-3ddf-900c-315ed0b2c067",
+    "path" : "\/usr\/lib\/system\/libsystem_c.dylib",
+    "name" : "libsystem_c.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4432904192,
+    "size" : 4800512,
+    "uuid" : "2b44170e-1764-3fdb-9b8e-cf3df210c71b",
+    "path" : "\/private\/tmp\/macpad-python.KQV8LeXw\/expanded\/Python_Framework.pkg\/Payload\/Versions\/3.13\/Python",
+    "name" : "Python"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6502707200,
+    "size" : 28668,
+    "uuid" : "f80c6971-c080-31f5-ab6e-be01311154af",
+    "path" : "\/usr\/lib\/system\/libsystem_platform.dylib",
+    "name" : "libsystem_platform.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6499000320,
+    "size" : 582996,
+    "uuid" : "bd993f39-c902-37d6-8bd8-6d827c7f121e",
+    "path" : "\/usr\/lib\/dyld",
+    "name" : "dyld"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4532158464,
+    "size" : 13959168,
+    "uuid" : "f85b4a1e-5fd8-33a5-9c06-1edca0536075",
+    "path" : "\/private\/var\/root\/Desktop\/llm-tools\/mlxlib\/mlx\/lib\/libmlx.dylib",
+    "name" : "libmlx.dylib"
+  }
+],
+  "vmSummary" : "ReadOnly portion of Libraries: Total=810.9M resident=0K(0%) swapped_out_or_unallocated=810.9M(100%)\nWritable regions: Total=546.1M written=0K(0%) resident=0K(0%) swapped_out=0K(0%) unallocated=546.1M(100%)\n\n                                VIRTUAL   REGION \nREGION TYPE                        SIZE    COUNT (non-coalesced) \n===========                     =======  ======= \nDispatch continuations            64.0M        1 \nKernel Alloc Once                   32K        1 \nMALLOC                           420.1M       17 \nMALLOC guard page                   96K        6 \nMach message                       512K       32 \nSTACK GUARD                         16K        1 \nStack                             16.5M        2 \nStack Guard                         16K        1 \nVM_ALLOCATE                       2320K       19 \n__AUTH                             3480        2 \n__AUTH_CONST                         9K        5 \n__DATA                            43.3M       13 \n__DATA_CONST                       442K       11 \n__DATA_DIRTY                        35K        7 \n__LINKEDIT                       803.5M        5 \n__OBJC_RO                         66.3M        1 \n__OBJC_RW                         2011K        1 \n__TEXT                            7544K       18 \ndyld private memory                272K        2 \nmapped file                       19.7M        8 \nshared memory                       32K        2 \n===========                     =======  ======= \nTOTAL                              1.4G      155 \n",
+  "legacyInfo" : {
+  "threadTriggered" : {
+    "queue" : "com.apple.main-thread"
+  }
+},
+  "trialInfo" : {
+  "rollouts" : [
+    {
+      "rolloutId" : "616061f15c43822edc9b3b70",
+      "factorPackIds" : {
+
+      },
+      "deploymentId" : 250000035
+    },
+    {
+      "rolloutId" : "610d52e1fc54bc3389840408",
+      "factorPackIds" : {
+        "SIRI_UNDERSTANDING_ATTENTION_ASSETS" : "63dc7341da7f61285b063e1b",
+        "SIRI_UNDERSTANDING_ASR_ASSISTANT" : "6489075a6da52c5116eebf07",
+        "SIRI_UNDERSTANDING_NL" : "6373e6f80509d9519e750bef",
+        "SIRI_EXPERIENCE_CAM" : "636bbe27bce21e387fd20633",
+        "SIRI_UNDERSTANDING_MORPHUN" : "62ec7220c682040ba94e6a20"
+      },
+      "deploymentId" : 250000718
+    }
+  ],
+  "experiments" : [
+
+  ]
+},
+  "reportNotes" : [
+  "dyld_process_snapshot_create_for_process failed with 5"
+]
+}

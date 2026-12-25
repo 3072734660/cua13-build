@@ -1,0 +1,38 @@
+[0/1] Re-running CMake...
+-- Building MLX for iPad13,5 processor on Darwin
+-- Accelerate found /System/Library/Frameworks/Accelerate.framework
+-- Downloading json
+-- Using the multi-header code from /private/var/root/Desktop/llm-tools/mlx-deps/json/include/
+-- Version: 10.2.1
+-- Build type: Release
+-- Building Python bindings.
+-- Configuring done (1.3s)
+-- Generating done (0.2s)
+-- Build files have been written to: /private/var/root/Desktop/llm-tools/mlx-src-0.29.3/build/temp.macosx-10.13-universal2-cpython-313/mlx.core
+[1/25] Building CXX object python/src/CMakeFiles/core.dir/mlx.cpp.o
+[2/25] Building CXX object python/src/CMakeFiles/core.dir/device.cpp.o
+[3/25] Building CXX object python/src/CMakeFiles/core.dir/distributed.cpp.o
+[4/25] Building CXX object python/src/CMakeFiles/core.dir/export.cpp.o
+[5/25] Building CXX object python/src/CMakeFiles/core.dir/fft.cpp.o
+[6/25] Building CXX object python/src/CMakeFiles/core.dir/fast.cpp.o
+[7/25] Building CXX object python/src/CMakeFiles/core.dir/array.cpp.o
+[8/25] Building CXX object python/src/CMakeFiles/core.dir/convert.cpp.o
+[9/25] Building CXX object python/src/CMakeFiles/core.dir/metal.cpp.o
+[10/25] Building CXX object python/src/CMakeFiles/core.dir/cuda.cpp.o
+[11/25] Building CXX object python/src/CMakeFiles/core.dir/indexing.cpp.o
+[12/25] Building CXX object python/src/CMakeFiles/core.dir/load.cpp.o
+[13/25] Building CXX object python/src/CMakeFiles/core.dir/memory.cpp.o
+[14/25] Building CXX object python/src/CMakeFiles/core.dir/mlx_func.cpp.o
+[15/25] Building CXX object python/src/CMakeFiles/core.dir/stream.cpp.o
+[16/25] Building CXX object python/src/CMakeFiles/core.dir/linalg.cpp.o
+[17/25] Building CXX object python/src/CMakeFiles/core.dir/random.cpp.o
+[18/25] Building CXX object python/src/CMakeFiles/core.dir/constants.cpp.o
+[19/25] Building CXX object python/src/CMakeFiles/core.dir/utils.cpp.o
+[20/25] Building CXX object python/src/CMakeFiles/core.dir/trees.cpp.o
+[21/25] Building CXX object python/src/CMakeFiles/core.dir/transforms.cpp.o
+[22/25] Building CXX object python/src/CMakeFiles/core.dir/ops.cpp.o
+[23/25] Linking CXX shared module /private/var/root/Desktop/llm-tools/mlx-src-0.29.3/build/lib.macosx-10.13-universal2-cpython-313/mlx/core.cpython-313-darwin.so
+[23/25] Install the project...
+-- Install configuration: "Release"
+xcrun: error: unable to load libxcrun (dlopen(/Library/Developer/CommandLineTools/usr/lib/libxcrun.dylib, 0x0005): tried: '/Library/Developer/CommandLineTools/usr/lib/libxcrun.dylib' (fat file, but missing compatible architecture (have 'x86_64,arm64,arm64e', need '')), '/System/Volumes/Preboot/Cryptexes/OS/Library/Developer/CommandLineTools/usr/lib/libxcrun.dylib' (no such file), '/Library/Developer/CommandLineTools/usr/lib/libxcrun.dylib' (fat file, but missing compatible architecture (have 'x86_64,arm64,arm64e', need ''))).
+BUILD_INSTALL_RC=0

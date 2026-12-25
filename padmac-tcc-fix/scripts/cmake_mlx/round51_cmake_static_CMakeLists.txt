@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.25)
+project(round51_static LANGUAGES C)
+add_library(stlib STATIC lib.c)
+add_executable(smoke main.c)
+target_link_libraries(smoke PRIVATE stlib)

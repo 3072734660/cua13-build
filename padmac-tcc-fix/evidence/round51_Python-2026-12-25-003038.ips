@@ -1,0 +1,198 @@
+{"app_name":"Python","timestamp":"2026-12-25 00:30:38.00 +0800","app_version":"","slice_uuid":"fe2e8d02-bada-3599-b514-25eb287bcdc5","build_version":"","platform":1,"share_with_app_devs":0,"is_first_party":1,"bug_type":"309","os_version":"iPhone OS 16.3.1 (20D67)","roots_installed":0,"incident_id":"26598EE8-75A9-4AB8-BC52-7D69BF48B51C","name":"Python"}
+{
+  "uptime" : 720000,
+  "procRole" : "Unspecified",
+  "version" : 2,
+  "userID" : 0,
+  "deployVersion" : 210,
+  "modelCode" : "iPad13,5",
+  "coalitionID" : 31238,
+  "osVersion" : {
+    "isEmbedded" : true,
+    "train" : "iPhone OS 16.3.1",
+    "releaseType" : "User",
+    "build" : "20D67"
+  },
+  "captureTime" : "2026-12-25 00:30:35.2223 +0800",
+  "incident" : "26598EE8-75A9-4AB8-BC52-7D69BF48B51C",
+  "pid" : 56928,
+  "cpuType" : "ARM-64",
+  "roots_installed" : 0,
+  "bug_type" : "309",
+  "procLaunch" : "2026-12-25 00:30:25.0693 +0800",
+  "procStartAbsTime" : 17418594374401,
+  "procExitAbsTime" : 17418838022980,
+  "procName" : "Python",
+  "procPath" : "\/private\/tmp\/macpad-python.KQV8LeXw\/expanded\/Python_Framework.pkg\/Payload\/Versions\/3.13\/Resources\/Python.app\/Contents\/MacOS\/Python",
+  "parentProc" : "bash",
+  "parentPid" : 56926,
+  "coalitionName" : "com.macpad.dsh-web",
+  "crashReporterKey" : "6a555109887ebf228b3712952c688938eee973a6",
+  "wasUnlockedSinceBoot" : 1,
+  "isLocked" : 0,
+  "exception" : {"codes":"0x0000000000000000, 0x0000000000000000","rawCodes":[0,0],"type":"EXC_CRASH","signal":"SIGABRT"},
+  "faultingThread" : 0,
+  "threads" : [{"triggered":true,"id":11775357,"threadState":{"x":[{"value":0},{"value":0},{"value":0},{"value":0},{"value":115},{"value":46},{"value":0},{"value":3},{"value":15036129420014044964},{"value":15036129421178722596},{"value":14757395258967641293},{"value":10},{"value":0},{"value":53},{"value":72057602067285425,"symbolLocation":72057594037927937,"symbol":"OBJC_CLASS_$___NSCFString"},{"value":8029357488,"symbolLocation":0,"symbol":"OBJC_CLASS_$___NSCFString"},{"value":328},{"value":8108035936},{"value":0},{"value":6},{"value":8029249024,"symbolLocation":0,"symbol":"_main_thread"},{"value":259},{"value":8029249248,"symbolLocation":224,"symbol":"_main_thread"},{"value":18446744073709551615},{"value":7985930240},{"value":7987888128},{"value":6659568297},{"value":0},{"value":6110913984}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6502530088},"cpsr":{"value":1073745920},"fp":{"value":6129089056},"sp":{"value":6129089024},"esr":{"value":1442840704,"description":" Address size fault"},"pc":{"value":6502303524,"matchesCrashFrame":1},"far":{"value":5421531136}},"queue":"metal gpu stream","frames":[{"imageOffset":38692,"symbol":"__pthread_kill","symbolLocation":8,"imageIndex":0},{"imageOffset":27688,"symbol":"pthread_kill","symbolLocation":288,"imageIndex":1},{"imageOffset":486120,"imageIndex":2},{"imageOffset":482884,"imageIndex":2},{"imageOffset":1320868,"imageIndex":3},{"imageOffset":1176392,"imageIndex":3},{"imageOffset":367656,"imageIndex":4},{"imageOffset":372904,"imageIndex":4},{"imageOffset":56152,"imageIndex":5},{"imageOffset":39020,"imageIndex":5},{"imageOffset":251396,"imageIndex":5},{"imageOffset":257032,"imageIndex":5},{"imageOffset":1747804,"imageIndex":6},{"imageOffset":113324,"imageIndex":6},{"imageOffset":1489308,"imageIndex":6},{"imageOffset":1473960,"imageIndex":6},{"imageOffset":1623960,"imageIndex":6},{"imageOffset":1623592,"imageIndex":6},{"imageOffset":1468388,"imageIndex":6},{"imageOffset":2217644,"imageIndex":6},{"imageOffset":2214700,"imageIndex":6},{"imageOffset":878416,"imageIndex":6},{"imageOffset":875584,"imageIndex":6},{"imageOffset":81820884,"symbol":"invocation function for block in at::mps::MPSStream::executeMPSGraph(MPSGraph*, NSDictionary*, NSDictionary*, at::mps::SyncType)","symbolLocation":128,"imageIndex":7},{"imageOffset":17408,"symbol":"_dispatch_client_callout","symbolLocation":20,"imageIndex":8},{"imageOffset":80252,"symbol":"_dispatch_lane_barrier_sync_invoke_and_complete","symbolLocation":56,"imageIndex":8},{"imageOffset":81820732,"symbol":"at::mps::MPSStream::executeMPSGraph(MPSGraph*, NSDictionary*, NSDictionary*, at::mps::SyncType)","symbolLocation":160,"imageIndex":7},{"imageOffset":82440036,"symbol":"at::native::structured_mm_out_mps::impl(at::Tensor const&, at::Tensor const&, at::Tensor const&)","symbolLocation":2028,"imageIndex":7},{"imageOffset":31689128,"symbol":"at::(anonymous namespace)::wrapper_MPS_mm(at::Tensor const&, at::Tensor const&)","symbolLocation":104,"imageIndex":7},{"imageOffset":57211036,"symbol":"c10::impl::wrap_kernel_functor_unboxed_<c10::impl::detail::WrapFunctionIntoFunctor_<c10::CompileTimeFunctionPointer<at::Tensor (c10::DispatchKeySet, at::Tensor const&, at::Tensor const&), &(torch::autograd::VariableType::(anonymous namespace)::mm(c10::DispatchKeySet, at::Tensor const&, at::Tensor const&))>, at::Tensor, c10::guts::typelist::typelist<c10::DispatchKeySet, at::Tensor const&, at::Tensor const&> >, at::Tensor (c10::DispatchKeySet, at::Tensor const&, at::Tensor const&)>::call(c10::OperatorKernel*, c10::DispatchKeySet, at::Tensor const&, at::Tensor const&)","symbolLocation":2288,"imageIndex":7},{"imageOffset":17923432,"symbol":"at::_ops::mm::call(at::Tensor const&, at::Tensor const&)","symbolLocation":304,"imageIndex":7},{"imageOffset":5600944,"symbol":"at::native::_matmul_impl(at::Tensor&, at::Tensor const&, at::Tensor const&)","symbolLocation":368,"imageIndex":7},{"imageOffset":5600344,"symbol":"at::native::matmul(at::Tensor const&, at::Tensor const&)","symbolLocation":76,"imageIndex":7},{"imageOffset":19151196,"symbol":"at::_ops::matmul::call(at::Tensor const&, at::Tensor const&)","symbolLocation":304,"imageIndex":7},{"imageOffset":1626196,"symbol":"torch::autograd::THPVariable_matmul(_object*, _object*, _object*)","symbolLocation":396,"imageIndex":9},{"imageOffset":1158652,"symbol":"_object* torch::autograd::TypeError_to_NotImplemented_<&(torch::autograd::THPVariable_matmul(_object*, _object*, _object*))>(_object*, _object*, _object*)","symbolLocation":12,"imageIndex":9},{"imageOffset":643780,"symbol":"method_vectorcall_VARARGS_KEYWORDS","symbolLocation":144,"imageIndex":10},{"imageOffset":1436964,"symbol":"vectorcall_maybe","symbolLocation":116,"imageIndex":10},{"imageOffset":1427176,"symbol":"slot_nb_matrix_multiply","symbolLocation":160,"imageIndex":10},{"imageOffset":405820,"symbol":"binary_op","symbolLocation":104,"imageIndex":10},{"imageOffset":2288848,"symbol":"_PyEval_EvalFrameDefault","symbolLocation":9844,"imageIndex":10},{"imageOffset":2268292,"symbol":"PyEval_EvalCode","symbolLocation":132,"imageIndex":10},{"imageOffset":3027608,"symbol":"run_eval_code_obj","symbolLocation":100,"imageIndex":10},{"imageOffset":3025896,"symbol":"run_mod","symbolLocation":168,"imageIndex":10},{"imageOffset":3035712,"symbol":"_PyRun_SimpleStringFlagsWithName","symbolLocation":252,"imageIndex":10},{"imageOffset":3197632,"symbol":"Py_RunMain","symbolLocation":828,"imageIndex":10},{"imageOffset":3203916,"symbol":"pymain_main","symbolLocation":436,"imageIndex":10},{"imageOffset":3204264,"symbol":"Py_BytesMain","symbolLocation":40,"imageIndex":10},{"imageOffset":24360,"symbol":"start","symbolLocation":2236,"imageIndex":11}]},{"id":11775366,"queue":"com.apple.MPS.MPSLibrary.preheat","frames":[{"imageOffset":11472,"symbol":"__ulock_wait","symbolLocation":8,"imageIndex":0},{"imageOffset":5900,"symbol":"_os_unfair_lock_lock_slow","symbolLocation":208,"imageIndex":12},{"imageOffset":366204,"imageIndex":4},{"imageOffset":10356,"symbol":"_dispatch_call_block_and_release","symbolLocation":32,"imageIndex":8},{"imageOffset":17408,"symbol":"_dispatch_client_callout","symbolLocation":20,"imageIndex":8},{"imageOffset":47752,"symbol":"_dispatch_lane_serial_drain","symbolLocation":668,"imageIndex":8},{"imageOffset":50680,"symbol":"_dispatch_lane_invoke","symbolLocation":384,"imageIndex":8},{"imageOffset":94788,"symbol":"_dispatch_workloop_worker_thread","symbolLocation":648,"imageIndex":8},{"imageOffset":12404,"symbol":"_pthread_wqthread","symbolLocation":288,"imageIndex":1},{"imageOffset":7572,"symbol":"start_wqthread","symbolLocation":8,"imageIndex":1}]},{"id":11775369,"frames":[{"imageOffset":18192,"symbol":"__psynch_cvwait","symbolLocation":8,"imageIndex":0},{"imageOffset":30068,"symbol":"_pthread_cond_wait","symbolLocation":1232,"imageIndex":1},{"imageOffset":1637188,"symbol":"blas_thread_server","symbolLocation":256,"imageIndex":13},{"imageOffset":28584,"symbol":"_pthread_start","symbolLocation":148,"imageIndex":1},{"imageOffset":7584,"symbol":"thread_start","symbolLocation":8,"imageIndex":1}]},{"id":11775370,"frames":[{"imageOffset":18192,"symbol":"__psynch_cvwait","symbolLocation":8,"imageIndex":0},{"imageOffset":30068,"symbol":"_pthread_cond_wait","symbolLocation":1232,"imageIndex":1},{"imageOffset":1637188,"symbol":"blas_thread_server","symbolLocation":256,"imageIndex":13},{"imageOffset":28584,"symbol":"_pthread_start","symbolLocation":148,"imageIndex":1},{"imageOffset":7584,"symbol":"thread_start","symbolLocation":8,"imageIndex":1}]},{"id":11775371,"frames":[{"imageOffset":18192,"symbol":"__psynch_cvwait","symbolLocation":8,"imageIndex":0},{"imageOffset":30068,"symbol":"_pthread_cond_wait","symbolLocation":1232,"imageIndex":1},{"imageOffset":1637188,"symbol":"blas_thread_server","symbolLocation":256,"imageIndex":13},{"imageOffset":28584,"symbol":"_pthread_start","symbolLocation":148,"imageIndex":1},{"imageOffset":7584,"symbol":"thread_start","symbolLocation":8,"imageIndex":1}]},{"id":11775372,"frames":[{"imageOffset":18192,"symbol":"__psynch_cvwait","symbolLocation":8,"imageIndex":0},{"imageOffset":30068,"symbol":"_pthread_cond_wait","symbolLocation":1232,"imageIndex":1},{"imageOffset":1637188,"symbol":"blas_thread_server","symbolLocation":256,"imageIndex":13},{"imageOffset":28584,"symbol":"_pthread_start","symbolLocation":148,"imageIndex":1},{"imageOffset":7584,"symbol":"thread_start","symbolLocation":8,"imageIndex":1}]},{"id":11775373,"frames":[{"imageOffset":18192,"symbol":"__psynch_cvwait","symbolLocation":8,"imageIndex":0},{"imageOffset":30068,"symbol":"_pthread_cond_wait","symbolLocation":1232,"imageIndex":1},{"imageOffset":1637188,"symbol":"blas_thread_server","symbolLocation":256,"imageIndex":13},{"imageOffset":28584,"symbol":"_pthread_start","symbolLocation":148,"imageIndex":1},{"imageOffset":7584,"symbol":"thread_start","symbolLocation":8,"imageIndex":1}]},{"id":11775374,"frames":[{"imageOffset":18192,"symbol":"__psynch_cvwait","symbolLocation":8,"imageIndex":0},{"imageOffset":30068,"symbol":"_pthread_cond_wait","symbolLocation":1232,"imageIndex":1},{"imageOffset":1637188,"symbol":"blas_thread_server","symbolLocation":256,"imageIndex":13},{"imageOffset":28584,"symbol":"_pthread_start","symbolLocation":148,"imageIndex":1},{"imageOffset":7584,"symbol":"thread_start","symbolLocation":8,"imageIndex":1}]},{"id":11775375,"frames":[{"imageOffset":18192,"symbol":"__psynch_cvwait","symbolLocation":8,"imageIndex":0},{"imageOffset":30068,"symbol":"_pthread_cond_wait","symbolLocation":1232,"imageIndex":1},{"imageOffset":1637188,"symbol":"blas_thread_server","symbolLocation":256,"imageIndex":13},{"imageOffset":28584,"symbol":"_pthread_start","symbolLocation":148,"imageIndex":1},{"imageOffset":7584,"symbol":"thread_start","symbolLocation":8,"imageIndex":1}]},{"id":11775469,"frames":[{"imageOffset":7564,"symbol":"start_wqthread","symbolLocation":0,"imageIndex":1}]},{"id":11775498,"frames":[{"imageOffset":7564,"symbol":"start_wqthread","symbolLocation":0,"imageIndex":1}]}],
+  "usedImages" : [
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6502264832,
+    "size" : 237544,
+    "uuid" : "42f503e2-9273-360a-a086-c1b19bbd3962",
+    "path" : "\/usr\/lib\/system\/libsystem_kernel.dylib",
+    "name" : "libsystem_kernel.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6502502400,
+    "size" : 53248,
+    "uuid" : "46d35233-a051-3f4f-bba4-ba56dddc4d1a",
+    "path" : "\/usr\/lib\/system\/libsystem_pthread.dylib",
+    "name" : "libsystem_pthread.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6501052416,
+    "size" : 520184,
+    "uuid" : "95a70e20-1df3-3ddf-900c-315ed0b2c067",
+    "path" : "\/usr\/lib\/system\/libsystem_c.dylib",
+    "name" : "libsystem_c.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6658015232,
+    "size" : 2002944,
+    "uuid" : "2bab169c-42da-36e3-955a-f30b709ec2ad",
+    "path" : "\/System\/Library\/Frameworks\/Metal.framework\/Versions\/A\/Metal",
+    "name" : "Metal"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6673326080,
+    "size" : 507904,
+    "uuid" : "315e13c7-26d8-3553-b717-53ac0d0551ba",
+    "path" : "\/System\/Library\/Frameworks\/MetalPerformanceShaders.framework\/Versions\/A\/Frameworks\/MPSCore.framework\/Versions\/A\/MPSCore",
+    "name" : "MPSCore"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6691155968,
+    "size" : 847872,
+    "uuid" : "2daa4967-9285-3e4c-84b9-655e0d74d77c",
+    "path" : "\/System\/Library\/Frameworks\/MetalPerformanceShaders.framework\/Versions\/A\/Frameworks\/MPSNDArray.framework\/Versions\/A\/MPSNDArray",
+    "name" : "MPSNDArray"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 8257703936,
+    "size" : 13103104,
+    "uuid" : "5658e520-d755-3507-af08-7f141210c533",
+    "path" : "\/System\/Library\/Frameworks\/MetalPerformanceShadersGraph.framework\/Versions\/A\/MetalPerformanceShadersGraph",
+    "name" : "MetalPerformanceShadersGraph"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 5421613056,
+    "size" : 112951296,
+    "uuid" : "b35a4822-6995-3eab-b468-29865fa51f48",
+    "path" : "\/private\/var\/root\/Desktop\/llm-tools\/venv\/lib\/python3.13\/site-packages\/torch\/lib\/libtorch_cpu.dylib",
+    "name" : "libtorch_cpu.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6500745216,
+    "size" : 294912,
+    "uuid" : "c2fd3094-b465-39a4-b774-16583ff53c4b",
+    "path" : "\/usr\/lib\/system\/libdispatch.dylib",
+    "name" : "libdispatch.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4505845760,
+    "size" : 15630336,
+    "uuid" : "5a57f560-9327-31f6-83c1-a26553c563dc",
+    "path" : "\/private\/var\/root\/Desktop\/llm-tools\/venv\/lib\/python3.13\/site-packages\/torch\/lib\/libtorch_python.dylib",
+    "name" : "libtorch_python.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4399906816,
+    "size" : 4800512,
+    "uuid" : "2b44170e-1764-3fdb-9b8e-cf3df210c71b",
+    "path" : "\/private\/tmp\/macpad-python.KQV8LeXw\/expanded\/Python_Framework.pkg\/Payload\/Versions\/3.13\/Python",
+    "name" : "Python"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6499000320,
+    "size" : 582996,
+    "uuid" : "bd993f39-c902-37d6-8bd8-6d827c7f121e",
+    "path" : "\/usr\/lib\/dyld",
+    "name" : "dyld"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6502707200,
+    "size" : 28668,
+    "uuid" : "f80c6971-c080-31f5-ab6e-be01311154af",
+    "path" : "\/usr\/lib\/system\/libsystem_platform.dylib",
+    "name" : "libsystem_platform.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 5609111552,
+    "size" : 12599296,
+    "uuid" : "1b505727-0b46-3e9b-9449-c1f9f13e81dd",
+    "path" : "\/private\/var\/root\/Desktop\/llm-tools\/venv\/lib\/python3.13\/site-packages\/numpy\/.dylibs\/libscipy_openblas64_.dylib",
+    "name" : "libscipy_openblas64_.dylib"
+  }
+],
+  "vmSummary" : "ReadOnly portion of Libraries: Total=805.9M resident=0K(0%) swapped_out_or_unallocated=805.9M(100%)\nWritable regions: Total=1.4G written=0K(0%) resident=0K(0%) swapped_out=0K(0%) unallocated=1.4G(100%)\n\n                                VIRTUAL   REGION \nREGION TYPE                        SIZE    COUNT (non-coalesced) \n===========                     =======  ======= \nActivity Tracing                   256K        1 \nDispatch continuations            64.0M        1 \nFoundation                          16K        1 \nKernel Alloc Once                   32K        1 \nMALLOC                           620.2M       63 \nMALLOC guard page                   96K        6 \nMach message                       512K       32 \nMemory Tag 241                     320K        4 \nSTACK GUARD                        176K       11 \nStack                             21.3M       11 \nVM_ALLOCATE                      236.8M       72 \nVM_ALLOCATE (reserved)           516.1M        4         reserved VM address space (unallocated)\n__AUTH                             3480        2 \n__AUTH_CONST                         9K        5 \n__DATA                             437K       32 \n__DATA_CONST                       458K       32 \n__DATA_DIRTY                        35K        7 \n__LINKEDIT                       803.0M       28 \n__OBJC_RO                         66.3M        1 \n__OBJC_RW                         2011K        1 \n__TEXT                            2904K       41 \ndyld private memory                272K        2 \nmapped file                      272.2M       94 \nshared memory                       32K        2 \n===========                     =======  ======= \nTOTAL                              2.5G      454 \nTOTAL, minus reserved VM space     2.0G      454 \n",
+  "legacyInfo" : {
+  "threadTriggered" : {
+    "queue" : "metal gpu stream"
+  }
+},
+  "trialInfo" : {
+  "rollouts" : [
+    {
+      "rolloutId" : "616061f15c43822edc9b3b70",
+      "factorPackIds" : {
+
+      },
+      "deploymentId" : 250000035
+    },
+    {
+      "rolloutId" : "610d52e1fc54bc3389840408",
+      "factorPackIds" : {
+        "SIRI_UNDERSTANDING_ATTENTION_ASSETS" : "63dc7341da7f61285b063e1b",
+        "SIRI_UNDERSTANDING_ASR_ASSISTANT" : "6489075a6da52c5116eebf07",
+        "SIRI_UNDERSTANDING_NL" : "6373e6f80509d9519e750bef",
+        "SIRI_EXPERIENCE_CAM" : "636bbe27bce21e387fd20633",
+        "SIRI_UNDERSTANDING_MORPHUN" : "62ec7220c682040ba94e6a20"
+      },
+      "deploymentId" : 250000718
+    }
+  ],
+  "experiments" : [
+
+  ]
+},
+  "reportNotes" : [
+  "dyld_process_snapshot_create_for_process failed with 5"
+]
+}

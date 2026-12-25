@@ -1,0 +1,384 @@
+Processing ./mlx-src-0.29.3
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: mlx
+  Building wheel for mlx (pyproject.toml): started
+  Building wheel for mlx (pyproject.toml): still running...
+  Building wheel for mlx (pyproject.toml): still running...
+  Building wheel for mlx (pyproject.toml): still running...
+  Building wheel for mlx (pyproject.toml): still running...
+  Building wheel for mlx (pyproject.toml): finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  × Building wheel for mlx (pyproject.toml) did not run successfully.
+  │ exit code: 1
+  ╰─> [357 lines of output]
+      running bdist_wheel
+      running build
+      running build_py
+      creating build/lib.macosx-10.13-universal2-cpython-313/mlx
+      copying python/mlx/distributed_run.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx
+      copying python/mlx/_os_warning.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx
+      copying python/mlx/utils.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx
+      copying python/mlx/extension.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx
+      copying python/mlx/_reprlib_fix.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx
+      copying python/mlx/__main__.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx
+      creating build/lib.macosx-10.13-universal2-cpython-313/mlx/nn
+      copying python/mlx/nn/__init__.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx/nn
+      copying python/mlx/nn/utils.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx/nn
+      copying python/mlx/nn/losses.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx/nn
+      copying python/mlx/nn/init.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx/nn
+      creating build/lib.macosx-10.13-universal2-cpython-313/mlx/optimizers
+      copying python/mlx/optimizers/__init__.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx/optimizers
+      copying python/mlx/optimizers/optimizers.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx/optimizers
+      copying python/mlx/optimizers/schedulers.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx/optimizers
+      creating build/lib.macosx-10.13-universal2-cpython-313/mlx/nn/layers
+      copying python/mlx/nn/layers/convolution.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx/nn/layers
+      copying python/mlx/nn/layers/quantized.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx/nn/layers
+      copying python/mlx/nn/layers/embedding.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx/nn/layers
+      copying python/mlx/nn/layers/recurrent.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx/nn/layers
+      copying python/mlx/nn/layers/activations.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx/nn/layers
+      copying python/mlx/nn/layers/containers.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx/nn/layers
+      copying python/mlx/nn/layers/linear.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx/nn/layers
+      copying python/mlx/nn/layers/pooling.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx/nn/layers
+      copying python/mlx/nn/layers/__init__.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx/nn/layers
+      copying python/mlx/nn/layers/upsample.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx/nn/layers
+      copying python/mlx/nn/layers/distributed.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx/nn/layers
+      copying python/mlx/nn/layers/transformer.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx/nn/layers
+      copying python/mlx/nn/layers/dropout.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx/nn/layers
+      copying python/mlx/nn/layers/positional_encoding.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx/nn/layers
+      copying python/mlx/nn/layers/normalization.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx/nn/layers
+      copying python/mlx/nn/layers/convolution_transpose.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx/nn/layers
+      copying python/mlx/nn/layers/base.py -> build/lib.macosx-10.13-universal2-cpython-313/mlx/nn/layers
+      running egg_info
+      writing python/mlx.egg-info/PKG-INFO
+      writing dependency_links to python/mlx.egg-info/dependency_links.txt
+      writing entry points to python/mlx.egg-info/entry_points.txt
+      writing requirements to python/mlx.egg-info/requires.txt
+      writing top-level names to python/mlx.egg-info/top_level.txt
+      reading manifest file 'python/mlx.egg-info/SOURCES.txt'
+      reading manifest template 'MANIFEST.in'
+      adding license file 'LICENSE'
+      writing manifest file 'python/mlx.egg-info/SOURCES.txt'
+      copying python/mlx/py.typed -> build/lib.macosx-10.13-universal2-cpython-313/mlx
+      running build_ext
+      -- The C compiler identification is AppleClang 14.0.3.14030022
+      -- The CXX compiler identification is AppleClang 14.0.3.14030022
+      -- Detecting C compiler ABI info
+      -- Detecting C compiler ABI info - done
+      -- Check for working C compiler: /usr/local/bin/cc - skipped
+      -- Detecting C compile features
+      -- Detecting C compile features - done
+      -- Detecting CXX compiler ABI info
+      -- Detecting CXX compiler ABI info - done
+      -- Check for working CXX compiler: /usr/local/bin/c++ - skipped
+      -- Detecting CXX compile features
+      -- Detecting CXX compile features - done
+      -- Building MLX for iPad13,5 processor on Darwin
+      -- Accelerate found /System/Library/Frameworks/Accelerate.framework
+      -- Downloading json
+      -- Using the multi-header code from /private/var/root/Desktop/llm-tools/mlx-deps/json/include/
+      -- Version: 10.2.1
+      -- Build type: Release
+      -- Performing Test HAS_NULLPTR_WARNING
+      -- Performing Test HAS_NULLPTR_WARNING - Success
+      -- Building Python bindings.
+      -- Found Python: /private/var/root/Desktop/llm-tools/venv/bin/python (found suitable version "3.13.12", minimum required is "3.8") found components: Interpreter Development.Module
+      -- Configuring done (42.6s)
+      -- Generating done (0.3s)
+      -- Build files have been written to: /private/var/root/Desktop/llm-tools/mlx-src-0.29.3/build/temp.macosx-10.13-universal2-cpython-313/mlx.core
+      [1/114] Building CXX object mlx/CMakeFiles/mlx_version.dir/version.cpp.o
+      [2/114] Generating compiled_preamble.cpp
+      [3/114] Building CXX object python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/nb_internals.cpp.o
+      [4/114] Building CXX object python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/nb_type.cpp.o
+      [5/114] Building CXX object python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/nb_func.cpp.o
+      [6/114] Building CXX object python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/nb_enum.cpp.o
+      [7/114] Building CXX object CMakeFiles/mlx.dir/mlx/allocator.cpp.o
+      [8/114] Building CXX object CMakeFiles/mlx.dir/mlx/device.cpp.o
+      [9/114] Building CXX object CMakeFiles/mlx.dir/mlx/array.cpp.o
+      [10/114] Building CXX object CMakeFiles/mlx.dir/mlx/compile.cpp.o
+      [11/114] Building CXX object CMakeFiles/mlx.dir/mlx/dtype.cpp.o
+      [12/114] Building CXX object CMakeFiles/mlx.dir/mlx/dtype_utils.cpp.o
+      [13/114] Building CXX object CMakeFiles/mlx.dir/mlx/einsum.cpp.o
+      [14/114] Building CXX object CMakeFiles/mlx.dir/mlx/fft.cpp.o
+      [15/114] Building CXX object CMakeFiles/mlx.dir/mlx/fast.cpp.o
+      [16/114] Building CXX object CMakeFiles/mlx.dir/mlx/graph_utils.cpp.o
+      [17/114] Building CXX object CMakeFiles/mlx.dir/mlx/random.cpp.o
+      [18/114] Building CXX object CMakeFiles/mlx.dir/mlx/scheduler.cpp.o
+      [19/114] Building CXX object CMakeFiles/mlx.dir/mlx/utils.cpp.o
+      [20/114] Building CXX object CMakeFiles/mlx.dir/mlx/primitives.cpp.o
+      [21/114] Building CXX object CMakeFiles/mlx.dir/mlx/ops.cpp.o
+      [22/114] Building CXX object CMakeFiles/mlx.dir/mlx/export.cpp.o
+      [23/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/common/broadcasting.cpp.o
+      [24/114] Building CXX object CMakeFiles/mlx.dir/mlx/transforms.cpp.o
+      [25/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/common/compiled.cpp.o
+      [26/114] Building CXX object CMakeFiles/mlx.dir/mlx/linalg.cpp.o
+      [27/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/common/common.cpp.o
+      [28/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/common/reduce.cpp.o
+      [29/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/common/load.cpp.o
+      [30/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/common/slicing.cpp.o
+      [31/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/common/utils.cpp.o
+      [32/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/available.cpp.o
+      [33/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/arg_reduce.cpp.o
+      [34/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/distributed.cpp.o
+      [35/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/eig.cpp.o
+      [36/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/eigh.cpp.o
+      [37/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/encoder.cpp.o
+      [38/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/conv.cpp.o
+      /private/var/root/Desktop/llm-tools/mlx-src-0.29.3/mlx/backend/cpu/conv.cpp:973:7: warning: 'cblas_sgemm' is only available on macOS 13.3 or newer [-Wunguarded-availability-new]
+            cblas_sgemm(
+            ^~~~~~~~~~~
+      /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/vecLib.framework/Headers/cblas_new.h:891:6: note: 'cblas_sgemm' has been marked as being introduced in macOS 13.3 here, but the deployment target is macOS 13.0.0
+      void cblas_sgemm(const enum CBLAS_ORDER ORDER,
+           ^
+      /private/var/root/Desktop/llm-tools/mlx-src-0.29.3/mlx/backend/cpu/conv.cpp:973:7: note: enclose 'cblas_sgemm' in a __builtin_available check to silence this warning
+            cblas_sgemm(
+            ^~~~~~~~~~~
+      /private/var/root/Desktop/llm-tools/mlx-src-0.29.3/mlx/backend/cpu/conv.cpp:1099:5: warning: 'cblas_sgemm' is only available on macOS 13.3 or newer [-Wunguarded-availability-new]
+          cblas_sgemm(
+          ^~~~~~~~~~~
+      /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/vecLib.framework/Headers/cblas_new.h:891:6: note: 'cblas_sgemm' has been marked as being introduced in macOS 13.3 here, but the deployment target is macOS 13.0.0
+      void cblas_sgemm(const enum CBLAS_ORDER ORDER,
+           ^
+      /private/var/root/Desktop/llm-tools/mlx-src-0.29.3/mlx/backend/cpu/conv.cpp:1099:5: note: enclose 'cblas_sgemm' in a __builtin_available check to silence this warning
+          cblas_sgemm(
+          ^~~~~~~~~~~
+      /private/var/root/Desktop/llm-tools/mlx-src-0.29.3/mlx/backend/cpu/conv.cpp:1267:5: warning: 'cblas_sgemm' is only available on macOS 13.3 or newer [-Wunguarded-availability-new]
+          cblas_sgemm(
+          ^~~~~~~~~~~
+      /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/vecLib.framework/Headers/cblas_new.h:891:6: note: 'cblas_sgemm' has been marked as being introduced in macOS 13.3 here, but the deployment target is macOS 13.0.0
+      void cblas_sgemm(const enum CBLAS_ORDER ORDER,
+           ^
+      /private/var/root/Desktop/llm-tools/mlx-src-0.29.3/mlx/backend/cpu/conv.cpp:1267:5: note: enclose 'cblas_sgemm' in a __builtin_available check to silence this warning
+          cblas_sgemm(
+          ^~~~~~~~~~~
+      3 warnings generated.
+      [39/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/hadamard.cpp.o
+      [40/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/matmul.cpp.o
+      [41/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/fft.cpp.o
+      [42/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/gemms/cblas.cpp.o
+      /private/var/root/Desktop/llm-tools/mlx-src-0.29.3/mlx/backend/cpu/gemms/cblas.cpp:32:5: warning: 'cblas_sgemm' is only available on macOS 13.3 or newer [-Wunguarded-availability-new]
+          cblas_sgemm(
+          ^~~~~~~~~~~
+      /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/vecLib.framework/Headers/cblas_new.h:891:6: note: 'cblas_sgemm' has been marked as being introduced in macOS 13.3 here, but the deployment target is macOS 13.0.0
+      void cblas_sgemm(const enum CBLAS_ORDER ORDER,
+           ^
+      /private/var/root/Desktop/llm-tools/mlx-src-0.29.3/mlx/backend/cpu/gemms/cblas.cpp:32:5: note: enclose 'cblas_sgemm' in a __builtin_available check to silence this warning
+          cblas_sgemm(
+          ^~~~~~~~~~~
+      /private/var/root/Desktop/llm-tools/mlx-src-0.29.3/mlx/backend/cpu/gemms/cblas.cpp:73:5: warning: 'cblas_dgemm' is only available on macOS 13.3 or newer [-Wunguarded-availability-new]
+          cblas_dgemm(
+          ^~~~~~~~~~~
+      /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/vecLib.framework/Headers/cblas_new.h:900:6: note: 'cblas_dgemm' has been marked as being introduced in macOS 13.3 here, but the deployment target is macOS 13.0.0
+      void cblas_dgemm(const enum CBLAS_ORDER ORDER,
+           ^
+      /private/var/root/Desktop/llm-tools/mlx-src-0.29.3/mlx/backend/cpu/gemms/cblas.cpp:73:5: note: enclose 'cblas_dgemm' in a __builtin_available check to silence this warning
+          cblas_dgemm(
+          ^~~~~~~~~~~
+      /private/var/root/Desktop/llm-tools/mlx-src-0.29.3/mlx/backend/cpu/gemms/cblas.cpp:116:5: warning: 'cblas_cgemm' is only available on macOS 13.3 or newer [-Wunguarded-availability-new]
+          cblas_cgemm(
+          ^~~~~~~~~~~
+      /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/vecLib.framework/Headers/cblas_new.h:909:6: note: 'cblas_cgemm' has been marked as being introduced in macOS 13.3 here, but the deployment target is macOS 13.0.0
+      void cblas_cgemm(const enum CBLAS_ORDER ORDER,
+           ^
+      /private/var/root/Desktop/llm-tools/mlx-src-0.29.3/mlx/backend/cpu/gemms/cblas.cpp:116:5: note: enclose 'cblas_cgemm' in a __builtin_available check to silence this warning
+          cblas_cgemm(
+          ^~~~~~~~~~~
+      3 warnings generated.
+      [43/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/masked_mm.cpp.o
+      /private/var/root/Desktop/llm-tools/mlx-src-0.29.3/mlx/backend/cpu/masked_mm.cpp:327:7: warning: 'cblas_sgemm' is only available on macOS 13.3 or newer [-Wunguarded-availability-new]
+            cblas_sgemm(
+            ^~~~~~~~~~~
+      /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/vecLib.framework/Headers/cblas_new.h:891:6: note: 'cblas_sgemm' has been marked as being introduced in macOS 13.3 here, but the deployment target is macOS 13.0.0
+      void cblas_sgemm(const enum CBLAS_ORDER ORDER,
+           ^
+      /private/var/root/Desktop/llm-tools/mlx-src-0.29.3/mlx/backend/cpu/masked_mm.cpp:327:7: note: enclose 'cblas_sgemm' in a __builtin_available check to silence this warning
+            cblas_sgemm(
+            ^~~~~~~~~~~
+      /private/var/root/Desktop/llm-tools/mlx-src-0.29.3/mlx/backend/cpu/masked_mm.cpp:472:7: warning: 'cblas_sgemm' is only available on macOS 13.3 or newer [-Wunguarded-availability-new]
+            cblas_sgemm(
+            ^~~~~~~~~~~
+      /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/vecLib.framework/Headers/cblas_new.h:891:6: note: 'cblas_sgemm' has been marked as being introduced in macOS 13.3 here, but the deployment target is macOS 13.0.0
+      void cblas_sgemm(const enum CBLAS_ORDER ORDER,
+           ^
+      /private/var/root/Desktop/llm-tools/mlx-src-0.29.3/mlx/backend/cpu/masked_mm.cpp:472:7: note: enclose 'cblas_sgemm' in a __builtin_available check to silence this warning
+            cblas_sgemm(
+            ^~~~~~~~~~~
+      2 warnings generated.
+      [44/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/primitives.cpp.o
+      [45/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/copy.cpp.o
+      [46/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/quantized.cpp.o
+      [47/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/select.cpp.o
+      [48/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/softmax.cpp.o
+      [49/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/logsumexp.cpp.o
+      [50/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/threefry.cpp.o
+      [51/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/scan.cpp.o
+      [52/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/luf.cpp.o
+      [53/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/reduce.cpp.o
+      [54/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/sort.cpp.o
+      [55/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/qrf.cpp.o
+      [56/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/svd.cpp.o
+      [57/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/inverse.cpp.o
+      [58/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/cholesky.cpp.o
+      [59/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/compiled_preamble.cpp.o
+      [60/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/eval.cpp.o
+      [61/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/gemms/bnns.cpp.o
+      [62/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/compiled.cpp.o
+      [63/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/jit_compiler.cpp.o
+      [64/114] Building CXX object CMakeFiles/mlx.dir/mlx/distributed/primitives.cpp.o
+      [65/114] Building CXX object CMakeFiles/mlx.dir/mlx/distributed/ops.cpp.o
+      [66/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/unary.cpp.o
+      [67/114] Building CXX object CMakeFiles/mlx.dir/mlx/distributed/distributed.cpp.o
+      [68/114] Building CXX object CMakeFiles/mlx.dir/mlx/distributed/mpi/mpi.cpp.o
+      [69/114] Building CXX object CMakeFiles/mlx.dir/mlx/distributed/nccl/no_nccl.cpp.o
+      [70/114] Building CXX object CMakeFiles/mlx.dir/mlx/io/load.cpp.o
+      [71/114] Building CXX object CMakeFiles/mlx.dir/mlx/io/no_gguf.cpp.o
+      [72/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/metal/no_metal.cpp.o
+      [73/114] Building CXX object CMakeFiles/mlx.dir/mlx/io/safetensors.cpp.o
+      [74/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cuda/no_cuda.cpp.o
+      [75/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/no_gpu/allocator.cpp.o
+      [76/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/no_gpu/event.cpp.o
+      [77/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/no_gpu/fence.cpp.o
+      [78/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/no_gpu/eval.cpp.o
+      [79/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/no_gpu/primitives.cpp.o
+      [80/114] Building CXX object python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/nb_ndarray.cpp.o
+      [81/114] Building CXX object python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/nb_static_property.cpp.o
+      [82/114] Building CXX object python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/error.cpp.o
+      [83/114] Building CXX object python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/common.cpp.o
+      [84/114] Building CXX object python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/trampoline.cpp.o
+      [85/114] Building CXX object python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/implicit.cpp.o
+      [86/114] Building CXX object python/src/CMakeFiles/core.dir/mlx.cpp.o
+      [87/114] Building CXX object CMakeFiles/mlx.dir/mlx/distributed/ring/ring.cpp.o
+      [88/114] Building CXX object python/src/CMakeFiles/core.dir/device.cpp.o
+      [89/114] Building CXX object python/src/CMakeFiles/core.dir/array.cpp.o
+      [90/114] Building CXX object python/src/CMakeFiles/core.dir/convert.cpp.o
+      [91/114] Building CXX object python/src/CMakeFiles/core.dir/distributed.cpp.o
+      [92/114] Building CXX object python/src/CMakeFiles/core.dir/fft.cpp.o
+      [93/114] Building CXX object python/src/CMakeFiles/core.dir/export.cpp.o
+      [94/114] Building CXX object python/src/CMakeFiles/core.dir/fast.cpp.o
+      [95/114] Building CXX object python/src/CMakeFiles/core.dir/metal.cpp.o
+      [96/114] Building CXX object python/src/CMakeFiles/core.dir/indexing.cpp.o
+      [97/114] Building CXX object python/src/CMakeFiles/core.dir/load.cpp.o
+      [98/114] Building CXX object python/src/CMakeFiles/core.dir/cuda.cpp.o
+      [99/114] Building CXX object python/src/CMakeFiles/core.dir/memory.cpp.o
+      [100/114] Building CXX object python/src/CMakeFiles/core.dir/mlx_func.cpp.o
+      [101/114] Building CXX object python/src/CMakeFiles/core.dir/stream.cpp.o
+      [102/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/indexing.cpp.o
+      [103/114] Building CXX object python/src/CMakeFiles/core.dir/random.cpp.o
+      [104/114] Building CXX object CMakeFiles/mlx.dir/mlx/backend/cpu/binary.cpp.o
+      [105/114] Building CXX object python/src/CMakeFiles/core.dir/linalg.cpp.o
+      [106/114] Building CXX object python/src/CMakeFiles/core.dir/transforms.cpp.o
+      [107/114] Building CXX object python/src/CMakeFiles/core.dir/constants.cpp.o
+      [108/114] Linking CXX shared library libmlx.dylib
+      [109/114] Linking CXX static library python/src/libnanobind-static.a
+      FAILED: [code=1] python/src/libnanobind-static.a
+      : && /opt/local/libexec/cmake-3.31.6/cmake/data/bin/cmake -E rm -f python/src/libnanobind-static.a && /usr/bin/ar qc python/src/libnanobind-static.a  python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/nb_internals.cpp.o python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/nb_func.cpp.o python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/nb_type.cpp.o python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/nb_enum.cpp.o python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/nb_ndarray.cpp.o python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/nb_static_property.cpp.o python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/common.cpp.o python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/error.cpp.o python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/trampoline.cpp.o python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/implicit.cpp.o && /usr/bin/ranlib python/src/libnanobind-static.a && /opt/local/libexec/cmake-3.31.6/cmake/data/bin/cmake -E touch python/src/libnanobind-static.a && :
+      xcrun: error: unable to load libxcrun (dlopen(/Library/Developer/CommandLineTools/usr/lib/libxcrun.dylib, 0x0005): tried: '/Library/Developer/CommandLineTools/usr/lib/libxcrun.dylib' (fat file, but missing compatible architecture (have 'x86_64,arm64,arm64e', need '')), '/System/Volumes/Preboot/Cryptexes/OS/Library/Developer/CommandLineTools/usr/lib/libxcrun.dylib' (no such file), '/Library/Developer/CommandLineTools/usr/lib/libxcrun.dylib' (fat file, but missing compatible architecture (have 'x86_64,arm64,arm64e', need ''))).
+      [110/114] Building CXX object python/src/CMakeFiles/core.dir/ops.cpp.o
+      [111/114] Building CXX object python/src/CMakeFiles/core.dir/trees.cpp.o
+      [112/114] Building CXX object python/src/CMakeFiles/core.dir/utils.cpp.o
+      ninja: build stopped: subcommand failed.
+      Traceback (most recent call last):
+        File "/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 389, in <module>
+          main()
+          ~~~~^^
+        File "/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 373, in main
+          json_out["return_val"] = hook(**hook_input["kwargs"])
+                                   ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 280, in build_wheel
+          return _build_backend().build_wheel(
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+              wheel_directory, config_settings, metadata_directory
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          )
+          ^
+        File "/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/setuptools/build_meta.py", line 441, in build_wheel
+          return _build(['bdist_wheel', '--dist-info-dir', str(metadata_directory)])
+        File "/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/setuptools/build_meta.py", line 429, in _build
+          return self._build_with_temp_dir(
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~^
+              cmd,
+              ^^^^
+          ...<3 lines>...
+              self._arbitrary_args(config_settings),
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          )
+          ^
+        File "/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/setuptools/build_meta.py", line 410, in _build_with_temp_dir
+          self.run_setup()
+          ~~~~~~~~~~~~~~^^
+        File "/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/setuptools/build_meta.py", line 317, in run_setup
+          exec(code, locals())  # noqa: S102 # exec is intentional here
+          ~~~~^^^^^^^^^^^^^^^^
+        File "<string>", line 280, in <module>
+        File "/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/setuptools/__init__.py", line 117, in setup
+          return distutils.core.setup(**attrs)  # type: ignore[return-value]
+                 ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+        File "/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/setuptools/_distutils/core.py", line 168, in setup
+          return run_commands(dist)
+        File "/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/setuptools/_distutils/core.py", line 184, in run_commands
+          dist.run_commands()
+          ~~~~~~~~~~~~~~~~~^^
+        File "/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/setuptools/_distutils/dist.py", line 1028, in run_commands
+          self.run_command(cmd)
+          ~~~~~~~~~~~~~~~~^^^^^
+        File "/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/setuptools/dist.py", line 1106, in run_command
+          super().run_command(command)
+          ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+        File "/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/setuptools/_distutils/dist.py", line 1047, in run_command
+          cmd_obj.run()
+          ~~~~~~~~~~~^^
+        File "/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/setuptools/command/bdist_wheel.py", line 454, in run
+          self.run_command("build")
+          ~~~~~~~~~~~~~~~~^^^^^^^^^
+        File "/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/setuptools/_distutils/cmd.py", line 342, in run_command
+          self.distribution.run_command(command)
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+        File "/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/setuptools/dist.py", line 1106, in run_command
+          super().run_command(command)
+          ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+        File "/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/setuptools/_distutils/dist.py", line 1047, in run_command
+          cmd_obj.run()
+          ~~~~~~~~~~~^^
+        File "/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/setuptools/_distutils/command/build.py", line 137, in run
+          self.run_command(cmd_name)
+          ~~~~~~~~~~~~~~~~^^^^^^^^^^
+        File "/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/setuptools/_distutils/cmd.py", line 342, in run_command
+          self.distribution.run_command(command)
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+        File "/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/setuptools/dist.py", line 1106, in run_command
+          super().run_command(command)
+          ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+        File "/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/setuptools/_distutils/dist.py", line 1047, in run_command
+          cmd_obj.run()
+          ~~~~~~~~~~~^^
+        File "<string>", line 138, in run
+        File "/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/setuptools/command/build_ext.py", line 108, in run
+          _build_ext.run(self)
+          ~~~~~~~~~~~~~~^^^^^^
+        File "/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/setuptools/_distutils/command/build_ext.py", line 382, in run
+          self.build_extensions()
+          ~~~~~~~~~~~~~~~~~~~~~^^
+        File "/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/setuptools/_distutils/command/build_ext.py", line 498, in build_extensions
+          self._build_extensions_serial()
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+        File "/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/setuptools/_distutils/command/build_ext.py", line 524, in _build_extensions_serial
+          self.build_extension(ext)
+          ~~~~~~~~~~~~~~~~~~~~^^^^^
+        File "<string>", line 130, in build_extension
+        File "/private/tmp/macpad-python.KQV8LeXw/expanded/Python_Framework.pkg/Payload/Versions/3.13/lib/python3.13/subprocess.py", line 577, in run
+          raise CalledProcessError(retcode, process.args,
+                                   output=stdout, stderr=stderr)
+      subprocess.CalledProcessError: Command '['cmake', '--build', '.', '--target', 'install', '--config', 'Release']' returned non-zero exit status 1.
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+  ERROR: Failed building wheel for mlx
+Failed to build mlx
+
+[notice] A new release of pip is available: 25.3 -> 26.3.1
+[notice] To update, run: /private/var/root/Desktop/llm-tools/venv/bin/python3.13 -m pip install --upgrade pip
+error: failed-wheel-build-for-install
+
+× Failed to build installable wheels for some pyproject.toml based projects
+╰─> mlx

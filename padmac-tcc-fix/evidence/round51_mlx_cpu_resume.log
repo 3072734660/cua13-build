@@ -1,0 +1,16 @@
+-- Building MLX for iPad13,5 processor on Darwin
+-- Accelerate found /System/Library/Frameworks/Accelerate.framework
+-- Downloading json
+-- Using the multi-header code from /private/var/root/Desktop/llm-tools/mlx-deps/json/include/
+-- Version: 10.2.1
+-- Build type: Release
+-- Building Python bindings.
+-- Configuring done (2.1s)
+-- Generating done (0.2s)
+-- Build files have been written to: /private/var/root/Desktop/llm-tools/mlx-src-0.29.3/build/temp.macosx-10.13-universal2-cpython-313/mlx.core
+RECONFIGURE_RC=0
+[1/3] Linking CXX static library python/src/libnanobind-static.a
+FAILED: [code=1] python/src/libnanobind-static.a 
+: && /opt/local/libexec/cmake-3.31.6/cmake/data/bin/cmake -E rm -f python/src/libnanobind-static.a && /usr/bin/ar qc python/src/libnanobind-static.a  python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/nb_internals.cpp.o python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/nb_func.cpp.o python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/nb_type.cpp.o python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/nb_enum.cpp.o python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/nb_ndarray.cpp.o python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/nb_static_property.cpp.o python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/common.cpp.o python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/error.cpp.o python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/trampoline.cpp.o python/src/CMakeFiles/nanobind-static.dir/private/var/root/Desktop/llm-tools/venv/lib/python3.13/site-packages/nanobind/src/implicit.cpp.o && /usr/bin/ranlib python/src/libnanobind-static.a && /opt/local/libexec/cmake-3.31.6/cmake/data/bin/cmake -E touch python/src/libnanobind-static.a && :
+xcrun: error: unable to load libxcrun (dlopen(/Library/Developer/CommandLineTools/usr/lib/libxcrun.dylib, 0x0005): tried: '/Library/Developer/CommandLineTools/usr/lib/libxcrun.dylib' (fat file, but missing compatible architecture (have 'x86_64,arm64,arm64e', need '')), '/System/Volumes/Preboot/Cryptexes/OS/Library/Developer/CommandLineTools/usr/lib/libxcrun.dylib' (no such file), '/Library/Developer/CommandLineTools/usr/lib/libxcrun.dylib' (fat file, but missing compatible architecture (have 'x86_64,arm64,arm64e', need ''))).
+ninja: build stopped: subcommand failed.
