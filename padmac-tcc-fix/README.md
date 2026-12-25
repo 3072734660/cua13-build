@@ -316,6 +316,13 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   mds 23723, mds_stores 23743; dscl returns rc0 117 lines; mdutil still unknown. Cause of the
   disappearance is unknown (watchdog PID 22145 observed). Do not assume loaded state persists.
   See [docs/ROUND67_CUSTOM_DAEMONS_DISAPPEARED_RESTORED_20261225.md](docs/ROUND67_CUSTOM_DAEMONS_DISAPPEARED_RESTORED_20261225.md).
+- **diskutil round-68: ctypes bootstrap_look_up succeeds for `com.apple.diskmanagementd`.**
+  Using `task_get_special_port(task_self, TASK_BOOTSTRAP_PORT=4)` (bp2055) and liblaunch's
+  `bootstrap_look_up`: opendirectoryd libinfo kr0/port2563, **diskmanagementd kr0/port5635**,
+  mds.xpcs kr0, AudioComponentRegistrar (not loaded) kr1102. So `Server not available` is not
+  a missing Mach service lookup; it happens after lookup (XPC handshake/another server).
+  diskmanagementd was unloaded after the test; four daemons unchanged. See
+  [docs/DISKMANAGEMENT_BOOTSTRAP_LOOKUP_SUCCESS_20261225.md](docs/DISKMANAGEMENT_BOOTSTRAP_LOOKUP_SUCCESS_20261225.md).
 
 ## What was needed for TCC
 
@@ -398,6 +405,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/DISKMANAGEMENTD_BOOTSTRAP_CHECKIN_20261225.md](docs/DISKMANAGEMENTD_BOOTSTRAP_CHECKIN_20261225.md) | round-65 diskmanagementd: bootstrap_check_in strings; debug no failure message; still Server not available |
 | [docs/DISKMANAGEMENT_FRAMEWORK_CACHE_AND_DOMAIN_20261225.md](docs/DISKMANAGEMENT_FRAMEWORK_CACHE_AND_DOMAIN_20261225.md) | round-66 diskutil: domain warning shared by working opendirectoryd; framework binary cache-backed/unreadable |
 | [docs/ROUND67_CUSTOM_DAEMONS_DISAPPEARED_RESTORED_20261225.md](docs/ROUND67_CUSTOM_DAEMONS_DISAPPEARED_RESTORED_20261225.md) | round-67: custom daemon jobs disappeared without reboot; reloaded and verified; bootstrap_look_up compile failed |
+| [docs/DISKMANAGEMENT_BOOTSTRAP_LOOKUP_SUCCESS_20261225.md](docs/DISKMANAGEMENT_BOOTSTRAP_LOOKUP_SUCCESS_20261225.md) | round-68 diskutil: ctypes bootstrap_look_up succeeds for diskmanagementd; Server not available is post-lookup |
 
 ## Caveats
 
