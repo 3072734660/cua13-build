@@ -252,6 +252,15 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   service` and `com.apple.audio.AudioComponentRegistrar` lookup fails with no such process.
   say still times out with a 4096B header-only AIFF; no persistent change. See
   [docs/SAY_TTS_PLUGIN_ARCH_20261225.md](docs/SAY_TTS_PLUGIN_ARCH_20261225.md).
+- **say round-60: run_bash actually selects arm64e; legacy voices fast-fail TTSAQ -50; adding
+  AudioComponentRegistrar wrapper did not help and was removed.** A universal C helper showed
+  cpusubtype 0x80000002 under run_bash (venv Python itself is arm64-only), so say was already
+  arm64e. Legacy voices Fred/Albert return rc0 in ~0.6s but still yield 4096B AIFF with
+  `audio bytes: 0`; stderr: TTSAQ failed to start err -50 ×3, same missing-arch plugin errors.
+  The macOS AudioComponentRegistrar executable exists; trusting its two CDHashes and running a
+  temporary wrapper gave a live process but say still saw Mach lookup No such process and
+  TTSAQ -50. Wrapper unloaded/removed; only its two trustcache hashes remain this boot.
+  See [docs/SAY_ARCH_AND_AUDIO_REGISTRAR_20261225.md](docs/SAY_ARCH_AND_AUDIO_REGISTRAR_20261225.md).
 
 ## What was needed for TCC
 
@@ -326,6 +335,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/SPOTLIGHT_MDS_CRASH_RELOAD_20261225.md](docs/SPOTLIGHT_MDS_CRASH_RELOAD_20261225.md) | round-57 mds reload: SIGTRAP in MDSObject startupOnMain; jobs unloaded back to disabled |
 | [docs/DISKUTIL_HDIUTIL_KEYCHAIN_RECHECK_20261225.md](docs/DISKUTIL_HDIUTIL_KEYCHAIN_RECHECK_20261225.md) | round-58 recheck: Keychain rc152, hdiutil rc1; diskutil list rc1 again, wrappers reloaded then reverted |
 | [docs/SAY_TTS_PLUGIN_ARCH_20261225.md](docs/SAY_TTS_PLUGIN_ARCH_20261225.md) | round-59 say: TTS plugins fail compatible-arch check; No speech service/AudioComponentRegistrar missing |
+| [docs/SAY_ARCH_AND_AUDIO_REGISTRAR_20261225.md](docs/SAY_ARCH_AND_AUDIO_REGISTRAR_20261225.md) | round-60 say: confirmed arm64e, legacy voices still TTSAQ -50 (0 audio); AudioComponentRegistrar wrapper tried, removed |
 
 ## Caveats
 

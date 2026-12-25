@@ -1,0 +1,597 @@
+dyld[18597]: <BF75A03A-6960-3909-896F-353092D82111> /usr/bin/say
+dyld[18597]: <366D1EDD-7B2B-36B6-82F2-4BDC86A15668> /usr/local/lib/libmachook.dylib
+dyld[18597]: <C2026193-F20E-3201-93F1-C8E5F7B172C2> /usr/lib/libncurses.5.4.dylib
+dyld[18597]: <4BEBCD61-9E62-39BE-BFD2-C7D0689A826D> /usr/lib/libSystem.B.dylib
+dyld[18597]: <FEA038BA-CC59-3085-93B0-AB8437AA6CE2> /usr/lib/system/libcache.dylib
+dyld[18597]: <34AC4B05-E145-3C58-8C24-1190770EAB31> /usr/lib/system/libcommonCrypto.dylib
+dyld[18597]: <1D6552C4-49C4-374F-8371-198BCFC4174D> /usr/lib/system/libcompiler_rt.dylib
+dyld[18597]: <E61C2838-9EA2-33CE-B96B-85FF38DB7744> /usr/lib/system/libcopyfile.dylib
+dyld[18597]: <4A9F9101-A1B1-3FB7-89EA-746CFCE95099> /usr/lib/system/libcorecrypto.dylib
+dyld[18597]: <C2FD3094-B465-39A4-B774-16583FF53C4B> /usr/lib/system/libdispatch.dylib
+dyld[18597]: <A2947B47-B494-36D4-96C6-95977FFB51FB> /usr/lib/system/libdyld.dylib
+dyld[18597]: <C4512BA5-7CA3-30AE-9793-5CC5417F0FC3> /usr/lib/system/libkeymgr.dylib
+dyld[18597]: <91A88FDF-FD27-32AF-A2CE-70F7E4065C3B> /usr/lib/system/libmacho.dylib
+dyld[18597]: <A2D17FF6-CBC6-3D19-89E1-F5E57191E8A3> /usr/lib/system/libquarantine.dylib
+dyld[18597]: <2213EE66-253B-3234-AA4D-B46F07C3540E> /usr/lib/system/libremovefile.dylib
+dyld[18597]: <68D76774-F8B4-36EA-AA35-0AB4044D56C7> /usr/lib/system/libsystem_asl.dylib
+dyld[18597]: <5541DF62-A795-3F57-A54C-1AEC4DD3E44C> /usr/lib/system/libsystem_blocks.dylib
+dyld[18597]: <95A70E20-1DF3-3DDF-900C-315ED0B2C067> /usr/lib/system/libsystem_c.dylib
+dyld[18597]: <BEB9DE52-6F49-370A-B45B-CBE6780E7083> /usr/lib/system/libsystem_collections.dylib
+dyld[18597]: <121F8B4D-3939-300D-BE22-979D6B476361> /usr/lib/system/libsystem_configuration.dylib
+dyld[18597]: <7CE9526A-B673-363A-8905-71D080974C0E> /usr/lib/system/libsystem_containermanager.dylib
+dyld[18597]: <54BF691A-0908-3548-95F2-34CFD58E5617> /usr/lib/system/libsystem_coreservices.dylib
+dyld[18597]: <579733C7-851D-3B3E-83B5-FD203BA50D02> /usr/lib/system/libsystem_darwin.dylib
+dyld[18597]: <4EFF0147-928F-3321-8268-655FE71DC209> /usr/lib/system/libsystem_dnssd.dylib
+dyld[18597]: <5068382F-DC0F-3824-8ED5-18A24B35FEF9> /usr/lib/system/libsystem_featureflags.dylib
+dyld[18597]: <4448FB99-7B1D-3E15-B7EE-3340FF0DA88D> /usr/lib/system/libsystem_info.dylib
+dyld[18597]: <82E529F5-C4DF-3D42-9113-3A4F87FEF1A0> /usr/lib/system/libsystem_m.dylib
+dyld[18597]: <0AC99C6E-CB01-30E5-AB10-65AB990652A5> /usr/lib/system/libsystem_malloc.dylib
+dyld[18597]: <3B2CC4A9-A5EE-3627-8293-4AF4D891074E> /usr/lib/system/libsystem_networkextension.dylib
+dyld[18597]: <E4AA6E5F-2501-3382-BFB3-64464E6D8254> /usr/lib/system/libsystem_notify.dylib
+dyld[18597]: <99FDEFF2-36F1-3436-B8B2-DE0003B5A4BF> /usr/lib/system/libsystem_sandbox.dylib
+dyld[18597]: <E529D1AC-D20A-3308-9033-E1712A9C655E> /usr/lib/system/libsystem_secinit.dylib
+dyld[18597]: <42F503E2-9273-360A-A086-C1B19BBD3962> /usr/lib/system/libsystem_kernel.dylib
+dyld[18597]: <F80C6971-C080-31F5-AB6E-BE01311154AF> /usr/lib/system/libsystem_platform.dylib
+dyld[18597]: <46D35233-A051-3F4F-BBA4-BA56DDDC4D1A> /usr/lib/system/libsystem_pthread.dylib
+dyld[18597]: <F9F1F4BE-D97F-37A7-8382-552C22DF1BB4> /usr/lib/system/libsystem_symptoms.dylib
+dyld[18597]: <3F3E75B7-F0A7-30BB-9FD7-FD1307FE6055> /usr/lib/system/libsystem_trace.dylib
+dyld[18597]: <E3BF7A76-2CBE-3DB9-8496-8BB6DBBE0CFC> /usr/lib/system/libunwind.dylib
+dyld[18597]: <F3F19227-FF8F-389C-A094-6F4C16E458AF> /usr/lib/system/libxpc.dylib
+dyld[18597]: <52AA13E2-567C-36C2-9494-7B892FDBF245> /usr/lib/libc++abi.dylib
+dyld[18597]: <5BEAFA2B-3AF4-3ED2-B054-1F58A7C851EF> /usr/lib/libobjc.A.dylib
+dyld[18597]: <FB664621-26AE-3F46-8F5A-DD5D890A5CE7> /usr/lib/liboah.dylib
+dyld[18597]: <54E8FBE1-DF0D-33A2-B8FA-356565C12929> /usr/lib/libc++.1.dylib
+dyld[18597]: <203E4401-8C2E-3157-A24B-92F52551D43E> /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+dyld[18597]: <DC429505-F838-3D6D-9B03-5A826EFE86A4> /System/Library/PrivateFrameworks/CoreServicesInternal.framework/Versions/A/CoreServicesInternal
+dyld[18597]: <6B73638E-12CE-3F14-8013-7E2A4FB15038> /usr/lib/libfakelink.dylib
+dyld[18597]: <ECD01450-C5B1-3E4E-973B-C3D9C66582AF> /usr/lib/libicucore.A.dylib
+dyld[18597]: <967060A4-534B-3795-B350-B7C1B6254A53> /System/Library/PrivateFrameworks/SoftLinking.framework/Versions/A/SoftLinking
+dyld[18597]: <5299A9D2-E26E-3368-AD3A-A0A1ECCC0310> /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+dyld[18597]: <C10A5C6A-B4A3-3457-89A6-081585D72C7E> /System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices
+dyld[18597]: <D18937A2-3F28-328F-BCEB-9B6F0C750EB7> /usr/lib/libDiagnosticMessagesClient.dylib
+dyld[18597]: <CFB7A795-FC64-3585-BEC5-482F44C873E4> /usr/lib/libenergytrace.dylib
+dyld[18597]: <E0D4F1CD-2193-38F1-9049-E4A5D5558D3A> /usr/lib/libbsm.0.dylib
+dyld[18597]: <80F58A75-B306-353B-BF77-1382A792D3E7> /usr/lib/libz.1.dylib
+dyld[18597]: <61D96769-958E-366E-9881-B49A0FA40D19> /usr/lib/system/libkxld.dylib
+dyld[18597]: <0E79CB17-3EA4-33F7-8589-DA01432AFDE4> /System/Library/Frameworks/CFNetwork.framework/Versions/A/CFNetwork
+dyld[18597]: <B44C0B34-8C7B-31F9-AF20-6FDF4B2E85CB> /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/FSEvents
+dyld[18597]: <5890DA87-2C6B-3798-9F72-D90D8716739A> /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/CarbonCore.framework/Versions/A/CarbonCore
+dyld[18597]: <28095504-F2C8-3B94-A13E-DD7976B28EFA> /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Metadata
+dyld[18597]: <D072219B-86C7-34B3-8813-74CE741CFF73> /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/OSServices.framework/Versions/A/OSServices
+dyld[18597]: <76F7D8FD-A9B2-353E-A1C2-81DFC1429B17> /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/SearchKit.framework/Versions/A/SearchKit
+dyld[18597]: <5CDA7016-E781-3E53-961C-4978B61C2DF1> /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/AE.framework/Versions/A/AE
+dyld[18597]: <556590F5-8FED-36A6-830B-EA49BD95B1FE> /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/LaunchServices.framework/Versions/A/LaunchServices
+dyld[18597]: <7A18189D-E039-3A2A-9251-821AA96A7265> /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/DictionaryServices.framework/Versions/A/DictionaryServices
+dyld[18597]: <DDAD0141-3797-3195-B0F1-8CE28609A7C5> /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/SharedFileList.framework/Versions/A/SharedFileList
+dyld[18597]: <8E4A090E-9FD1-3913-B22C-70A142F495D0> /System/Library/Frameworks/Security.framework/Versions/A/Security
+dyld[18597]: <CEBC104B-395E-3A6E-B588-CB44BF2B907E> /System/Library/Frameworks/SystemConfiguration.framework/Versions/A/SystemConfiguration
+dyld[18597]: <71BA43A4-8EA5-34EA-AAB9-A5F4F0538E09> /usr/lib/libapple_nghttp2.dylib
+dyld[18597]: <5F4D482C-9AE0-39BE-B4F2-14E6FB91A396> /usr/lib/libcompression.dylib
+dyld[18597]: <05EAE86F-3A19-3B84-B389-B528453863E5> /usr/lib/libnetwork.dylib
+dyld[18597]: <710E4989-2656-3774-8114-0C2936A8FC33> /usr/lib/libsqlite3.dylib
+dyld[18597]: <D5337CC6-A075-3CA0-B5BF-B49DA8878337> /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+dyld[18597]: <F62B9AAC-1492-3A32-A6BF-77F8C26A0262> /System/Library/Frameworks/Network.framework/Versions/A/Network
+dyld[18597]: <751353A3-EABC-3B52-B450-CF57A8D18C46> /usr/lib/libCoreEntitlements.dylib
+dyld[18597]: <800749B8-32C8-3B55-A949-11AF54B4A897> /System/Library/PrivateFrameworks/MessageSecurity.framework/Versions/A/MessageSecurity
+dyld[18597]: <E864483F-DC34-3E95-A004-F8CA0BB17AB3> /System/Library/PrivateFrameworks/ProtocolBuffer.framework/Versions/A/ProtocolBuffer
+dyld[18597]: <8744ACD3-611B-3D95-9C17-1978D74F6EA3> /usr/lib/libMobileGestalt.dylib
+dyld[18597]: <35EAC215-5E89-3E4D-950C-12AA9431E050> /System/Library/PrivateFrameworks/AppleFSCompression.framework/Versions/A/AppleFSCompression
+dyld[18597]: <6F05EEBE-D184-3328-95EA-2875FBF41494> /usr/lib/libcoretls.dylib
+dyld[18597]: <39D837D9-29DE-38B1-8EF4-2E90DCF2BB38> /usr/lib/libcoretls_cfhelpers.dylib
+dyld[18597]: <CD3ADB84-518E-3D61-AC4F-7FF5D2062A15> /usr/lib/libpam.2.dylib
+dyld[18597]: <093F5DAE-3AFF-35E3-8610-181D07A862E5> /usr/lib/libxar.1.dylib
+dyld[18597]: <F1BE0781-EDDF-3599-92F5-723C88C2110C> /System/Library/PrivateFrameworks/CoreAutoLayout.framework/Versions/A/CoreAutoLayout
+dyld[18597]: <0270F40C-070E-35CA-8AB6-E9787D156322> /System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+dyld[18597]: <DE2B20B1-4AA9-30E0-9F98-9508C814081F> /usr/lib/libarchive.2.dylib
+dyld[18597]: <68CB4305-30E2-38C3-B1DB-276947869EE7> /usr/lib/libxml2.2.dylib
+dyld[18597]: <F0BA5B75-8FA1-3811-8D2E-59262915142D> /usr/lib/liblangid.dylib
+dyld[18597]: <647B4DF3-2E19-30F9-A4D4-D9CFFACCD880> /System/Library/Frameworks/Combine.framework/Versions/A/Combine
+dyld[18597]: <5285709C-F140-3A18-95FF-AB77B12DC473> /usr/lib/swift/libswiftCore.dylib
+dyld[18597]: <9836BB91-759F-341E-930C-2323DB4A7400> /usr/lib/swift/libswiftCoreFoundation.dylib
+dyld[18597]: <28572C4D-7D27-3457-A7DF-A921F03A9CEE> /usr/lib/swift/libswiftDarwin.dylib
+dyld[18597]: <E504BB5B-2325-3872-BDF3-17FF4ECBB53F> /usr/lib/swift/libswiftDispatch.dylib
+dyld[18597]: <BA9AB50B-500E-3F4E-827E-C5C463049A4D> /usr/lib/swift/libswiftIOKit.dylib
+dyld[18597]: <23EE9423-4652-3832-976F-8487C6CEDC06> /usr/lib/swift/libswiftObjectiveC.dylib
+dyld[18597]: <531D3F74-E5DC-3607-82D7-8A5FAD2DC558> /usr/lib/swift/libswiftXPC.dylib
+dyld[18597]: <A60D651E-1F8B-35B9-A760-F4E4B0647F32> /usr/lib/swift/libswift_Concurrency.dylib
+dyld[18597]: <1BCD41D4-42FD-3F7B-953B-41F7E8ABE164> /usr/lib/swift/libswift_StringProcessing.dylib
+dyld[18597]: <0F40167B-099D-3A6C-B206-8B9001B703DE> /usr/lib/swift/libswiftos.dylib
+dyld[18597]: <AE83BFA8-7E57-30A5-BCF9-AE97636D081E> /System/Library/PrivateFrameworks/AppleSystemInfo.framework/Versions/A/AppleSystemInfo
+dyld[18597]: <9485C742-B91F-3C6C-897C-AB2C8ACF7625> /System/Library/PrivateFrameworks/IOMobileFramebuffer.framework/Versions/A/IOMobileFramebuffer
+dyld[18597]: <2B44B850-7D19-34F3-AB8E-A3B93016A96D> /System/Library/Frameworks/IOSurface.framework/Versions/A/IOSurface
+dyld[18597]: <C5324546-A0FB-3C4E-9D22-8420306E2A4D> /usr/lib/libpcap.A.dylib
+dyld[18597]: <392039AF-BE63-3655-92FA-410FA8426484> /usr/lib/libdns_services.dylib
+dyld[18597]: <D0CF8623-5E85-35D2-8ABA-8A7F0002AB0A> /usr/lib/liblzma.5.dylib
+dyld[18597]: <C8BCFB5B-3E58-3658-B079-0C9CA979FC98> /usr/lib/libbz2.1.0.dylib
+dyld[18597]: <567709E5-6109-35A8-9E7E-C31E7A3D7CB4> /usr/lib/libiconv.2.dylib
+dyld[18597]: <CC9C48D2-201B-3DA7-B514-9CC91573C12A> /usr/lib/libcharset.1.dylib
+dyld[18597]: <8F897DC0-916E-3EA6-B262-36F07EE2729D> /usr/lib/swift/libswift_RegexParser.dylib
+dyld[18597]: <4173E692-98C1-3AE5-8180-6CB85553FF9B> /usr/lib/libheimdal-asn1.dylib
+dyld[18597]: <0B996757-0E56-3173-B9B9-B1542197046A> /usr/lib/libCheckFix.dylib
+dyld[18597]: <1238D7CA-719A-36A4-94B1-2F387E6B3BF1> /System/Library/PrivateFrameworks/TCC.framework/Versions/A/TCC
+dyld[18597]: <07DB6A99-E7A7-333A-B168-2E9189F0273E> /System/Library/PrivateFrameworks/CoreNLP.framework/Versions/A/CoreNLP
+dyld[18597]: <0B7F36BF-AFD9-38FC-AA39-090B56C0DE1B> /System/Library/PrivateFrameworks/MetadataUtilities.framework/Versions/A/MetadataUtilities
+dyld[18597]: <56DB5D71-E187-36CD-B890-FA9FC308642B> /System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate
+dyld[18597]: <2F149984-9314-3397-9133-8CB60600A3FF> /usr/lib/libmecab.dylib
+dyld[18597]: <B11A2474-53A7-3E6D-A864-05771AA7E609> /usr/lib/libCRFSuite.dylib
+dyld[18597]: <0A6097EB-20DE-31EA-AE8B-817F568FEF15> /usr/lib/libgermantok.dylib
+dyld[18597]: <F7004859-1B05-3569-9348-8A6008C3DE2D> /usr/lib/libThaiTokenizer.dylib
+dyld[18597]: <1A7D6863-4320-3E32-AF39-10A49D20DC85> /System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vImage.framework/Versions/A/vImage
+dyld[18597]: <F5957B1E-039A-3004-8465-5E94E991DACB> /System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/vecLib
+dyld[18597]: <6338DDBB-28CB-36D6-ACC1-EABD87B83DA9> /System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libvMisc.dylib
+dyld[18597]: <D0B58FC0-4581-3D65-A013-25C0E1EF9638> /System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libvDSP.dylib
+dyld[18597]: <21906AC0-A134-3B6E-A280-3B34B5108159> /System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBLAS.dylib
+dyld[18597]: <C289597C-737B-358A-ABDF-D8FAFD44103B> /System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libLAPACK.dylib
+dyld[18597]: <4B306B37-EE56-3B18-B1D7-D5C1686C1986> /System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libLinearAlgebra.dylib
+dyld[18597]: <B1AAE316-1897-3ECB-8987-FA21BBD40EFD> /System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libSparseBLAS.dylib
+dyld[18597]: <C318A15E-2D13-367B-B5B0-65BB3114A2F1> /System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libQuadrature.dylib
+dyld[18597]: <73DB6CA3-038A-3B12-917A-24D9E843CA75> /System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBNNS.dylib
+dyld[18597]: <7EA4D2F0-4D87-3A43-9999-FA92FD7E9695> /System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libSparse.dylib
+dyld[18597]: <0E29645B-8970-3B56-9028-A32FE25BA3A5> /System/Library/PrivateFrameworks/MIL.framework/Versions/A/MIL
+dyld[18597]: <D08A1016-6A66-3BD1-A3F3-67567D3F5D43> /System/Library/Frameworks/OpenDirectory.framework/Versions/A/Frameworks/CFOpenDirectory.framework/Versions/A/CFOpenDirectory
+dyld[18597]: <84D7F13A-B6B7-3AD4-B791-12A49E8EFBE6> /System/Library/Frameworks/OpenDirectory.framework/Versions/A/OpenDirectory
+dyld[18597]: <0C6501C8-65D4-32F6-810C-C0B83D2A2A39> /System/Library/PrivateFrameworks/APFS.framework/Versions/A/APFS
+dyld[18597]: <F7338D13-C97A-3088-B73A-2F9110ED155D> /System/Library/Frameworks/SecurityFoundation.framework/Versions/A/SecurityFoundation
+dyld[18597]: <2BE0C5BF-AB2E-3262-93B8-76C37EE213CE> /usr/lib/libutil.dylib
+dyld[18597]: <3BFA5169-F09E-3471-972B-9077F20253CF> /System/Library/PrivateFrameworks/InstalledContentLibrary.framework/Versions/A/InstalledContentLibrary
+dyld[18597]: <DC0F826F-29E8-3E40-8B5A-7838CD4A6BEF> /System/Library/PrivateFrameworks/CoreServicesStore.framework/Versions/A/CoreServicesStore
+dyld[18597]: <7F84860B-C9A6-3FC5-A0A1-8859597F4B70> /usr/lib/libapp_launch_measurement.dylib
+dyld[18597]: <192386A4-74DC-37B3-BE79-B505FABB4AAE> /System/Library/PrivateFrameworks/AppleMobileFileIntegrity.framework/Versions/A/AppleMobileFileIntegrity
+dyld[18597]: <6A0A6312-0EB6-3F26-944E-D5B0AFD83ABF> /usr/lib/libmis.dylib
+dyld[18597]: <9A738073-064B-3DC5-892B-A1C071433FD8> /System/Library/PrivateFrameworks/MobileSystemServices.framework/Versions/A/MobileSystemServices
+dyld[18597]: <75A1B8E0-F913-33B4-AF2D-41689C99118B> /System/Library/PrivateFrameworks/ConfigProfileHelper.framework/Versions/A/ConfigProfileHelper
+dyld[18597]: <9B506B48-201C-3617-B175-F4FF5CCD0F29> /System/Library/PrivateFrameworks/CoreAnalytics.framework/Versions/A/CoreAnalytics
+dyld[18597]: <3DE8B7BC-B0C6-3A0B-AE03-C03A9ADE6F0B> /System/Library/PrivateFrameworks/AppleSauce.framework/Versions/A/AppleSauce
+dyld[18597]: <17112FFD-38B7-3AE0-8BA8-712F411881B3> /System/Library/PrivateFrameworks/LanguageModeling.framework/Versions/A/LanguageModeling
+dyld[18597]: <19527623-6844-3A3B-8834-22756E61B643> /usr/lib/libxslt.1.dylib
+dyld[18597]: <33C650BD-34BB-3EB0-9D53-5088A9923E25> /usr/lib/libcmph.dylib
+dyld[18597]: <54E4C718-1890-3946-B184-20D752443718> /System/Library/PrivateFrameworks/CoreEmoji.framework/Versions/A/CoreEmoji
+dyld[18597]: <8FEA83FA-B740-365A-9B86-58387AB35FA0> /System/Library/PrivateFrameworks/LinguisticData.framework/Versions/A/LinguisticData
+dyld[18597]: <E05E8F32-5625-3856-92E6-A3883ED6D471> /System/Library/PrivateFrameworks/Lexicon.framework/Versions/A/Lexicon
+dyld[18597]: <AEA11273-BFDB-37A4-8244-9D973CCF15D9> /System/Library/PrivateFrameworks/BackgroundTaskManagement.framework/Versions/A/BackgroundTaskManagement
+dyld[18597]: <E2CBFE03-3A04-37F9-99D3-E96E5D8D5666> /usr/lib/libTLE.dylib
+dyld[18597]: <C577D979-1DC2-3E84-AD8E-CE237E835BAF> /System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices
+dyld[18597]: <FDC3C9F5-51DB-3AC8-81DA-CC9E19958B29> /System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics
+dyld[18597]: <0A16ED1B-C27C-362B-B868-B199EF5AD2F7> /System/Library/Frameworks/CoreText.framework/Versions/A/CoreText
+dyld[18597]: <F474EB8C-596A-39DE-AF02-E14E2459274E> /System/Library/Frameworks/ImageIO.framework/Versions/A/ImageIO
+dyld[18597]: <A2D85652-F36F-3185-93A4-8A413994404C> /System/Library/Frameworks/ColorSync.framework/Versions/A/ColorSync
+dyld[18597]: <20BC0059-C0CF-3CB7-BFF2-4AF4A46B9A73> /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/ATS.framework/Versions/A/ATS
+dyld[18597]: <AB1464A5-20E6-3C95-8548-1C03866FB283> /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/HIServices.framework/Versions/A/HIServices
+dyld[18597]: <EB9ACEFA-8DA0-3D43-A020-436EB558A55C> /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/PrintCore.framework/Versions/A/PrintCore
+dyld[18597]: <51C3B8A6-AB5A-362C-A16E-6A28552D7E3D> /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/QD.framework/Versions/A/QD
+dyld[18597]: <0C278563-9E72-38D2-9A4B-89BC774E0106> /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/ColorSyncLegacy.framework/Versions/A/ColorSyncLegacy
+dyld[18597]: <28D3EE05-0AE8-336D-B1EA-51481A40ADA1> /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/SpeechSynthesis.framework/Versions/A/SpeechSynthesis
+dyld[18597]: <96676A53-B1E0-3D7E-B98B-B73873CD1880> /System/Library/PrivateFrameworks/SkyLight.framework/Versions/A/SkyLight
+dyld[18597]: <E72D838D-6B86-3756-8C6F-3743B45D135D> /System/Library/PrivateFrameworks/FontServices.framework/libFontParser.dylib
+dyld[18597]: <AAF3F8D3-CAF8-331B-9268-4E5A50B85247> /System/Library/PrivateFrameworks/RunningBoardServices.framework/Versions/A/RunningBoardServices
+dyld[18597]: <EFF13F2D-1DFC-3BB5-AAA3-1701BB07FD4B> /System/Library/PrivateFrameworks/IOSurfaceAccelerator.framework/Versions/A/IOSurfaceAccelerator
+dyld[18597]: <26D9D5E9-E9BB-327E-9ECC-3341A164BFD7> /System/Library/PrivateFrameworks/WatchdogClient.framework/Versions/A/WatchdogClient
+dyld[18597]: <D2BEF1C5-2028-369B-BF5F-C7E0C962662B> /System/Library/Frameworks/CoreDisplay.framework/Versions/A/CoreDisplay
+dyld[18597]: <7A87E668-9ED8-3B36-8ED3-23305CB791C0> /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia
+dyld[18597]: <0A7853CE-21E3-33F9-9940-D9B0F7BD9A4A> /System/Library/PrivateFrameworks/IOAccelerator.framework/Versions/A/IOAccelerator
+dyld[18597]: <2BAB169C-42DA-36E3-955A-F30B709EC2AD> /System/Library/Frameworks/Metal.framework/Versions/A/Metal
+dyld[18597]: <23A7C243-4552-3F81-B4F7-B9723EE40A45> /System/Library/Frameworks/CoreVideo.framework/Versions/A/CoreVideo
+dyld[18597]: <3666089A-6A28-381B-A69C-98E10867598B> /System/Library/Frameworks/MetalPerformanceShaders.framework/Versions/A/MetalPerformanceShaders
+dyld[18597]: <83D12FA6-0922-3461-9CBC-9B705828B846> /System/Library/PrivateFrameworks/MultitouchSupport.framework/Versions/A/MultitouchSupport
+dyld[18597]: <CF853BBD-01B6-3F46-ADA1-EC70FD2DC9DC> /System/Library/Frameworks/QuartzCore.framework/Versions/A/QuartzCore
+dyld[18597]: <B060C5C6-0C27-30E7-A378-A79C1F9D73EA> /System/Library/Frameworks/VideoToolbox.framework/Versions/A/VideoToolbox
+dyld[18597]: <F90AF017-14E4-3342-B9CA-6C08072405DC> /System/Library/PrivateFrameworks/BaseBoard.framework/Versions/A/BaseBoard
+dyld[18597]: <5EA31AB4-5413-38B4-BA31-F802E9A003C6> /System/Library/PrivateFrameworks/AppleJPEG.framework/Versions/A/AppleJPEG
+dyld[18597]: <17A30CCE-FF07-3D11-803C-4DF88E8A5265> /usr/lib/libexpat.1.dylib
+dyld[18597]: <411F2DDB-D104-3556-906D-2431EF373C28> /System/Library/Frameworks/ImageIO.framework/Versions/A/Resources/libPng.dylib
+dyld[18597]: <152A482C-B51E-3E94-B0A8-91C8FD177A78> /System/Library/Frameworks/ImageIO.framework/Versions/A/Resources/libTIFF.dylib
+dyld[18597]: <DDC789C7-6BC9-3231-98F1-B847E07ABD7D> /System/Library/Frameworks/ImageIO.framework/Versions/A/Resources/libGIF.dylib
+dyld[18597]: <075720A6-E6B1-3172-880B-B0750121F627> /System/Library/Frameworks/ImageIO.framework/Versions/A/Resources/libJP2.dylib
+dyld[18597]: <CC3D100A-F59B-3AB7-90D8-617B22643512> /usr/lib/libate.dylib
+dyld[18597]: <8B55537E-657B-3CF5-84BC-2967EB367245> /System/Library/Frameworks/ImageIO.framework/Versions/A/Resources/libJPEG.dylib
+dyld[18597]: <3B154AEA-01FA-3517-B595-CAF88E2B0656> /System/Library/Frameworks/ImageIO.framework/Versions/A/Resources/libRadiance.dylib
+dyld[18597]: <9088F5DF-F41E-3324-878C-7C40C5F064FD> /System/Library/PrivateFrameworks/GPUWrangler.framework/Versions/A/GPUWrangler
+dyld[18597]: <FDE4E3A0-490C-3462-823A-C9455D43367B> /System/Library/PrivateFrameworks/IOPresentment.framework/Versions/A/IOPresentment
+dyld[18597]: <1CD33E61-B20E-37D0-BF4C-9C313440900F> /System/Library/PrivateFrameworks/DSExternalDisplay.framework/Versions/A/DSExternalDisplay
+dyld[18597]: <78E06653-715E-36E1-A49A-C9104A0A1032> /System/Library/PrivateFrameworks/GPUCompiler.framework/Versions/31001/Libraries/libllvm-flatbuffers.dylib
+dyld[18597]: <75A8B838-5345-3BC0-B200-E32FB8BC8554> /System/Library/Frameworks/OpenGL.framework/Versions/A/Libraries/libCoreFSCache.dylib
+dyld[18597]: <10F90176-A9F4-3536-9248-2AB007A04970> /System/Library/PrivateFrameworks/GPUCompiler.framework/Versions/31001/Libraries/libGPUCompilerUtils.dylib
+dyld[18597]: <71DE8CFA-A377-3B68-8EF8-D197197DFC00> /System/Library/PrivateFrameworks/CMCaptureCore.framework/Versions/A/CMCaptureCore
+dyld[18597]: <A4A8EC55-1A9A-394D-9C23-089BB025E2AE> /usr/lib/libspindump.dylib
+dyld[18597]: <4C6D842E-31F6-30CA-984E-6281D387FE72> /System/Library/Frameworks/CoreAudio.framework/Versions/A/CoreAudio
+dyld[18597]: <740D9B87-0CC4-38DA-8C8F-23F866BA0A00> /System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/ExtensionFoundation
+dyld[18597]: <E2377CCA-A763-3AD9-964E-F7FCC6C1B8BC> /System/Library/PrivateFrameworks/CoreTime.framework/Versions/A/CoreTime
+dyld[18597]: <63AF4E94-1463-30AC-90BC-EA13FB2B8F56> /System/Library/PrivateFrameworks/AppServerSupport.framework/Versions/A/AppServerSupport
+dyld[18597]: <9E89D0BC-6941-39BD-A400-987EE4AF7288> /System/Library/PrivateFrameworks/perfdata.framework/Versions/A/perfdata
+dyld[18597]: <B130545C-372F-3AC3-873D-7C4036801345> /System/Library/PrivateFrameworks/AudioToolboxCore.framework/Versions/A/AudioToolboxCore
+dyld[18597]: <D793971D-25BE-323D-83A4-CC72FADAFE8D> /System/Library/PrivateFrameworks/caulk.framework/Versions/A/caulk
+dyld[18597]: <47357360-75D2-37ED-BEB3-4F7DC8D17755> /usr/lib/libAudioStatistics.dylib
+dyld[18597]: <B7C0C806-ACCA-3C98-94D4-C6E8283FACDC> /System/Library/PrivateFrameworks/SystemPolicy.framework/Versions/A/SystemPolicy
+dyld[18597]: <F6CC5D1E-7EE4-31E1-96AA-C7F6B89E5B98> /usr/lib/libSMC.dylib
+dyld[18597]: <73C9204E-07EF-3E4D-8401-3516BFC38586> /System/Library/Frameworks/CoreMIDI.framework/Versions/A/CoreMIDI
+dyld[18597]: <6D8A1FFD-3BD6-3050-8D96-CDFE68EB973C> /usr/lib/libAudioToolboxUtility.dylib
+dyld[18597]: <A4BDFF57-307A-38D3-A7B6-BC9F9C944AA0> /System/Library/PrivateFrameworks/OSAServicesClient.framework/Versions/A/OSAServicesClient
+dyld[18597]: <084992D4-46BD-362E-9B53-15CFE3CB153F> /usr/lib/libperfcheck.dylib
+dyld[18597]: <6722746E-C383-35A7-84AA-F035AE585DAF> /System/Library/PrivateFrameworks/PlugInKit.framework/Versions/A/PlugInKit
+dyld[18597]: <59764C2E-46C0-30FB-B077-1861BCF6A13A> /System/Library/PrivateFrameworks/AssertionServices.framework/Versions/A/AssertionServices
+dyld[18597]: <B37B4068-1E62-30D0-AF3E-DD1A3C1AC2CB> /System/Library/Frameworks/OpenGL.framework/Versions/A/OpenGL
+dyld[18597]: <4C7DD63C-6B9E-3F8F-9F2F-7D1949DD94C0> /System/Library/Frameworks/OpenGL.framework/Versions/A/Libraries/libGLU.dylib
+dyld[18597]: <B6E4D423-0EEF-3DFD-AFC5-4E4EE680D52B> /System/Library/Frameworks/OpenGL.framework/Versions/A/Libraries/libGFXShared.dylib
+dyld[18597]: <29942D11-A1DC-33A3-8F20-B57ABA0D925D> /System/Library/Frameworks/OpenGL.framework/Versions/A/Libraries/libGL.dylib
+dyld[18597]: <333E34E8-D0AD-3BA8-859F-C9E49E2B3BF3> /System/Library/Frameworks/OpenGL.framework/Versions/A/Libraries/libGLImage.dylib
+dyld[18597]: <F79C4C41-AA2F-39A1-8719-642DD101BE22> /System/Library/Frameworks/OpenGL.framework/Versions/A/Libraries/libCVMSPluginSupport.dylib
+dyld[18597]: <FB664621-26AE-3F46-8F5A-DD5D890A5CE7> /usr/lib/libRosetta.dylib
+dyld[18597]: <D10AE90B-B0E0-3A07-B6AC-78EE8A940526> /System/Library/Frameworks/OpenGL.framework/Versions/A/Libraries/libCoreVMClient.dylib
+dyld[18597]: <315E13C7-26D8-3553-B717-53AC0D0551BA> /System/Library/Frameworks/MetalPerformanceShaders.framework/Versions/A/Frameworks/MPSCore.framework/Versions/A/MPSCore
+dyld[18597]: <96288960-0947-39B4-A0C8-D15D21279024> /System/Library/Frameworks/MetalPerformanceShaders.framework/Versions/A/Frameworks/MPSImage.framework/Versions/A/MPSImage
+dyld[18597]: <BDB06F82-0AF0-33AC-B92D-A0124C345C6D> /System/Library/Frameworks/MetalPerformanceShaders.framework/Versions/A/Frameworks/MPSNeuralNetwork.framework/Versions/A/MPSNeuralNetwork
+dyld[18597]: <5A6C9771-2CC0-3B76-98D4-6607883B9538> /System/Library/Frameworks/MetalPerformanceShaders.framework/Versions/A/Frameworks/MPSMatrix.framework/Versions/A/MPSMatrix
+dyld[18597]: <38E41677-8870-3348-8F2A-4D85912E7572> /System/Library/Frameworks/MetalPerformanceShaders.framework/Versions/A/Frameworks/MPSRayIntersector.framework/Versions/A/MPSRayIntersector
+dyld[18597]: <2DAA4967-9285-3E4C-84B9-655E0D74D77C> /System/Library/Frameworks/MetalPerformanceShaders.framework/Versions/A/Frameworks/MPSNDArray.framework/Versions/A/MPSNDArray
+dyld[18597]: <D3E130C6-EDB3-3020-A156-D18220717064> /System/Library/Frameworks/MetalPerformanceShaders.framework/Versions/A/Frameworks/MPSFunctions.framework/Versions/A/MPSFunctions
+dyld[18597]: <254E6227-786F-37A6-9931-387244AB5F9A> /System/Library/PrivateFrameworks/MetalTools.framework/Versions/A/MetalTools
+dyld[18597]: <710CC45C-FCEE-3D94-8EE9-A446E1532B8E> /System/Library/PrivateFrameworks/AggregateDictionary.framework/Versions/A/AggregateDictionary
+dyld[18597]: <13E3F4E9-9B2A-38A4-89F8-AD2095F52B72> /usr/lib/libIOReport.dylib
+dyld[18597]: <780B768C-4B54-36C3-AC8E-9D6138C86592> /System/Library/Frameworks/CoreImage.framework/Versions/A/CoreImage
+dyld[18597]: <462D4F65-60CB-3D47-B960-FD29C45EB1EA> /System/Library/PrivateFrameworks/ASEProcessing.framework/Versions/A/ASEProcessing
+dyld[18597]: <2A3A90EF-B178-3C59-98EB-666C6A1BE544> /System/Library/PrivateFrameworks/PhotosensitivityProcessing.framework/Versions/A/PhotosensitivityProcessing
+dyld[18597]: <77E72764-8F14-342E-A33C-1AA3588A24F9> /System/Library/PrivateFrameworks/GraphVisualizer.framework/Versions/A/GraphVisualizer
+dyld[18597]: <82C05A20-2C8B-30CA-9F1F-8AA0C73525E7> /System/Library/PrivateFrameworks/FontServices.framework/Versions/A/FontServices
+dyld[18597]: <198098B2-9212-30A4-BDE3-9CCB49B56356> /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+dyld[18597]: <B6CCF813-86C2-3E9B-A5E8-CDBAC9DAFD05> /System/Library/PrivateFrameworks/OTSVG.framework/Versions/A/OTSVG
+dyld[18597]: <1AE72D0F-73B0-3A9D-8D8E-D5140F037741> /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/ATS.framework/Versions/A/Resources/libFontRegistry.dylib
+dyld[18597]: <483DEB04-F841-3EEF-9F11-52D32721E2E1> /System/Library/PrivateFrameworks/FontServices.framework/libhvf.dylib
+dyld[18597]: <E377092A-9CBD-380E-AA5D-9878E5A4E6FB> /System/Library/PrivateFrameworks/FontServices.framework/libXTFontStaticRegistryData.dylib
+dyld[18597]: <D9532F3F-8DE9-3947-9315-0EDC29F93891> /usr/lib/swift/libswiftMetal.dylib
+dyld[18597]: <337BEB90-AF70-36BA-B683-9C3382B24653> /usr/lib/swift/libswiftsimd.dylib
+dyld[18597]: <D59E4582-E2E9-3A04-8240-06357816903C> /System/Library/PrivateFrameworks/VideoToolboxParavirtualizationSupport.framework/Versions/A/VideoToolboxParavirtualizationSupport
+dyld[18597]: <FE89E886-CDB0-3CAF-979A-9E38764C4F0B> /System/Library/PrivateFrameworks/AppleVA.framework/Versions/A/AppleVA
+dyld[18597]: <F5CF3FB0-C0F0-373B-A389-036A567B19AC> /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/ATSUI.framework/Versions/A/ATSUI
+dyld[18597]: <33ADBC73-7355-35D2-A639-7E7C1C04AA60> /usr/lib/libcups.2.dylib
+dyld[18597]: <46D89D8B-5AC1-3151-BF3E-1FB71C7DBC2F> /System/Library/Frameworks/Kerberos.framework/Versions/A/Kerberos
+dyld[18597]: <04A66201-3864-3A1B-9D57-49FF9E6974CD> /System/Library/Frameworks/GSS.framework/Versions/A/GSS
+dyld[18597]: <4F634BA6-D08F-314B-9FE3-1A742F69FF8D> /usr/lib/libresolv.9.dylib
+dyld[18597]: <5CF43D99-D4C6-3956-AF9B-265366E88252> /System/Library/PrivateFrameworks/Heimdal.framework/Versions/A/Heimdal
+dyld[18597]: <44F42A1C-D4AF-3CB8-AA60-A22B93A77E75> /System/Library/Frameworks/Kerberos.framework/Versions/A/Libraries/libHeimdalProxy.dylib
+dyld[18597]: <A9DB1E80-07F9-36C4-85E5-4B5C3AB01491> /System/Library/PrivateFrameworks/CommonAuth.framework/Versions/A/CommonAuth
+dyld[18597]: <ED96D21E-C06D-3103-9D1F-5B6F4F6DBC15> /System/Library/Frameworks/AVFAudio.framework/Versions/A/AVFAudio
+dyld[18597]: <4EFF0CCF-30A9-3325-BB79-0947C8360B39> /System/Library/PrivateFrameworks/AXCoreUtilities.framework/Versions/A/AXCoreUtilities
+dyld[18597]: <BEF3C5CF-2A8D-3FED-8859-E9E4AEB84FA4> /System/Library/Frameworks/AudioToolbox.framework/Versions/A/AudioToolbox
+dyld[18597]: <946D8043-F693-3762-BE95-AD647C0D5BBF> /System/Library/PrivateFrameworks/AudioSession.framework/Versions/A/AudioSession
+dyld[18597]: <768098BA-02A5-341B-AD79-DEADD377CAFD> /System/Library/Frameworks/IOBluetooth.framework/Versions/A/IOBluetooth
+dyld[18597]: <1CE3941F-B96B-3265-8438-F73138D3E9D1> /System/Library/PrivateFrameworks/MediaExperience.framework/Versions/A/MediaExperience
+dyld[18597]: <37A87337-1111-39E3-AD69-02298A9D3685> /System/Library/PrivateFrameworks/AudioSession.framework/libSessionUtility.dylib
+dyld[18597]: <615ED68A-1FF5-3EAB-84BE-0BA8A3BA438A> /System/Library/PrivateFrameworks/AudioResourceArbitration.framework/Versions/A/AudioResourceArbitration
+dyld[18597]: <16258A6C-CA4B-3125-8445-488B55041765> /System/Library/PrivateFrameworks/PowerLog.framework/Versions/A/PowerLog
+dyld[18597]: <942AA4B8-655F-3E1E-8DE6-FF9E86BF9AE9> /System/Library/Frameworks/CoreData.framework/Versions/A/CoreData
+dyld[18597]: <9AF6FF93-BA86-3891-81D7-F1E741E0D0AA> /System/Library/Frameworks/CoreBluetooth.framework/Versions/A/CoreBluetooth
+dyld[18597]: <C95E9414-392C-3796-AD62-0CDA8CC96FB5> /System/Library/Frameworks/AudioUnit.framework/Versions/A/AudioUnit
+dyld[18597]: <43355267-36E8-3D1F-A37C-101A6C811215> /System/Library/PrivateFrameworks/CoreUtils.framework/Versions/A/CoreUtils
+dyld[18597]: <1595C0BF-F7AE-37A9-A4EB-C9496318C4CC> /System/Library/PrivateFrameworks/CoreUtilsExtras.framework/Versions/A/CoreUtilsExtras
+dyld[18597]: <990ACF94-FB90-3108-8A4C-31AFAF470AC1> /System/Library/PrivateFrameworks/IO80211.framework/Versions/A/IO80211
+dyld[18597]: <BD12C6EA-F028-3ADB-83E3-B954D80095E5> /System/Library/PrivateFrameworks/MobileKeyBag.framework/Versions/A/MobileKeyBag
+dyld[18597]: <9B464A88-091D-37FC-AFB8-4ACA381E76F9> /private/var/jb/Library/Frameworks/CydiaSubstrate.framework/CydiaSubstrate
+dyld[18597]: <2E0D8A53-9FDD-3289-81BE-069BB13931A1> /usr/lib/swift/libswiftFoundation.dylib
+dyld[18597]: <CE2B5551-857F-3EDD-9E4F-435215CC8C27> /System/Library/PrivateFrameworks/IOGPU.framework/Versions/A/IOGPU
+2026-12-25 22:00:03.828858+0800 say[18597:12524725] [User Defaults] Could not connect to cfprefsd. No CFPreferences/NSUserDefaults changes will be saved
+2026-12-25 22:00:03.832667+0800 say[18597:12524725] [plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x11d716630> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+dyld[18597]: <225C9E4D-AA87-3B66-A561-EEAB7F509022> /System/Library/PrivateFrameworks/TextToSpeech.framework/Versions/A/TextToSpeech
+dyld[18597]: <6EEEB360-3F66-3B28-89EF-11F92A6BCA3C> /System/Library/PrivateFrameworks/AXAssetLoader.framework/Versions/A/AXAssetLoader
+dyld[18597]: <02F8AA15-0DBD-3EC9-A570-F99C3D0305D7> /usr/lib/libAccessibility.dylib
+dyld[18597]: <5177D485-5F8C-3D5E-A88C-243DD94509AA> /System/Library/PrivateFrameworks/SiriTTSService.framework/Versions/A/SiriTTSService
+dyld[18597]: <D0ADEA26-5350-3735-AF36-ACCE15ED7731> /System/Library/PrivateFrameworks/MobileAsset.framework/Versions/A/MobileAsset
+dyld[18597]: <4040DA79-1357-345B-BE97-FF324A1EA54D> /System/Library/Frameworks/AVFoundation.framework/Versions/A/AVFoundation
+dyld[18597]: <E7017126-DE92-314D-AB7A-F2A2EDFF7FFE> /System/Library/PrivateFrameworks/SSMLServices.framework/Versions/A/SSMLServices
+dyld[18597]: <2124BAF0-98E1-34D2-B7A0-23F364EE9256> /System/Library/Frameworks/MediaAccessibility.framework/Versions/A/MediaAccessibility
+dyld[18597]: <E9DAA723-549F-38F1-A512-E8730C290F9B> /usr/lib/libtailspin.dylib
+dyld[18597]: <1CF5A927-F573-30B8-BEF4-2E17CC4C0329> /System/Library/PrivateFrameworks/UnifiedAssetFramework.framework/Versions/A/UnifiedAssetFramework
+dyld[18597]: <0BA9EBC7-8E02-3D6F-B055-D4DB037B3FB2> /System/Library/PrivateFrameworks/Osprey.framework/Versions/A/Osprey
+dyld[18597]: <03B950D1-EED4-3FE6-B76B-8417AC09C14E> /System/Library/PrivateFrameworks/SiriTTS.framework/Versions/A/SiriTTS
+dyld[18597]: <1166FBBA-F78A-3883-AA4F-EA982BD4546E> /System/Library/Frameworks/CryptoKit.framework/Versions/A/CryptoKit
+dyld[18597]: <6A87AFA6-61F4-3A35-A26E-FAC61E3EC343> /System/Library/PrivateFrameworks/FeatureFlags.framework/Versions/A/FeatureFlags
+dyld[18597]: <713BE652-A1B0-3077-857D-B28FE66726E0> /System/Library/PrivateFrameworks/SAObjects.framework/Versions/A/SAObjects
+dyld[18597]: <5F1FD23A-7BE6-3C4B-89A8-1FCFCA7F0F9B> /System/Library/PrivateFrameworks/SiriAnalytics.framework/Versions/A/SiriAnalytics
+dyld[18597]: <858A2DD4-B65F-3048-A3E5-33C74AF062DE> /System/Library/PrivateFrameworks/SiriInstrumentation.framework/Versions/A/SiriInstrumentation
+dyld[18597]: <A0B76214-9287-352E-9035-0DCE89FEE908> /System/Library/PrivateFrameworks/SiriPowerInstrumentation.framework/Versions/A/SiriPowerInstrumentation
+dyld[18597]: <B20611EF-AEA3-3DE0-815D-D905ACF1998E> /System/Library/PrivateFrameworks/Trial.framework/Versions/A/Trial
+dyld[18597]: <8C6B2391-127A-32EB-85CD-5AA78DB10766> /System/Library/PrivateFrameworks/TrialProto.framework/Versions/A/TrialProto
+dyld[18597]: <4137CD39-9CE2-3136-AF2D-BE6A08D6F426> /usr/lib/swift/libswiftAVFoundation.dylib
+dyld[18597]: <9D4A9551-A08A-3E21-8A5E-8E5DFCC48924> /usr/lib/swift/libswiftAccelerate.dylib
+dyld[18597]: <2C763DC1-1ABA-3421-8044-772B26710507> /usr/lib/swift/libswiftCoreAudio.dylib
+dyld[18597]: <E443730C-44A4-34EE-8793-9CEAEFDC1A0D> /usr/lib/swift/libswiftCoreMIDI.dylib
+dyld[18597]: <3E00C712-6EB3-38A4-9720-0AA7E211F8C7> /usr/lib/swift/libswiftCoreMedia.dylib
+dyld[18597]: <45EF5B78-7AE8-3262-BB5D-0047E52840E8> /usr/lib/swift/libswiftQuartzCore.dylib
+dyld[18597]: <C2EBF905-EE8A-3E62-8A7C-F36B02B9F021> /usr/lib/swift/libswiftUniformTypeIdentifiers.dylib
+dyld[18597]: <CD71399E-507F-32E0-A1F3-830F471FE6D2> /System/Library/PrivateFrameworks/MSUDataAccessor.framework/Versions/A/MSUDataAccessor
+dyld[18597]: <642C7EC5-611B-3444-B62A-B429B120CEB5> /System/Library/PrivateFrameworks/TailspinSymbolication.framework/Versions/A/TailspinSymbolication
+dyld[18597]: <C9971D46-FA6E-3D81-8DDD-9279A4445624> /System/Library/PrivateFrameworks/Darwinup.framework/Versions/A/Darwinup
+dyld[18597]: <D5DF5131-B4F0-3817-A141-E9A44572E014> /System/Library/PrivateFrameworks/LoggingSupport.framework/Versions/A/LoggingSupport
+dyld[18597]: <2C23D9AE-210C-3F1F-9578-FADB1DDF2907> /System/Library/PrivateFrameworks/SignpostSupport.framework/Versions/A/SignpostSupport
+dyld[18597]: <1C911F1E-90BD-3556-9CD6-DBA83444166E> /System/Library/PrivateFrameworks/FeatureFlagsSupport.framework/Versions/A/FeatureFlagsSupport
+dyld[18597]: <3A927CF1-3B50-33DD-9D9B-746014C464EE> /System/Library/PrivateFrameworks/ktrace.framework/Versions/A/ktrace
+dyld[18597]: <F2D6315F-ADDA-3E78-9C4F-FF4803892216> /System/Library/PrivateFrameworks/SampleAnalysis.framework/Versions/A/SampleAnalysis
+dyld[18597]: <5E47C34C-9BA5-34EC-8D5C-760733FFBDA0> /System/Library/PrivateFrameworks/kperfdata.framework/Versions/A/kperfdata
+dyld[18597]: <5FAD0311-50A9-3D3D-93D5-4D2AB899D770> /usr/lib/libdscsym.dylib
+dyld[18597]: <41A054A0-86D6-3BF3-A6BB-BABC2F298538> /usr/lib/libpartition2_dynamic.dylib
+dyld[18597]: <4980786D-370C-3E02-B626-20B55916A9EB> /usr/lib/libbootpolicy.dylib
+dyld[18597]: <58A85202-E2E4-3D90-92BE-1BDDFAC7C7A3> /System/Library/PrivateFrameworks/DebugSymbols.framework/Versions/A/DebugSymbols
+dyld[18597]: <31249F42-CB9E-3CA7-AB6B-183F5A9CD78B> /System/Library/PrivateFrameworks/CoreSymbolication.framework/Versions/A/CoreSymbolication
+dyld[18597]: <343B3E76-EF1D-3B5C-8A3B-429952AF9E5E> /System/Library/PrivateFrameworks/kperf.framework/Versions/A/kperf
+dyld[18597]: <150A524A-2870-302C-8A83-F6C0C257ED04> /System/Library/PrivateFrameworks/RemoteServiceDiscovery.framework/Versions/A/RemoteServiceDiscovery
+dyld[18597]: <5D4A0A3E-5865-3C29-A1AB-CE2FD652570F> /System/Library/PrivateFrameworks/RemoteXPC.framework/Versions/A/RemoteXPC
+dyld[18597]: <38B32BC2-4ACA-3F77-AEA1-2632AFE53122> /usr/lib/swift/libswiftOSLog.dylib
+dyld[18597]: <DB1E557F-750A-3796-917C-0EC20C9106BC> /System/Library/Frameworks/OSLog.framework/Versions/A/OSLog
+dyld[18597]: <DE20BE8F-B29C-3641-9C3F-C4753B1FE66B> /System/Library/PrivateFrameworks/Symbolication.framework/Versions/A/Symbolication
+dyld[18597]: <86B5DB81-ADFB-3566-88E3-19CCD2E542DA> /System/Library/PrivateFrameworks/BulkSymbolication.framework/Versions/A/BulkSymbolication
+dyld[18597]: <05573EE4-77F1-3A87-B1FB-751D5AE388A4> /System/Library/PrivateFrameworks/CrashReporterSupport.framework/Versions/A/CrashReporterSupport
+dyld[18597]: <4EBDD521-38B2-3735-8DE9-47873B853986> /System/Library/PrivateFrameworks/MallocStackLogging.framework/Versions/A/MallocStackLogging
+dyld[18597]: <7E4D86A8-034D-3E77-B833-3654E42E9D91> /System/Library/PrivateFrameworks/OSAnalytics.framework/Versions/A/OSAnalytics
+dyld[18597]: <CC5CBD7E-55F9-3561-9B5C-C3CA8FA61972> /System/Library/PrivateFrameworks/SoftwareUpdateCoreSupport.framework/Versions/A/SoftwareUpdateCoreSupport
+dyld[18597]: <3658B44D-6DCC-37F5-987F-74BA9A6AEE68> /System/Library/PrivateFrameworks/SoftwareUpdateCoreConnect.framework/Versions/A/SoftwareUpdateCoreConnect
+dyld[18597]: <347B71DF-0056-3AB3-A68C-B3B44AAFC504> /System/Library/PrivateFrameworks/StreamingZip.framework/Versions/A/StreamingZip
+dyld[18597]: <AD50AF42-27B3-32F4-AB43-E70E115EB7BA> /System/Library/PrivateFrameworks/FeedbackLogger.framework/Versions/A/FeedbackLogger
+dyld[18597]: <77EF884A-5EB1-3F5E-A12A-4755BCF26904> /System/Library/PrivateFrameworks/AppSupport.framework/Versions/A/AppSupport
+dyld[18597]: <24F31F21-7590-362D-8209-2FECA653CC5F> /System/Library/PrivateFrameworks/CorePhoneNumbers.framework/Versions/A/CorePhoneNumbers
+dyld[18597]: <11891727-AAEC-321A-855E-1B486883A12F> /System/Library/PrivateFrameworks/ProactiveSupport.framework/Versions/A/ProactiveSupport
+dyld[18597]: <B0BDE245-260C-38E1-B5D0-B85BCB43A55E> /System/Library/PrivateFrameworks/ProactiveEventTracker.framework/Versions/A/ProactiveEventTracker
+dyld[18597]: <802AFB6A-7D02-3FB3-9909-C046833C0B61> /System/Library/PrivateFrameworks/InternationalTextSearch.framework/Versions/A/InternationalTextSearch
+dyld[18597]: <27F3D8B0-EF2B-33C0-83F4-B3ACEEA1BA08> /System/Library/PrivateFrameworks/RTCReporting.framework/Versions/A/RTCReporting
+dyld[18597]: <57A34E64-89B0-357F-9701-A9B2E3F83A09> /System/Library/PrivateFrameworks/InternalSwiftProtobuf.framework/Versions/A/InternalSwiftProtobuf
+dyld[18597]: <CB2DB131-70EE-31AE-9B48-2DD6AEDC6C05> /System/Library/PrivateFrameworks/Espresso.framework/Versions/A/Espresso
+dyld[18597]: <1612CA65-0E65-30F7-949C-9B64EAE3700D> /System/Library/Frameworks/CoreML.framework/Versions/A/CoreML
+dyld[18597]: <2D3D4644-7476-31B8-85B0-FD01B91635C2> /usr/lib/libedit.3.dylib
+dyld[18597]: <819F9C94-04B6-374A-852E-4309091A1503> /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore
+dyld[18597]: <BE0BE160-6F1E-3AD8-8B26-D98EABA5E0C8> /System/Library/PrivateFrameworks/AVFCapture.framework/Versions/A/AVFCapture
+dyld[18597]: <10CF1690-1739-3FDE-A149-8D1732978BE6> /System/Library/PrivateFrameworks/InternationalSupport.framework/Versions/A/InternationalSupport
+dyld[18597]: <B6A3DB77-D326-3E0A-B1EB-95BDDF77AA57> /System/Library/PrivateFrameworks/AirPlaySync.framework/Versions/A/AirPlaySync
+dyld[18597]: <DDBDDD7B-EAA5-3316-B222-1D2135398410> /System/Library/Frameworks/MediaToolbox.framework/Versions/A/MediaToolbox
+dyld[18597]: <F9139C2F-61F3-3151-9912-10A28D0565F3> /System/Library/PrivateFrameworks/CoreAVCHD.framework/Versions/A/CoreAVCHD
+dyld[18597]: <CA9F1535-8FB1-31D9-AF1D-1FA13E361964> /System/Library/PrivateFrameworks/Mangrove.framework/Versions/A/Mangrove
+dyld[18597]: <F0B49B0A-5D45-39AE-8B48-E7D320DDD02F> /System/Library/PrivateFrameworks/CMPhoto.framework/Versions/A/CMPhoto
+dyld[18597]: <A53184D7-46B7-3E18-9E57-8ADB9EF82364> /System/Library/PrivateFrameworks/CoreAUC.framework/Versions/A/CoreAUC
+dyld[18597]: <3D3C8A5B-AA78-344D-8928-D3221252395F> /System/Library/PrivateFrameworks/CMImaging.framework/Versions/A/CMImaging
+dyld[18597]: <C9642139-B08E-3FC6-ADF9-9082C239150A> /System/Library/PrivateFrameworks/Quagga.framework/Versions/A/Quagga
+dyld[18597]: <1C216272-81EC-3D1D-B691-E4CF6A526C87> /System/Library/PrivateFrameworks/CMCapture.framework/Versions/A/CMCapture
+dyld[18597]: <43927A9E-F222-3D4C-B950-4CA3BABD9B3D> /System/Library/Frameworks/CoreMediaIO.framework/Versions/A/CoreMediaIO
+dyld[18597]: <66D65142-8AFE-34C0-9036-F2AA888A6F08> /System/Library/PrivateFrameworks/FrontBoardServices.framework/Versions/A/FrontBoardServices
+dyld[18597]: <44CB61CE-2058-35F5-859C-0CE9BDC5244F> /System/Library/PrivateFrameworks/BoardServices.framework/Versions/A/BoardServices
+dyld[18597]: <679EFF0D-272E-3D12-B11E-4C64DF7E8D48> /System/Library/PrivateFrameworks/BackBoardServices.framework/Versions/A/BackBoardServices
+dyld[18597]: <CB709EF6-D095-3B99-B436-0071A9F905FF> /System/Library/PrivateFrameworks/ANECompiler.framework/Versions/A/ANECompiler
+dyld[18597]: <D4D000F9-3F73-3DC4-A18D-B2D41BE8EF2E> /System/Library/PrivateFrameworks/AppleNeuralEngine.framework/Versions/A/AppleNeuralEngine
+dyld[18597]: <5658E520-D755-3507-AF08-7F141210C533> /System/Library/Frameworks/MetalPerformanceShadersGraph.framework/Versions/A/MetalPerformanceShadersGraph
+dyld[18597]: <2E5B2725-49AB-31A1-86F5-E2FB0A5173FB> /System/Library/PrivateFrameworks/MilAneflow.framework/Versions/A/MilAneflow
+dyld[18597]: <CB38D918-D13B-3ED6-BFCE-F71EF63D59B0> /System/Library/PrivateFrameworks/ANEServices.framework/Versions/A/ANEServices
+dyld[18597]: <540841C2-8B13-3BFD-B5E6-3928FA334BB1> /usr/lib/libsandbox.1.dylib
+dyld[18597]: <DC8426D3-876E-3170-8524-85A8AD321A32> /usr/lib/libMatch.1.dylib
+dyld[18597]: <A1B7BE90-EE67-35A8-A524-587D31D3A94A> /System/Library/Frameworks/MLCompute.framework/Versions/A/MLCompute
+dyld[18597]: <977E7CB6-6E6E-311B-A100-F24B90E3506A> /System/Library/Frameworks/CloudKit.framework/Versions/A/CloudKit
+dyld[18597]: <607DB955-3CFB-3062-8B66-7B82D3238BF9> /System/Library/PrivateFrameworks/MLAssetIO.framework/Versions/A/MLAssetIO
+dyld[18597]: <8E06978A-BFA1-37E3-B92C-B8DAA5612CC6> /System/Library/PrivateFrameworks/UserManagement.framework/Versions/A/UserManagement
+dyld[18597]: <84A5A9E8-0CBF-3CB9-B7C7-C9891D21EA1D> /System/Library/Frameworks/SharedWithYouCore.framework/Versions/A/SharedWithYouCore
+dyld[18597]: <F5A24311-C0D4-3B7E-A1AE-B29720A23CEF> /usr/lib/libBASupport.dylib
+dyld[18597]: <F023BBDD-6922-3D7F-91EF-EE28B35C382B> /System/Library/PrivateFrameworks/AppleAccount.framework/Versions/A/AppleAccount
+dyld[18597]: <50D4E468-5B9E-3D55-A8CF-BAE3D3C9B0A9> /System/Library/Frameworks/Accounts.framework/Versions/A/Accounts
+dyld[18597]: <652C3627-1E44-3629-A6B0-785B784DEAB9> /System/Library/PrivateFrameworks/ApplePushService.framework/Versions/A/ApplePushService
+dyld[18597]: <9376B020-AF87-3858-AD25-721A3A761520> /System/Library/PrivateFrameworks/C2.framework/Versions/A/C2
+dyld[18597]: <E9D8FA9B-E7C2-3038-8847-5BE447B49E15> /System/Library/Frameworks/CoreLocation.framework/Versions/A/CoreLocation
+dyld[18597]: <FC4DC723-F2DE-3715-B7B9-BDBE2F240105> /System/Library/PrivateFrameworks/CloudKitDistributedSync.framework/Versions/A/CloudKitDistributedSync
+dyld[18597]: <960B0BEA-74C4-3559-B928-C5D10562BE30> /System/Library/PrivateFrameworks/ProtectedCloudStorage.framework/Versions/A/ProtectedCloudStorage
+dyld[18597]: <3803BD43-7C3E-365A-8553-6E0D1596B491> /System/Library/Frameworks/PushKit.framework/Versions/A/PushKit
+dyld[18597]: <72DE2DB3-4CD6-32CC-A1F3-5E58A1483644> /System/Library/Frameworks/CoreTransferable.framework/Versions/A/CoreTransferable
+dyld[18597]: <16DAD8B8-359E-31B0-A52D-38E5D3F24368> /usr/lib/swift/libswiftCoreLocation.dylib
+dyld[18597]: <5379A4BA-A8EF-30D5-8644-02C2D99BD315> /System/Library/Frameworks/FileProvider.framework/Versions/A/FileProvider
+dyld[18597]: <4153B80F-4624-37A1-A250-1B1A76556ABE> /System/Library/PrivateFrameworks/GenerationalStorage.framework/Versions/A/GenerationalStorage
+dyld[18597]: <05EDDCB3-72C9-3FA6-B1F0-9137DAAB7622> /System/Library/PrivateFrameworks/SymptomDiagnosticReporter.framework/Versions/A/SymptomDiagnosticReporter
+dyld[18597]: <C76AB28E-02A7-3D20-A294-9DABB94C4313> /System/Library/PrivateFrameworks/DesktopServicesPriv.framework/Versions/A/DesktopServicesPriv
+dyld[18597]: <5D7A4FD7-3A3C-3D4C-B208-D52B7B3C201C> /System/Library/PrivateFrameworks/NetAuth.framework/Versions/A/NetAuth
+dyld[18597]: <3074748D-4D5A-35E3-BC6F-C9C91E109A26> /System/Library/PrivateFrameworks/Sharing.framework/Versions/A/Sharing
+dyld[18597]: <1D606610-E39F-3BE7-A402-256E7D3FB765> /System/Library/PrivateFrameworks/IconServices.framework/Versions/A/IconServices
+dyld[18597]: <98FB8D31-39E2-35C3-B04E-E094611AF16A> /System/Library/PrivateFrameworks/login.framework/Versions/A/Frameworks/loginsupport.framework/Versions/A/loginsupport
+dyld[18597]: <38B09F48-C4B1-3662-8882-B9E7C9517F91> /System/Library/PrivateFrameworks/Apple80211.framework/Versions/A/Apple80211
+dyld[18597]: <BB674941-BE2E-3EA2-BD0B-7C17C2DCB774> /System/Library/PrivateFrameworks/AuthKit.framework/Versions/A/AuthKit
+dyld[18597]: <C547F4AA-6747-3AA9-A6EA-AD96407B273C> /System/Library/Frameworks/CoreWLAN.framework/Versions/A/CoreWLAN
+dyld[18597]: <8CF23E40-DAAF-3C18-A3C9-3F3EEA400423> /System/Library/PrivateFrameworks/IconFoundation.framework/Versions/A/IconFoundation
+dyld[18597]: <1A566282-B444-3F61-B250-59E0681D30B7> /System/Library/PrivateFrameworks/CoreUI.framework/Versions/A/CoreUI
+dyld[18597]: <00220615-3226-3C76-8FF7-129C02E5C0AF> /System/Library/PrivateFrameworks/TextureIO.framework/Versions/A/TextureIO
+dyld[18597]: <FB9B58CB-684A-328B-A23F-246B2ECBE18D> /System/Library/PrivateFrameworks/CoreSVG.framework/Versions/A/CoreSVG
+dyld[18597]: <07CC87F1-DAA2-3E3E-8B1E-1425B34ACE18> /System/Library/PrivateFrameworks/CoreWiFi.framework/Versions/A/CoreWiFi
+dyld[18597]: <9412F7B1-7D79-30A6-8255-C219A74FA61D> /System/Library/PrivateFrameworks/WiFiPeerToPeer.framework/Versions/A/WiFiPeerToPeer
+dyld[18597]: <595C0FF5-800C-308C-8234-308AB71B5A13> /System/Library/Frameworks/UserNotifications.framework/Versions/A/UserNotifications
+dyld[18597]: <C75B88C9-B831-32C7-848D-A4EC81649EC5> /System/Library/PrivateFrameworks/MultiverseSupport.framework/Versions/A/MultiverseSupport
+dyld[18597]: <C50CA826-6AB0-338A-B227-32186B6B4FE3> /System/Library/PrivateFrameworks/DiskManagement.framework/Versions/A/DiskManagement
+dyld[18597]: <0A62F692-C963-37A6-A977-D8FA78008D68> /System/Library/PrivateFrameworks/AppleIDAuthSupport.framework/Versions/A/AppleIDAuthSupport
+dyld[18597]: <2C179AB6-A95B-32ED-BF66-8AD00CB1526A> /System/Library/PrivateFrameworks/AAAFoundation.framework/Versions/A/AAAFoundation
+dyld[18597]: <ED4E1334-3B2F-345E-A58E-59BE8A2719A2> /System/Library/PrivateFrameworks/KeychainCircle.framework/Versions/A/KeychainCircle
+dyld[18597]: <0DA4E80C-9330-3431-BA43-7CFE4E6F4E3A> /System/Library/PrivateFrameworks/MediaKit.framework/Versions/A/MediaKit
+dyld[18597]: <DCEF358F-5F4D-395E-968A-FD65D1241A04> /System/Library/Frameworks/DiscRecording.framework/Versions/A/DiscRecording
+dyld[18597]: <D53475A1-E4A7-3D0F-B0E7-CDFD1589DFD2> /usr/lib/libCoreStorage.dylib
+dyld[18597]: <6BF8E714-ECDD-3F23-B734-F9DB84BC3661> /usr/lib/libcsfde.dylib
+dyld[18597]: <F38395AA-BBD2-380D-B543-E5263F85EAF7> /System/Library/PrivateFrameworks/EFILogin.framework/Versions/A/EFILogin
+dyld[18597]: <C7780805-1630-3936-B546-66836768946A> /System/Library/PrivateFrameworks/OctagonTrust.framework/Versions/A/OctagonTrust
+dyld[18597]: <BF8A3913-2B85-318E-8BB8-C400BF8B17FA> /System/Library/PrivateFrameworks/IDS.framework/Versions/A/IDS
+dyld[18597]: <619A1284-5F03-35BF-85C6-20BFE6DDA78E> /System/Library/PrivateFrameworks/AppleIDSSOAuthentication.framework/Versions/A/AppleIDSSOAuthentication
+dyld[18597]: <753C8FA4-53D9-3BDE-83B9-4BDA7223AFAF> /System/Library/PrivateFrameworks/IMFoundation.framework/Versions/A/IMFoundation
+dyld[18597]: <297D954F-F2A5-3AAA-84C5-964D0BCFE2F7> /System/Library/PrivateFrameworks/Marco.framework/Versions/A/Marco
+dyld[18597]: <2D52BF7E-1FC0-366B-B52B-3136B1D7401D> /System/Library/PrivateFrameworks/IDSFoundation.framework/Versions/A/IDSFoundation
+dyld[18597]: <5B073851-A50B-30ED-A6D6-9E36714A4276> /System/Library/PrivateFrameworks/CommonUtilities.framework/Versions/A/CommonUtilities
+dyld[18597]: <AD9D6323-9F72-39CD-8CA6-550227B5EEF6> /System/Library/PrivateFrameworks/FTServices.framework/Versions/A/FTServices
+dyld[18597]: <C39D2732-7257-3360-909D-62E1DFEEB68A> /System/Library/PrivateFrameworks/Engram.framework/Versions/A/Engram
+dyld[18597]: <06BF8286-04A5-3172-8B19-566F260EF84D> /usr/lib/libtidy.A.dylib
+dyld[18597]: <5DD97ED2-BAE4-3742-B99B-47F04284282D> /System/Library/PrivateFrameworks/Bom.framework/Versions/A/Bom
+dyld[18597]: <5D2D62FE-B40A-3274-B55F-8E5465DE0F77> /usr/lib/libParallelCompression.dylib
+dyld[18597]: <73471DCA-EC48-343B-9722-6CD9CD0D978A> /System/Library/PrivateFrameworks/FTAWD.framework/Versions/A/FTAWD
+dyld[18597]: <F86EA071-CB5A-30B5-8628-B564132B4207> /System/Library/PrivateFrameworks/GeoServices.framework/Versions/A/GeoServices
+dyld[18597]: <629657F0-4CD3-3558-A689-309F7FC527FB> /System/Library/PrivateFrameworks/LocationSupport.framework/Versions/A/LocationSupport
+dyld[18597]: <CA7E1445-AE03-37D8-A987-05A10B3462B0> /System/Library/PrivateFrameworks/GeoServicesCore.framework/Versions/A/GeoServicesCore
+dyld[18597]: <40B09A8A-9448-35A3-B2CB-6D038E2B2440> /System/Library/PrivateFrameworks/PhoneNumbers.framework/Versions/A/PhoneNumbers
+dyld[18597]: <5C5F174F-9495-3750-A861-70081D5A14A5> /System/Library/PrivateFrameworks/UIFoundation.framework/Versions/A/UIFoundation
+dyld[18597]: <8CE1A00E-9383-3CB9-8817-19E36AA0E069> /usr/lib/swift/libswiftNetwork.dylib
+dyld[18597]: <459B1D97-D807-3DC4-AA4D-FA6A0B91D67F> /System/Library/PrivateFrameworks/CryptoKitCBridging.framework/Versions/A/CryptoKitCBridging
+dyld[18597]: <DF3A8484-CEBD-3897-9053-BDBFBB420391> /System/Library/Frameworks/CryptoTokenKit.framework/Versions/A/CryptoTokenKit
+dyld[18597]: <7339B9F9-2149-350D-96F7-7C37D0D7AC66> /usr/lib/swift/libswiftCryptoTokenKit.dylib
+dyld[18597]: <8B8CFB70-02F0-3DB1-B650-ECDF7EEE6D13> /System/Library/Frameworks/LocalAuthentication.framework/Versions/A/LocalAuthentication
+dyld[18597]: <F257B9B9-5A7E-365C-85B5-3B07846F6BF1> /System/Library/Frameworks/LocalAuthentication.framework/Support/SharedUtils.framework/Versions/A/SharedUtils
+dyld[18597]: <895F4324-65D7-3814-B679-7C94A665EB31> /usr/lib/swift/libswiftCoreGraphics.dylib
+dyld[18597]: <8AA6F2C0-DE57-3E7C-983C-D44561B1F522> /usr/lib/swift/libswiftSwiftOnoneSupport.dylib
+2026-12-25 22:00:03.884150+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.884458+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.885058+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.885263+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.885391+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.885613+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.885859+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.886215+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.886606+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.886857+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.886947+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.887186+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.887403+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.887748+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.887966+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.891851+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.893109+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.893312+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.893663+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.893935+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.894135+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.894481+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.894737+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.894966+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.895168+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.895557+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.895626+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.895971+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.896172+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.896259+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.896649+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.896851+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.896920+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.897133+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.897536+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.897882+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.898084+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.898294+0800 say[18597:12524725] [AXTTSResourceManager] Resource for pronunciation_rules is nil
+2026-12-25 22:00:03.906991+0800 say[18597:12524725] [asset] Failed to get sandbox extensions
+2026-12-25 22:00:03.907048+0800 say[18597:12524725] [asset] Failed to get value from xpc reply, return empty results from proxy assets
+2026-12-25 22:00:03.940289+0800 say[18597:12524725] [asset] Failed to get value from xpc reply, return empty results from proxy assets
+2026-12-25 22:00:03.952836+0800 say[18597:12524725] [asset] Failed to get value from xpc reply, return empty results from proxy assets
+2026-12-25 22:00:03.961797+0800 say[18597:12524725] [loading] Error loading /System/Library/TTSPlugins/MauiTTSSpeechBundle.speechbundle/Contents/MacOS/MauiTTSSpeechBundle (94):  dlopen(/System/Library/TTSPlugins/MauiTTSSpeechBundle.speechbundle/Contents/MacOS/MauiTTSSpeechBundle, 0x0109): tried: '/System/Library/TTSPlugins/MauiTTSSpeechBundle.speechbundle/Contents/MacOS/MauiTTSSpeechBundle' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need '')), '/System/Volumes/Preboot/Cryptexes/OS/System/Library/TTSPlugins/MauiTTSSpeechBundle.speechbundle/Contents/MacOS/MauiTTSSpeechBundle' (no such file), '/System/Library/TTSPlugins/MauiTTSSpeechBundle.speechbundle/Contents/MacOS/MauiTTSSpeechBundle' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need ''))
+2026-12-25 22:00:03.964298+0800 say[18597:12524725] [AXTTSCommon] Bundle err: Error Domain=NSCocoaErrorDomain Code=3587 "dlopen_preflight(/System/Library/TTSPlugins/MauiTTSSpeechBundle.speechbundle/Contents/MacOS/MauiTTSSpeechBundle) => false, tried: '/System/Library/TTSPlugins/MauiTTSSpeechBundle.speechbundle/Contents/MacOS/MauiTTSSpeechBundle' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need '')), '/System/Volumes/Preboot/Cryptexes/OS/System/Library/TTSPlugins/MauiTTSSpeechBundle.speechbundle/Contents/MacOS/MauiTTSSpeechBundle' (no such file), '/System/Library/TTSPlugins/MauiTTSSpeechBundle.speechbundle/Contents/MacOS/MauiTTSSpeechBundle' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need ''))" UserInfo={NSLocalizedFailureReason=The bundle is damaged or missing necessary resources., NSLocalizedRecoverySuggestion=Try reinstalling the bundle., NSFilePath=/System/Library/TTSPlugins/MauiTTSSpeechBundle.speechbundle/Contents/MacOS/MauiTTSSpeechBundle, NSDebugDescription=dlopen_preflight(/System/Library/TTSPlugins/MauiTTSSpeechBundle.speechbundle/Contents/MacOS/MauiTTSSpeechBundle) => false, tried: '/System/Library/TTSPlugins/MauiTTSSpeechBundle.speechbundle/Contents/MacOS/MauiTTSSpeechBundle' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need '')), '/System/Volumes/Preboot/Cryptexes/OS/System/Library/TTSPlugins/MauiTTSSpeechBundle.speechbundle/Contents/MacOS/MauiTTSSpeechBundle' (no such file), '/System/Library/TTSPlugins/MauiTTSSpeechBundle.speechbundle/Contents/MacOS/MauiTTSSpeechBundle' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need '')), NSBundlePath=/System/Library/TTSPlugins/MauiTTSSpeechBundle.speechbundle, NSLocalizedDescription=The bundle “MauiTTSSpeechBundle” couldn’t be loaded because it is damaged or missing necessary resources.}
+2026-12-25 22:00:03.965971+0800 say[18597:12524725] [loading] Error loading /System/Library/TTSPlugins/SiriTTSSpeechBundle.speechbundle/Contents/MacOS/SiriTTSSpeechBundle (94):  dlopen(/System/Library/TTSPlugins/SiriTTSSpeechBundle.speechbundle/Contents/MacOS/SiriTTSSpeechBundle, 0x0109): tried: '/System/Library/TTSPlugins/SiriTTSSpeechBundle.speechbundle/Contents/MacOS/SiriTTSSpeechBundle' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need '')), '/System/Volumes/Preboot/Cryptexes/OS/System/Library/TTSPlugins/SiriTTSSpeechBundle.speechbundle/Contents/MacOS/SiriTTSSpeechBundle' (no such file), '/System/Library/TTSPlugins/SiriTTSSpeechBundle.speechbundle/Contents/MacOS/SiriTTSSpeechBundle' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need ''))
+2026-12-25 22:00:03.966504+0800 say[18597:12524725] [AXTTSCommon] Bundle err: Error Domain=NSCocoaErrorDomain Code=3587 "dlopen_preflight(/System/Library/TTSPlugins/SiriTTSSpeechBundle.speechbundle/Contents/MacOS/SiriTTSSpeechBundle) => false, tried: '/System/Library/TTSPlugins/SiriTTSSpeechBundle.speechbundle/Contents/MacOS/SiriTTSSpeechBundle' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need '')), '/System/Volumes/Preboot/Cryptexes/OS/System/Library/TTSPlugins/SiriTTSSpeechBundle.speechbundle/Contents/MacOS/SiriTTSSpeechBundle' (no such file), '/System/Library/TTSPlugins/SiriTTSSpeechBundle.speechbundle/Contents/MacOS/SiriTTSSpeechBundle' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need ''))" UserInfo={NSLocalizedFailureReason=The bundle is damaged or missing necessary resources., NSLocalizedRecoverySuggestion=Try reinstalling the bundle., NSFilePath=/System/Library/TTSPlugins/SiriTTSSpeechBundle.speechbundle/Contents/MacOS/SiriTTSSpeechBundle, NSDebugDescription=dlopen_preflight(/System/Library/TTSPlugins/SiriTTSSpeechBundle.speechbundle/Contents/MacOS/SiriTTSSpeechBundle) => false, tried: '/System/Library/TTSPlugins/SiriTTSSpeechBundle.speechbundle/Contents/MacOS/SiriTTSSpeechBundle' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need '')), '/System/Volumes/Preboot/Cryptexes/OS/System/Library/TTSPlugins/SiriTTSSpeechBundle.speechbundle/Contents/MacOS/SiriTTSSpeechBundle' (no such file), '/System/Library/TTSPlugins/SiriTTSSpeechBundle.speechbundle/Contents/MacOS/SiriTTSSpeechBundle' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need '')), NSBundlePath=/System/Library/TTSPlugins/SiriTTSSpeechBundle.speechbundle, NSLocalizedDescription=The bundle “SiriTTSSpeechBundle” couldn’t be loaded because it is damaged or missing necessary resources.}
+2026-12-25 22:00:03.971443+0800 say[18597:12524725] [asset] Failed to get value from xpc reply, return empty results from proxy assets
+2026-12-25 22:00:03.976837+0800 say[18597:12524725] [AXTTSResourceManager] Error: TTSAsset had nil name Helena or identifier (null). Asset: <TTSVoiceAsset: 0x10d6c6a30> Name: Helena, Languages: (
+    "de-DE"
+), Gender: female, Footprint: compact, Neural: 0, Installed: 1, Version: (null)/(null)
+2026-12-25 22:00:03.976851+0800 say[18597:12524725] [AXTTSResourceManager] Error: TTSAsset had nil name Martha or identifier (null). Asset: <TTSVoiceAsset: 0x11e80c760> Name: Martha, Languages: (
+    "en-GB"
+), Gender: female, Footprint: compact, Neural: 0, Installed: 1, Version: (null)/(null)
+2026-12-25 22:00:03.976858+0800 say[18597:12524725] [AXTTSResourceManager] Error: TTSAsset had nil name O-Ren or identifier (null). Asset: <TTSVoiceAsset: 0x10d6c76b0> Name: O-Ren, Languages: (
+    "ja-JP"
+), Gender: female, Footprint: compact, Neural: 0, Installed: 1, Version: (null)/(null)
+2026-12-25 22:00:03.976865+0800 say[18597:12524725] [AXTTSResourceManager] Error: TTSAsset had nil name Martin or identifier (null). Asset: <TTSVoiceAsset: 0x10d6c6ee0> Name: Martin, Languages: (
+    "de-DE"
+), Gender: male, Footprint: compact, Neural: 0, Installed: 1, Version: (null)/(null)
+2026-12-25 22:00:03.976871+0800 say[18597:12524725] [AXTTSResourceManager] Error: TTSAsset had nil name Catherine or identifier (null). Asset: <TTSVoiceAsset: 0x10d6c7d00> Name: Catherine, Languages: (
+    "en-AU"
+), Gender: female, Footprint: compact, Neural: 0, Installed: 1, Version: (null)/(null)
+2026-12-25 22:00:03.976877+0800 say[18597:12524725] [AXTTSResourceManager] Error: TTSAsset had nil name Li-Mu or identifier (null). Asset: <TTSVoiceAsset: 0x10d6c8fe0> Name: Li-Mu, Languages: (
+    "zh-CN"
+), Gender: male, Footprint: compact, Neural: 0, Installed: 1, Version: (null)/(null)
+2026-12-25 22:00:03.976889+0800 say[18597:12524725] [AXTTSResourceManager] Error: TTSAsset had nil name Gordon or identifier (null). Asset: <TTSVoiceAsset: 0x10d6c83c0> Name: Gordon, Languages: (
+    "en-AU"
+), Gender: male, Footprint: compact, Neural: 0, Installed: 1, Version: (null)/(null)
+2026-12-25 22:00:03.976896+0800 say[18597:12524725] [AXTTSResourceManager] Error: TTSAsset had nil name Aaron or identifier (null). Asset: <TTSVoiceAsset: 0x10d6c84c0> Name: Aaron, Languages: (
+    "en-US"
+), Gender: male, Footprint: compact, Neural: 0, Installed: 1, Version: (null)/(null)
+2026-12-25 22:00:03.976902+0800 say[18597:12524725] [AXTTSResourceManager] Error: TTSAsset had nil name Marie or identifier (null). Asset: <TTSVoiceAsset: 0x10d6c8350> Name: Marie, Languages: (
+    "fr-FR"
+), Gender: female, Footprint: compact, Neural: 0, Installed: 1, Version: (null)/(null)
+2026-12-25 22:00:03.976909+0800 say[18597:12524725] [AXTTSResourceManager] Error: TTSAsset had nil name Hattori or identifier (null). Asset: <TTSVoiceAsset: 0x10d6c63e0> Name: Hattori, Languages: (
+    "ja-JP"
+), Gender: male, Footprint: compact, Neural: 0, Installed: 1, Version: (null)/(null)
+2026-12-25 22:00:03.976915+0800 say[18597:12524725] [AXTTSResourceManager] Error: TTSAsset had nil name Nicky or identifier (null). Asset: <TTSVoiceAsset: 0x10d6c9630> Name: Nicky, Languages: (
+    "en-US"
+), Gender: female, Footprint: compact, Neural: 0, Installed: 1, Version: (null)/(null)
+2026-12-25 22:00:03.976921+0800 say[18597:12524725] [AXTTSResourceManager] Error: TTSAsset had nil name Arthur or identifier (null). Asset: <TTSVoiceAsset: 0x10d6c57c0> Name: Arthur, Languages: (
+    "en-GB"
+), Gender: male, Footprint: compact, Neural: 0, Installed: 1, Version: (null)/(null)
+2026-12-25 22:00:03.976927+0800 say[18597:12524725] [AXTTSResourceManager] Error: TTSAsset had nil name Dan or identifier (null). Asset: <TTSVoiceAsset: 0x10d6cae70> Name: Dan, Languages: (
+    "fr-FR"
+), Gender: male, Footprint: compact, Neural: 0, Installed: 1, Version: (null)/(null)
+2026-12-25 22:00:03.976933+0800 say[18597:12524725] [AXTTSResourceManager] Error: TTSAsset had nil name Daniel or identifier (null). Asset: <TTSVoiceAsset: 0x10d6c5de0> Name: Daniel, Languages: (
+    "fr-FR"
+), Gender: male, Footprint: compact, Neural: 0, Installed: 1, Version: (null)/(null)
+2026-12-25 22:00:03.976940+0800 say[18597:12524725] [AXTTSResourceManager] Error: TTSAsset had nil name Yu-Shu or identifier (null). Asset: <TTSVoiceAsset: 0x10d6c9c80> Name: Yu-Shu, Languages: (
+    "zh-CN"
+), Gender: female, Footprint: compact, Neural: 0, Installed: 1, Version: (null)/(null)
+2026-12-25 22:00:03.982932+0800 say[18597:12524725] [general] Error loading /System/Library/AccessibilityBundles/AXSpeechImplementation.bundle/AXSpeechImplementation (89):  dlopen(/System/Library/AccessibilityBundles/AXSpeechImplementation.bundle/AXSpeechImplementation, 0x0109): tried: '/System/Library/AccessibilityBundles/AXSpeechImplementation.bundle/AXSpeechImplementation' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need '')), '/System/Volumes/Preboot/Cryptexes/OS/System/Library/AccessibilityBundles/AXSpeechImplementation.bundle/AXSpeechImplementation' (no such file), '/System/Library/AccessibilityBundles/AXSpeechImplementation.bundle/AXSpeechImplementation' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need '')), '/System/Library/AccessibilityBundles/AXSpeechImplementation.bundle/Versions/A/AXSpeechImplementation' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need '')), '/System/Volumes/Preboot/Cryptexes/OS/System/Library/AccessibilityBundles/AXSpeechImplementation.bundle/Versions/A/AXSpeechImplementation' (no such file), '/System/Library/AccessibilityBundles/AXSpeechImplementation.bundle/Versions/A/AXSpeechImplementation' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need ''))
+2026-12-25 22:00:03.983652+0800 say[18597:12524725] Could not load AXSpeechImplementation: Error Domain=NSCocoaErrorDomain Code=3587 "dlopen_preflight(/System/Library/AccessibilityBundles/AXSpeechImplementation.bundle/AXSpeechImplementation) => false, tried: '/System/Library/AccessibilityBundles/AXSpeechImplementation.bundle/AXSpeechImplementation' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need '')), '/System/Volumes/Preboot/Cryptexes/OS/System/Library/AccessibilityBundles/AXSpeechImplementation.bundle/AXSpeechImplementation' (no such file), '/System/Library/AccessibilityBundles/AXSpeechImplementation.bundle/AXSpeechImplementation' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need ''))" UserInfo={NSLocalizedFailureReason=The bundle is damaged or missing necessary resources., NSLocalizedRecoverySuggestion=Try reinstalling the bundle., NSFilePath=/System/Library/AccessibilityBundles/AXSpeechImplementation.bundle/AXSpeechImplementation, NSDebugDescription=dlopen_preflight(/System/Library/AccessibilityBundles/AXSpeechImplementation.bundle/AXSpeechImplementation) => false, tried: '/System/Library/AccessibilityBundles/AXSpeechImplementation.bundle/AXSpeechImplementation' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need '')), '/System/Volumes/Preboot/Cryptexes/OS/System/Library/AccessibilityBundles/AXSpeechImplementation.bundle/AXSpeechImplementation' (no such file), '/System/Library/AccessibilityBundles/AXSpeechImplementation.bundle/AXSpeechImplementation' (fat file, but missing compatible architecture (have 'x86_64,arm64e', need '')), NSBundlePath=/System/Library/AccessibilityBundles/AXSpeechImplementation.bundle, NSLocalizedDescription=The bundle “AXSpeechImplementation” couldn’t be loaded because it is damaged or missing necessary resources.}
+2026-12-25 22:00:03.989732+0800 say[18597:12524725] [AXTTSCommon] Service identifier for voice: TTSSpeechVoice[0x11d623390]: Name: Alice Identifier: com.apple.voice.compact.it-IT.Alice Footprint: 2 Language: it-IT Gender: Female [default 1] [fallbackDefault: 0] Provider: (null) was nil. Resource: TTSAXResource<0x11d72a590> Name:Alice ID:com.apple.voice.super-compact.it-IT.Alice Type:[4:2] Foot:2 Langs:[it-IT] Installed:1. Speech Servers: (
+    "<TTSSynthesisProviderSpeechServer: 0x11d614ad0>"
+)
+2026-12-25 22:00:03.989746+0800 say[18597:12524725] [AXTTSCommon] Unable to find voice service for identifier: com.apple.voice.super-compact.it-IT.Alice, voice: TTSSpeechVoice[0x11d623390]: Name: Alice Identifier: com.apple.voice.compact.it-IT.Alice Footprint: 2 Language: it-IT Gender: Female [default 1] [fallbackDefault: 0] Provider: (null), resource: TTSAXResource<0x11d72a590> Name:Alice ID:com.apple.voice.super-compact.it-IT.Alice Type:[4:2] Foot:2 Langs:[it-IT] Installed:1
+2026-12-25 22:00:03.989948+0800 say[18597:12524725] [AXTTSCommon] Service identifier for voice: TTSSpeechVoice[0x11d625300]: Name: Alva Identifier: com.apple.voice.compact.sv-SE.Alva Footprint: 2 Language: sv-SE Gender: Female [default 1] [fallbackDefault: 0] Provider: (null) was nil. Resource: TTSAXResource<0x11d738820> Name:Alva ID:com.apple.voice.super-compact.sv-SE.Alva Type:[4:2] Foot:2 Langs:[sv-SE] Installed:1. Speech Servers: (
+    "<TTSSynthesisProviderSpeechServer: 0x11d614ad0>"
+)
+2026-12-25 22:00:03.989958+0800 say[18597:12524725] [AXTTSCommon] Unable to find voice service for identifier: com.apple.voice.super-compact.sv-SE.Alva, voice: TTSSpeechVoice[0x11d625300]: Name: Alva Identifier: com.apple.voice.compact.sv-SE.Alva Footprint: 2 Language: sv-SE Gender: Female [default 1] [fallbackDefault: 0] Provider: (null), resource: TTSAXResource<0x11d738820> Name:Alva ID:com.apple.voice.super-compact.sv-SE.Alva Type:[4:2] Foot:2 Langs:[sv-SE] Installed:1
+2026-12-25 22:00:03.990145+0800 say[18597:12524725] [AXTTSCommon] Service identifier for voice: TTSSpeechVoice[0x11d624690]: Name: Amelie Identifier: com.apple.voice.compact.fr-CA.Amelie Footprint: 2 Language: fr-CA Gender: Female [default 1] [fallbackDefault: 0] Provider: (null) was nil. Resource: TTSAXResource<0x11d722110> Name:Amelie ID:com.apple.voice.super-compact.fr-CA.Amelie Type:[4:2] Foot:2 Langs:[fr-CA] Installed:1. Speech Servers: (
+    "<TTSSynthesisProviderSpeechServer: 0x11d614ad0>"
+)
+2026-12-25 22:00:03.990159+0800 say[18597:12524725] [AXTTSCommon] Unable to find voice service for identifier: com.apple.voice.super-compact.fr-CA.Amelie, voice: TTSSpeechVoice[0x11d624690]: Name: Amelie Identifier: com.apple.voice.compact.fr-CA.Amelie Footprint: 2 Language: fr-CA Gender: Female [default 1] [fallbackDefault: 0] Provider: (null), resource: TTSAXResource<0x11d722110> Name:Amelie ID:com.apple.voice.super-compact.fr-CA.Amelie Type:[4:2] Foot:2 Langs:[fr-CA] Installed:1
+2026-12-25 22:00:03.990350+0800 say[18597:12524725] [AXTTSCommon] Service identifier for voice: TTSSpeechVoice[0x11d6241d0]: Name: Amira Identifier: com.apple.voice.compact.ms-MY.Amira Footprint: 2 Language: ms-MY Gender: Female [default 1] [fallbackDefault: 0] Provider: (null) was nil. Resource: TTSAXResource<0x11d728fb0> Name:Amira ID:com.apple.voice.super-compact.ms-MY.Amira Type:[4:2] Foot:2 Langs:[ms-MY] Installed:1. Speech Servers: (
+    "<TTSSynthesisProviderSpeechServer: 0x11d614ad0>"
+)
+2026-12-25 22:00:03.990359+0800 say[18597:12524725] [AXTTSCommon] Unable to find voice service for identifier: com.apple.voice.super-compact.ms-MY.Amira, voice: TTSSpeechVoice[0x11d6241d0]: Name: Amira Identifier: com.apple.voice.compact.ms-MY.Amira Footprint: 2 Language: ms-MY Gender: Female [default 1] [fallbackDefault: 0] Provider: (null), resource: TTSAXResource<0x11d728fb0> Name:Amira ID:com.apple.voice.super-compact.ms-MY.Amira Type:[4:2] Foot:2 Langs:[ms-MY] Installed:1
+2026-12-25 22:00:03.990541+0800 say[18597:12524725] [AXTTSCommon] Service identifier for voice: TTSSpeechVoice[0x11d624af0]: Name: Anna Identifier: com.apple.voice.compact.de-DE.Anna Footprint: 2 Language: de-DE Gender: Female [default 1] [fallbackDefault: 0] Provider: (null) was nil. Resource: TTSAXResource<0x11d7410c0> Name:Anna ID:com.apple.voice.super-compact.de-DE.Anna Type:[4:2] Foot:2 Langs:[de-DE] Installed:1. Speech Servers: (
+    "<TTSSynthesisProviderSpeechServer: 0x11d614ad0>"
+)
+2026-12-25 22:00:03.990551+0800 say[18597:12524725] [AXTTSCommon] Unable to find voice service for identifier: com.apple.voice.super-compact.de-DE.Anna, voice: TTSSpeechVoice[0x11d624af0]: Name: Anna Identifier: com.apple.voice.compact.de-DE.Anna Footprint: 2 Language: de-DE Gender: Female [default 1] [fallbackDefault: 0] Provider: (null), resource: TTSAXResource<0x11d7410c0> Name:Anna ID:com.apple.voice.super-compact.de-DE.Anna Type:[4:2] Foot:2 Langs:[de-DE] Installed:1
+2026-12-25 22:00:03.990821+0800 say[18597:12524725] [AXTTSCommon] Service identifier for voice: TTSSpeechVoice[0x11d6231c0]: Name: Carmit Identifier: com.apple.voice.compact.he-IL.Carmit Footprint: 2 Language: he-IL Gender: Female [default 1] [fallbackDefault: 0] Provider: (null) was nil. Resource: TTSAXResource<0x11d722f90> Name:Carmit ID:com.apple.voice.super-compact.he-IL.Carmit Type:[4:2] Foot:2 Langs:[he-IL] Installed:1. Speech Servers: (
+    "<TTSSynthesisProviderSpeechServer: 0x11d614ad0>"
+)
+2026-12-25 22:00:03.990830+0800 say[18597:12524725] [AXTTSCommon] Unable to find voice service for identifier: com.apple.voice.super-compact.he-IL.Carmit, voice: TTSSpeechVoice[0x11d6231c0]: Name: Carmit Identifier: com.apple.voice.compact.he-IL.Carmit Footprint: 2 Language: he-IL Gender: Female [default 1] [fallbackDefault: 0] Provider: (null), resource: TTSAXResource<0x11d722f90> Name:Carmit ID:com.apple.voice.super-compact.he-IL.Carmit Type:[4:2] Foot:2 Langs:[he-IL] Installed:1
+2026-12-25 22:00:03.991027+0800 say[18597:12524725] [AXTTSCommon] Service identifier for voice: TTSSpeechVoice[0x11d624ce0]: Name: Damayanti Identifier: com.apple.voice.compact.id-ID.Damayanti Footprint: 2 Language: id-ID Gender: Female [default 1] [fallbackDefault: 0] Provider: (null) was nil. Resource: TTSAXResource<0x11d72d050> Name:Damayanti ID:com.apple.voice.super-compact.id-ID.Damayanti Type:[4:2] Foot:2 Langs:[id-ID] Installed:1. Speech Servers: (
+    "<TTSSynthesisProviderSpeechServer: 0x11d614ad0>"
+)
+2026-12-25 22:00:03.991036+0800 say[18597:12524725] [AXTTSCommon] Unable to find voice service for identifier: com.apple.voice.super-compact.id-ID.Damayanti, voice: TTSSpeechVoice[0x11d624ce0]: Name: Damayanti Identifier: com.apple.voice.compact.id-ID.Damayanti Footprint: 2 Language: id-ID Gender: Female [default 1] [fallbackDefault: 0] Provider: (null), resource: TTSAXResource<0x11d72d050> Name:Damayanti ID:com.apple.voice.super-compact.id-ID.Damayanti Type:[4:2] Foot:2 Langs:[id-ID] Installed:1
+2026-12-25 22:00:03.991220+0800 say[18597:12524725] [AXTTSCommon] Service identifier for voice: TTSSpeechVoice[0x11d623780]: Name: Daniel Identifier: com.apple.voice.compact.en-GB.Daniel Footprint: 2 Language: en-GB Gender: Male [default 1] [fallbackDefault: 0] Provider: (null) was nil. Resource: TTSAXResource<0x11d748c00> Name:Daniel ID:com.apple.voice.super-compact.en-GB.Daniel Type:[4:2] Foot:2 Langs:[en-GB] Installed:1. Speech Servers: (
+    "<TTSSynthesisProviderSpeechServer: 0x11d614ad0>"
+)
+2026-12-25 22:00:03.991229+0800 say[18597:12524725] [AXTTSCommon] Unable to find voice service for identifier: com.apple.voice.super-compact.en-GB.Daniel, voice: TTSSpeechVoice[0x11d623780]: Name: Daniel Identifier: com.apple.voice.compact.en-GB.Daniel Footprint: 2 Language: en-GB Gender: Male [default 1] [fallbackDefault: 0] Provider: (null), resource: TTSAXResource<0x11d748c00> Name:Daniel ID:com.apple.voice.super-compact.en-GB.Daniel Type:[4:2] Foot:2 Langs:[en-GB] Installed:1
+2026-12-25 22:00:03.991411+0800 say[18597:12524725] [AXTTSCommon] Service identifier for voice: TTSSpeechVoice[0x11d625900]: Name: Daria Identifier: com.apple.voice.compact.bg-BG.Daria Footprint: 2 Language: bg-BG Gender: Female [default 1] [fallbackDefault: 0] Provider: (null) was nil. Resource: TTSAXResource<0x11d7395e0> Name:Daria ID:com.apple.voice.super-compact.bg-BG.Daria Type:[4:2] Foot:2 Langs:[bg-BG] Installed:1. Speech Servers: (
+    "<TTSSynthesisProviderSpeechServer: 0x11d614ad0>"
+)
+2026-12-25 22:00:03.991420+0800 say[18597:12524725] [AXTTSCommon] Unable to find voice service for identifier: com.apple.voice.super-compact.bg-BG.Daria, voice: TTSSpeechVoice[0x11d625900]: Name: Daria Identifier: com.apple.voice.compact.bg-BG.Daria Footprint: 2 Language: bg-BG Gender: Female [default 1] [fallbackDefault: 0] Provider: (null), resource: TTSAXResource<0x11d7395e0> Name:Daria ID:com.apple.voice.super-compact.bg-BG.Daria Type:[4:2] Foot:2 Langs:[bg-BG] Installed:1
+2026-12-25 22:00:03.991613+0800 say[18597:12524725] [AXTTSCommon] Service identifier for voice: TTSSpeechVoice[0x11d624030]: Name: Ellen Identifier: com.apple.voice.compact.nl-BE.Ellen Footprint: 2 Language: nl-BE Gender: Female [default 1] [fallbackDefault: 0] Provider: (null) was nil. Resource: TTSAXResource<0x11d73b960> Name:Ellen ID:com.apple.voice.super-compact.nl-BE.Ellen Type:[4:2] Foot:2 Langs:[nl-BE] Installed:1. Speech Servers: (
+    "<TTSSynthesisProviderSpeechServer: 0x11d614ad0>"
+)
+2026-12-25 22:00:03.991621+0800 say[18597:12524725] [AXTTSCommon] Unable to find voice service for identifier: com.apple.voice.super-compact.nl-BE.Ellen, voice: TTSSpeechVoice[0x11d624030]: Name: Ellen Identifier: com.apple.voice.compact.nl-BE.Ellen Footprint: 2 Language: nl-BE Gender: Female [default 1] [fallbackDefault: 0] Provider: (null), resource: TTSAXResource<0x11d73b960> Name:Ellen ID:com.apple.voice.super-compact.nl-BE.Ellen Type:[4:2] Foot:2 Langs:[nl-BE] Installed:1
+2026-12-25 22:00:03.992640+0800 say[18597:12524725] [audiocomp] AudioComponentPluginMgr.mm:562   reg server remote proxy error Error Domain=NSCocoaErrorDomain Code=4099 "The connection to service named com.apple.audio.AudioComponentRegistrar was invalidated: failed at lookup with error 3 - No such process." UserInfo={NSDebugDescription=The connection to service named com.apple.audio.AudioComponentRegistrar was invalidated: failed at lookup with error 3 - No such process.}
+2026-12-25 22:00:03.992681+0800 say[18597:12524725] [audiocomp] AudioComponentPluginMgr.mm:562   reg server remote proxy error Error Domain=NSCocoaErrorDomain Code=4099 "The connection to service named com.apple.audio.AudioComponentRegistrar was invalidated: failed at lookup with error 3 - No such process." UserInfo={NSDebugDescription=The connection to service named com.apple.audio.AudioComponentRegistrar was invalidated: failed at lookup with error 3 - No such process.}
+dyld[18597]: <6FB39615-AAB6-3334-AF9C-4AF8A9E12290> /usr/lib/libAXSpeechManager.dylib
+2026-12-25 22:00:04.007728+0800 say[18597:12524729] [AXTTSCommon] TTSAQ: failed to start with err -50
+2026-12-25 22:00:04.007735+0800 say[18597:12524729] [AXTTSCommon] TTSAQ: Failed to start on attempt 1
+2026-12-25 22:00:04.007738+0800 say[18597:12524729] [AXTTSCommon] TTSAQ: failed to start with err -50
+2026-12-25 22:00:04.007740+0800 say[18597:12524729] [AXTTSCommon] TTSAQ: Failed to start on attempt 2
+dyld[18597]: <5B06D40C-1FAC-3583-A7F0-941CE1922D9A> /System/Library/PrivateFrameworks/AccessibilityUtilities.framework/Versions/A/AccessibilityUtilities
+dyld[18597]: <96E5E937-9BD8-36B2-83D5-9873563D2FBF> /System/Library/PrivateFrameworks/BluetoothManager.framework/Versions/A/BluetoothManager
+dyld[18597]: <DFE09A6A-CA6C-35CC-840C-B6EC84A6AD64> /System/Library/PrivateFrameworks/MobileBluetooth.framework/Versions/A/MobileBluetooth
+dyld[18597]: <F5480F1E-6482-3882-BB16-FB87CF7E55C8> /System/Library/PrivateFrameworks/AccessibilitySharedSupport.framework/Versions/A/AccessibilitySharedSupport
+dyld[18597]: <48FE8CC6-A7FF-3CAF-93AC-2BA052AC2A32> /System/Library/Frameworks/Accessibility.framework/Versions/A/Accessibility
+dyld[18597]: <AA0D3481-6EAB-3422-9082-A6E319E5307D> /System/Library/PrivateFrameworks/ScreenReaderCore.framework/Versions/A/ScreenReaderCore
+dyld[18597]: <BFC8E3A0-B97E-30E1-97C3-368307BDD562> /System/Library/PrivateFrameworks/TextInput.framework/Versions/A/TextInput
+dyld[18597]: <65052E9B-9733-359C-AFB4-F8AFFB6E41F5> /System/Library/PrivateFrameworks/AXRuntime.framework/Versions/A/AXRuntime
+dyld[18597]: <2007354F-27DF-3AFC-B4A4-C9B70F14FFE9> /System/Library/PrivateFrameworks/AssistantServices.framework/Versions/A/AssistantServices
+dyld[18597]: <A6E13B96-EBC6-30CA-8F43-541618A7C505> /usr/lib/libAXSafeCategoryBundle.dylib
+dyld[18597]: <6A420329-66BB-3863-B726-BB27C3FAC29D> /System/Library/PrivateFrameworks/GraphicsServices.framework/Versions/A/GraphicsServices
+dyld[18597]: <736C5629-518F-38FA-917B-5BD66133C2E5> /System/Library/PrivateFrameworks/AttributeGraph.framework/Versions/A/AttributeGraph
+dyld[18597]: <53050C4E-708D-38DD-9924-08E4A003F47E> /usr/lib/libFDR.dylib
+dyld[18597]: <258DFE85-3F4E-3E19-A55C-D2C36FED91D4> /usr/lib/libamsupport.dylib
+dyld[18597]: <6ED58E80-6FC6-314C-B2D0-F51DCFA03079> /usr/lib/libReverseProxyDevice.dylib
+dyld[18597]: <D952A04B-F2C5-3336-9319-605917DC5263> /System/Library/PrivateFrameworks/ZhuGeSupport.framework/Versions/A/ZhuGeSupport
+dyld[18597]: <4589066E-382E-39B6-B9DD-BBF478131410> /System/Library/PrivateFrameworks/HID.framework/Versions/A/HID
+dyld[18597]: <37B01F06-EDF5-341F-830F-D6279BE69D3C> /System/Library/PrivateFrameworks/MediaRemote.framework/Versions/A/MediaRemote
+dyld[18597]: <49E8856E-96C0-3510-A9AF-259BFBC93956> /System/Library/PrivateFrameworks/SiriCrossDeviceArbitrationFeedback.framework/Versions/A/SiriCrossDeviceArbitrationFeedback
+dyld[18597]: <BA05F4F7-05B2-30FD-8458-A5BCE2850B1D> /System/Library/PrivateFrameworks/Rapport.framework/Versions/A/Rapport
+dyld[18597]: <FEA45BDF-B480-3659-96AF-6B5707F3DED4> /System/Library/PrivateFrameworks/MediaServices.framework/Versions/A/MediaServices
+dyld[18597]: <0CB22428-82C7-3BBB-82B6-724A14C64FC3> /System/Library/PrivateFrameworks/PersistentConnection.framework/Versions/A/PersistentConnection
+2026-12-25 22:00:04.023868+0800 say[18597:12524725] [User Defaults] attempt to set 1 for key in EnableSimApple5 in non-persistent preferences domain CFPrefsPlistSource<0x11d7214a0> (Domain: com.apple.Metal, User: kCFPreferencesCurrentUser, ByHost: No, Container: (null), Contents Need Refresh: Yes)
+2026-12-25 22:00:04.112837+0800 say[18597:12524729] [AXTTSCommon] TTSAQ: failed to start with err -50
+2026-12-25 22:00:04.112863+0800 say[18597:12524729] [AXTTSCommon] TTSAQ: Failed to start on attempt 3
+2026-12-25 22:00:04.217973+0800 say[18597:12524729] [AXTTSCommon] VoiceProvider: Failed to start audio player.
