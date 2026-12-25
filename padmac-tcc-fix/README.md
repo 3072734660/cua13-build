@@ -244,6 +244,14 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   rc0 round-31 result is not reproducible in the current boot state; not yet root-caused.
   dscl/opendirectoryd (PID 13943) remained healthy. See
   [docs/DISKUTIL_HDIUTIL_KEYCHAIN_RECHECK_20261225.md](docs/DISKUTIL_HDIUTIL_KEYCHAIN_RECHECK_20261225.md).
+- **say round-59 root-cause narrowing: macOS TTS plugins rejected for incompatible arch, plus
+  missing AudioComponentRegistrar.** With subprocess timeout reliably killing say, stderr shows
+  `missing compatible architecture (have 'x86_64,arm64e', need '')` for Maui/Siri TTS bundles
+  and AXSpeechImplementation, even with `arch -arm64e` forced. No code-signature errors, so not
+  a trustcache issue; MacinTalk never loads. Then `AXTTSCommon Error: Unable to speak. No speech
+  service` and `com.apple.audio.AudioComponentRegistrar` lookup fails with no such process.
+  say still times out with a 4096B header-only AIFF; no persistent change. See
+  [docs/SAY_TTS_PLUGIN_ARCH_20261225.md](docs/SAY_TTS_PLUGIN_ARCH_20261225.md).
 
 ## What was needed for TCC
 
@@ -317,6 +325,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/OPENDIRECTORYD_SHIM_FIX_20261225.md](docs/OPENDIRECTORYD_SHIM_FIX_20261225.md) | dscl/dscacheutil fixed via arm64e identitysvc interpose shim + launchd wrapper (PID 13943) |
 | [docs/SPOTLIGHT_MDS_CRASH_RELOAD_20261225.md](docs/SPOTLIGHT_MDS_CRASH_RELOAD_20261225.md) | round-57 mds reload: SIGTRAP in MDSObject startupOnMain; jobs unloaded back to disabled |
 | [docs/DISKUTIL_HDIUTIL_KEYCHAIN_RECHECK_20261225.md](docs/DISKUTIL_HDIUTIL_KEYCHAIN_RECHECK_20261225.md) | round-58 recheck: Keychain rc152, hdiutil rc1; diskutil list rc1 again, wrappers reloaded then reverted |
+| [docs/SAY_TTS_PLUGIN_ARCH_20261225.md](docs/SAY_TTS_PLUGIN_ARCH_20261225.md) | round-59 say: TTS plugins fail compatible-arch check; No speech service/AudioComponentRegistrar missing |
 
 ## Caveats
 
