@@ -1,0 +1,137 @@
+{"app_name":"mds","timestamp":"2026-12-25 21:50:46.00 +0800","app_version":"","slice_uuid":"b74a18fa-8f64-3ef0-83a1-b9e2fecd1093","build_version":"","platform":1,"share_with_app_devs":0,"is_first_party":1,"bug_type":"309","os_version":"iPhone OS 16.3.1 (20D67)","roots_installed":0,"incident_id":"13896454-0C6C-4684-8B13-1892D0C2F3C9","name":"mds"}
+{
+  "uptime" : 770000,
+  "procRole" : "Unspecified",
+  "version" : 2,
+  "userID" : 0,
+  "deployVersion" : 210,
+  "modelCode" : "iPad13,5",
+  "coalitionID" : 33360,
+  "osVersion" : {
+    "isEmbedded" : true,
+    "train" : "iPhone OS 16.3.1",
+    "releaseType" : "User",
+    "build" : "20D67"
+  },
+  "captureTime" : "2026-12-25 21:50:39.7880 +0800",
+  "incident" : "13896454-0C6C-4684-8B13-1892D0C2F3C9",
+  "pid" : 14831,
+  "cpuType" : "ARM-64",
+  "roots_installed" : 0,
+  "bug_type" : "309",
+  "procLaunch" : "2026-12-25 21:50:39.4451 +0800",
+  "procStartAbsTime" : 18491334498573,
+  "procExitAbsTime" : 18491342711223,
+  "procName" : "mds",
+  "procPath" : "\/System\/Library\/Frameworks\/CoreServices.framework\/Versions\/A\/Frameworks\/Metadata.framework\/Versions\/A\/Support\/mds",
+  "parentProc" : "launchd",
+  "parentPid" : 1,
+  "coalitionName" : "com.macwsguide.macos-mds",
+  "crashReporterKey" : "6a555109887ebf228b3712952c688938eee973a6",
+  "wasUnlockedSinceBoot" : 1,
+  "isLocked" : 0,
+  "exception" : {"codes":"0x0000000000000001, 0x00000001023dddfc","rawCodes":[1,4332576252],"type":"EXC_BREAKPOINT","signal":"SIGTRAP"},
+  "termination" : {"flags":0,"code":5,"namespace":"SIGNAL","indicator":"Trace\/BPT trap: 5","byProc":"exc handler","byPid":14831},
+  "os_fault" : {"process":"mds"},
+  "faultingThread" : 0,
+  "threads" : [{"triggered":true,"id":12512796,"threadState":{"x":[{"value":1},{"value":4923173400},{"value":27443810229288960},{"value":39},{"value":4923173104},{"value":18},{"value":0},{"value":3},{"value":17676667662329315456},{"value":17676667662329315456},{"value":1548097},{"value":964896},{"value":0},{"value":359},{"value":0},{"value":1},{"value":15534603968996180096},{"value":6192454410806912},{"value":0},{"value":4923173104},{"value":4923142448},{"value":4334479808},{"value":4333892279},{"value":4333893161},{"value":4933582400},{"value":4933583264},{"value":4933585728},{"value":4933587328},{"value":4933588960}],"flavor":"ARM_THREAD_STATE64","lr":{"value":5509168986001890812},"cpsr":{"value":1610616832},"fp":{"value":6134543024},"sp":{"value":6134542944},"esr":{"value":4060086273,"description":"(Breakpoint) brk 1"},"pc":{"value":4332576252,"matchesCrashFrame":1},"far":{"value":4332620632}},"queue":"MDSVolumeManager","frames":[{"imageOffset":237052,"imageIndex":0},{"imageOffset":237052,"imageIndex":0},{"imageOffset":240620,"imageIndex":0},{"imageOffset":242160,"imageIndex":0},{"imageOffset":20748,"symbol":"mds_dispatch_nocopy_wrapper","symbolLocation":112,"imageIndex":1},{"imageOffset":17408,"symbol":"_dispatch_client_callout","symbolLocation":20,"imageIndex":2},{"imageOffset":81328,"symbol":"_dispatch_sync_invoke_and_complete_recurse","symbolLocation":64,"imageIndex":2},{"imageOffset":18772,"symbol":"-[MDSObject startupOnMain:group:]","symbolLocation":124,"imageIndex":1},{"imageOffset":53948,"imageIndex":0},{"imageOffset":24360,"symbol":"start","symbolLocation":2236,"imageIndex":3}]},{"id":12512798,"frames":[{"imageOffset":7564,"symbol":"start_wqthread","symbolLocation":0,"imageIndex":4}]},{"id":12512800,"frames":[{"imageOffset":7564,"symbol":"start_wqthread","symbolLocation":0,"imageIndex":4}]},{"id":12512802,"frames":[{"imageOffset":6860,"symbol":"read","symbolLocation":8,"imageIndex":5},{"imageOffset":476252,"symbol":"MacWSDiagnosticRead","symbolLocation":68,"imageIndex":6},{"imageOffset":27388,"imageIndex":0},{"imageOffset":28584,"symbol":"_pthread_start","symbolLocation":148,"imageIndex":4},{"imageOffset":7584,"symbol":"thread_start","symbolLocation":8,"imageIndex":4}]},{"id":12512803,"frames":[{"imageOffset":7564,"symbol":"start_wqthread","symbolLocation":0,"imageIndex":4}]},{"id":12512804,"frames":[{"imageOffset":7564,"symbol":"start_wqthread","symbolLocation":0,"imageIndex":4}]},{"id":12512809,"frames":[{"imageOffset":7564,"symbol":"start_wqthread","symbolLocation":0,"imageIndex":4}]}],
+  "usedImages" : [
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 4332339200,
+    "size" : 1835008,
+    "uuid" : "b74a18fa-8f64-3ef0-83a1-b9e2fecd1093",
+    "path" : "\/System\/Library\/Frameworks\/CoreServices.framework\/Versions\/A\/Frameworks\/Metadata.framework\/Versions\/A\/Support\/mds",
+    "name" : "mds"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 7261450240,
+    "size" : 81920,
+    "uuid" : "325cf528-444f-3390-9360-235107c1a168",
+    "path" : "\/System\/Library\/PrivateFrameworks\/SpotlightServerKit.framework\/Versions\/A\/SpotlightServerKit",
+    "name" : "SpotlightServerKit"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6853230592,
+    "size" : 294912,
+    "uuid" : "c2fd3094-b465-39a4-b774-16583ff53c4b",
+    "path" : "\/usr\/lib\/system\/libdispatch.dylib",
+    "name" : "libdispatch.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6851485696,
+    "size" : 582996,
+    "uuid" : "bd993f39-c902-37d6-8bd8-6d827c7f121e",
+    "path" : "\/usr\/lib\/dyld",
+    "name" : "dyld"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6854987776,
+    "size" : 53248,
+    "uuid" : "46d35233-a051-3f4f-bba4-ba56dddc4d1a",
+    "path" : "\/usr\/lib\/system\/libsystem_pthread.dylib",
+    "name" : "libsystem_pthread.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6854750208,
+    "size" : 237544,
+    "uuid" : "42f503e2-9273-360a-a086-c1b19bbd3962",
+    "path" : "\/usr\/lib\/system\/libsystem_kernel.dylib",
+    "name" : "libsystem_kernel.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 4337876992,
+    "size" : 950272,
+    "uuid" : "366d1edd-7b2b-36b6-82f2-4bdc86a15668",
+    "path" : "\/usr\/local\/lib\/libmachook.dylib",
+    "name" : "libmachook.dylib"
+  }
+],
+  "vmSummary" : "ReadOnly portion of Libraries: Total=807.2M resident=0K(0%) swapped_out_or_unallocated=807.2M(100%)\nWritable regions: Total=714.9M written=0K(0%) resident=0K(0%) swapped_out=0K(0%) unallocated=714.9M(100%)\n\n                                VIRTUAL   REGION \nREGION TYPE                        SIZE    COUNT (non-coalesced) \n===========                     =======  ======= \nActivity Tracing                   256K        1 \nDispatch continuations            64.0M        1 \nKernel Alloc Once                   32K        1 \nMALLOC                           603.3M       36 \nMALLOC guard page                  192K       12 \nMach message                       576K       36 \nMemory Tag 241                     128K        3 \nSTACK GUARD                        112K        7 \nStack                             4272K        7 \nVM_ALLOCATE                        288K       18 \n__AUTH                             3480        2 \n__AUTH_CONST                         9K        5 \n__DATA                            42.5M       14 \n__DATA_CONST                       266K       10 \n__DATA_DIRTY                        35K        7 \n__LINKEDIT                       802.7M        4 \n__OBJC_RO                         66.3M        1 \n__OBJC_RW                         2011K        1 \n__TEXT                            4600K       17 \ndyld private memory                272K        2 \nmapped file                       29.1M        2 \nshared memory                       32K        2 \n===========                     =======  ======= \nTOTAL                              1.6G      189 \n",
+  "legacyInfo" : {
+  "threadTriggered" : {
+    "queue" : "MDSVolumeManager"
+  }
+},
+  "trialInfo" : {
+  "rollouts" : [
+    {
+      "rolloutId" : "616061f15c43822edc9b3b70",
+      "factorPackIds" : {
+
+      },
+      "deploymentId" : 250000035
+    },
+    {
+      "rolloutId" : "610d52e1fc54bc3389840408",
+      "factorPackIds" : {
+        "SIRI_UNDERSTANDING_ATTENTION_ASSETS" : "63dc7341da7f61285b063e1b",
+        "SIRI_UNDERSTANDING_ASR_ASSISTANT" : "6489075a6da52c5116eebf07",
+        "SIRI_UNDERSTANDING_NL" : "6373e6f80509d9519e750bef",
+        "SIRI_EXPERIENCE_CAM" : "636bbe27bce21e387fd20633",
+        "SIRI_UNDERSTANDING_MORPHUN" : "62ec7220c682040ba94e6a20"
+      },
+      "deploymentId" : 250000718
+    }
+  ],
+  "experiments" : [
+
+  ]
+},
+  "reportNotes" : [
+  "dyld_process_snapshot_create_for_process failed with 5"
+]
+}

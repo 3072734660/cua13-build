@@ -225,6 +225,15 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   original plist was changed. Trustcache is volatile and the shim worker is parked (not full
   kauth semantics); see
   [docs/OPENDIRECTORYD_SHIM_FIX_20261225.md](docs/OPENDIRECTORYD_SHIM_FIX_20261225.md).
+- **Spotlight round-57 retry: reloaded mds crashes SIGTRAP at startup; reverted to disabled.**
+  After all prior trustcache/OpenDirectory fixes, mds and mds_stores jobs were unloaded and
+  `mdutil -s /` reported `Spotlight server is disabled.` Reloading the old wrappers started
+  mds_stores (PID 14617) but `mds` exited -5 repeatedly (new `mds-2026-12-25-*.ips`):
+  EXC_BREAKPOINT/SIGTRAP at `mds+0x39dfc` → `SpotlightServerKit mds_dispatch_nocopy_wrapper` →
+  `-[MDSObject startupOnMain:group:]`. This is an mds startup assert, not a dlopen/trustcache
+  error; no importer trust was attempted. Both wrappers were unloaded again, restoring the
+  disabled baseline and leaving no mds processes. No persistent file changed. See
+  [docs/SPOTLIGHT_MDS_CRASH_RELOAD_20261225.md](docs/SPOTLIGHT_MDS_CRASH_RELOAD_20261225.md).
 
 ## What was needed for TCC
 
@@ -296,6 +305,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/SYSTEM_PROFILER_TRUSTCACHE_FIX_20261225.md](docs/SYSTEM_PROFILER_TRUSTCACHE_FIX_20261225.md) | system_profiler fixed: 112 reporter CDHashes in trustcache → all 52 datatypes + real data |
 | [docs/OPENDIRECTORYD_MODULE_TRUST_SIGSYS_20261225.md](docs/OPENDIRECTORYD_MODULE_TRUST_SIGSYS_20261225.md) | OpenDirectory modules trustcache → new SIGSYS at SystemCache kauth/__identitysvc; dscl remains rc70 |
 | [docs/OPENDIRECTORYD_SHIM_FIX_20261225.md](docs/OPENDIRECTORYD_SHIM_FIX_20261225.md) | dscl/dscacheutil fixed via arm64e identitysvc interpose shim + launchd wrapper (PID 13943) |
+| [docs/SPOTLIGHT_MDS_CRASH_RELOAD_20261225.md](docs/SPOTLIGHT_MDS_CRASH_RELOAD_20261225.md) | round-57 mds reload: SIGTRAP in MDSObject startupOnMain; jobs unloaded back to disabled |
 
 ## Caveats
 
