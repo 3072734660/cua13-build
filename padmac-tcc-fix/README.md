@@ -308,6 +308,14 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   cache-backed and its client service names cannot be scanned from disk. State unchanged:
   diskarb/mds/mds_stores/opendirectoryd running, diskmanagementd unloaded. See
   [docs/DISKMANAGEMENT_FRAMEWORK_CACHE_AND_DOMAIN_20261225.md](docs/DISKMANAGEMENT_FRAMEWORK_CACHE_AND_DOMAIN_20261225.md).
+- **round-67 warning: custom daemon jobs unexpectedly disappeared without reboot; restored.**
+  After a `cc` attempt failed with MACWS-JIT authorization assertion (rc134), launchctl/ps
+  showed all custom opendirectoryd/diskarb/mds/mds_stores jobs gone while uptime (15d),
+  SpringBoard PID 84802 and securityd PID 6640 were unchanged and trustcache still contained
+  the shim hash. Reloading the existing plists restored opendirectoryd 23418, diskarb 23655,
+  mds 23723, mds_stores 23743; dscl returns rc0 117 lines; mdutil still unknown. Cause of the
+  disappearance is unknown (watchdog PID 22145 observed). Do not assume loaded state persists.
+  See [docs/ROUND67_CUSTOM_DAEMONS_DISAPPEARED_RESTORED_20261225.md](docs/ROUND67_CUSTOM_DAEMONS_DISAPPEARED_RESTORED_20261225.md).
 
 ## What was needed for TCC
 
@@ -389,6 +397,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/DISKUTIL_DISKMANAGEMENT_SESSION_20261225.md](docs/DISKUTIL_DISKMANAGEMENT_SESSION_20261225.md) | round-64 diskutil: diskmanagementd running+endpoint but client gets Server not available; unloaded |
 | [docs/DISKMANAGEMENTD_BOOTSTRAP_CHECKIN_20261225.md](docs/DISKMANAGEMENTD_BOOTSTRAP_CHECKIN_20261225.md) | round-65 diskmanagementd: bootstrap_check_in strings; debug no failure message; still Server not available |
 | [docs/DISKMANAGEMENT_FRAMEWORK_CACHE_AND_DOMAIN_20261225.md](docs/DISKMANAGEMENT_FRAMEWORK_CACHE_AND_DOMAIN_20261225.md) | round-66 diskutil: domain warning shared by working opendirectoryd; framework binary cache-backed/unreadable |
+| [docs/ROUND67_CUSTOM_DAEMONS_DISAPPEARED_RESTORED_20261225.md](docs/ROUND67_CUSTOM_DAEMONS_DISAPPEARED_RESTORED_20261225.md) | round-67: custom daemon jobs disappeared without reboot; reloaded and verified; bootstrap_look_up compile failed |
 
 ## Caveats
 
