@@ -292,6 +292,13 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   `[framework] Server not available`. The daemon was unloaded again; diskarb/mds/mds_stores/
   opendirectoryd remain running. See
   [docs/DISKUTIL_DISKMANAGEMENT_SESSION_20261225.md](docs/DISKUTIL_DISKMANAGEMENT_SESSION_20261225.md).
+- **diskutil round-65: diskmanagementd uses bootstrap_check_in; debug run showed no failure
+  message.** Strings show `com.apple.diskmanagementd` and the message
+  `bootstrap_check_in did not provide a service port for diskmanagementd`. A one-shot
+  OS_ACTIVITY debug diskmanagementd (PID21590) produced only the 2-line launchdchrootexec
+  stderr with no bootstrap error; mds/diskarb stayed running. Job unloaded and original plist
+  restored. Client still gets `[framework] Server not available`. See
+  [docs/DISKMANAGEMENTD_BOOTSTRAP_CHECKIN_20261225.md](docs/DISKMANAGEMENTD_BOOTSTRAP_CHECKIN_20261225.md).
 
 ## What was needed for TCC
 
@@ -371,6 +378,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/SAY_AUDIO_REGISTRAR_AGENT_ATTEMPT_20261225.md](docs/SAY_AUDIO_REGISTRAR_AGENT_ATTEMPT_20261225.md) | round-62 say: AudioComponentRegistrar agent mode/original label still not visible; removed |
 | [docs/SPOTLIGHT_DISKARB_MDS_RESTORED_20261225.md](docs/SPOTLIGHT_DISKARB_MDS_RESTORED_20261225.md) | round-63 Spotlight: mds trap = missing DiskArb; diskarb+mds+mds_stores running, mdutil still -400 |
 | [docs/DISKUTIL_DISKMANAGEMENT_SESSION_20261225.md](docs/DISKUTIL_DISKMANAGEMENT_SESSION_20261225.md) | round-64 diskutil: diskmanagementd running+endpoint but client gets Server not available; unloaded |
+| [docs/DISKMANAGEMENTD_BOOTSTRAP_CHECKIN_20261225.md](docs/DISKMANAGEMENTD_BOOTSTRAP_CHECKIN_20261225.md) | round-65 diskmanagementd: bootstrap_check_in strings; debug no failure message; still Server not available |
 
 ## Caveats
 
