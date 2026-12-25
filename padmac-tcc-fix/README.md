@@ -188,6 +188,14 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   Keychain writes are therefore still open, at the authorization layer rather than the old
   crash/hang. No persistent file was changed; the trustcache entries are lost on reboot. See
   [docs/SECURITYD_CSPARSER_TRUSTCACHE_20261225.md](docs/SECURITYD_CSPARSER_TRUSTCACHE_20261225.md).
+- **Keychain follow-up: exact error is -60008 errAuthorizationInternal; GUI session injection not
+  available.** Native arm64e API test: `SecKeychainOpen`→0, `GetStatus/CopySettings/Unlock`→-50,
+  `SecKeychainAddGenericPassword`→**-60008 errAuthorizationInternal**, `Find`→-25300. That maps
+  to the macOS “no Aqua security session” class of failure. Host launchctl reports iOS has no
+  user domains; `asuser`/`bsexec` return rc45, chroot macOS launchctl asuser gives EPERM, and
+  bsexec gives SIGTRAP. No persistent change this round; Keychain write remains at the
+  authorization layer. See
+  [docs/KEYCHAIN_AUTHORIZATION_SESSION_20261225.md](docs/KEYCHAIN_AUTHORIZATION_SESSION_20261225.md).
 
 ## What was needed for TCC
 
@@ -255,6 +263,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/CMAKE_3_31_INSTALL_20261225.md](docs/CMAKE_3_31_INSTALL_20261225.md) | DSH stellaros CMake 3.31.6 + cc/c++/ar/ranlib repair and real builds |
 | [docs/MLX_LOAD_CPU_ONLY_20261225.md](docs/MLX_LOAD_CPU_ONLY_20261225.md) | DSH llm MLX trustcache fix + CMake CPU-only 0.29.3 running compute |
 | [docs/SECURITYD_CSPARSER_TRUSTCACHE_20261225.md](docs/SECURITYD_CSPARSER_TRUSTCACHE_20261225.md) | securityd SIGABRT root cause (csparser -50→0); Keychain write now rc152 auth layer |
+| [docs/KEYCHAIN_AUTHORIZATION_SESSION_20261225.md](docs/KEYCHAIN_AUTHORIZATION_SESSION_20261225.md) | exact Keychain error -60008 errAuthorizationInternal; Aqua-session injection probes failed |
 
 ## Caveats
 
