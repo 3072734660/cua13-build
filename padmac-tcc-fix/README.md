@@ -276,6 +276,15 @@ app-directed path. Details: [docs/CUA_INPUT_AND_APPLESCRIPT_FIX_20261223.md](doc
   No such process ×2, TTSAQ err -50 ×3, 4096B AIFF. Unloaded and removed the plist; dscl still
   117 lines / opendirectoryd PID 13943. See
   [docs/SAY_AUDIO_REGISTRAR_AGENT_ATTEMPT_20261225.md](docs/SAY_AUDIO_REGISTRAR_AGENT_ATTEMPT_20261225.md).
+- **Spotlight round-63 breakthrough: mds SIGTRAP was missing DiskArbitration; mds is now
+  stable, mdutil still -400.** One-shot debug mds with OS_ACTIVITY caught
+  `-[MDSVolumeManager setUpDiskArb] ... MDSVolumeManager.m:1459 failed assertion -- Expected
+  to be able to init DiskArb`. Loading the existing diskarbitrationd wrapper (PID 20285) let
+  mds 20596 and mds_stores 20636 stay alive (0.0% CPU, <1 min), no more -5 crash. `mdutil -s /`
+  moved from "Spotlight server is disabled" to `Error: unknown indexing state.`; `mdutil -i on
+  /` still -400 and no `.Spotlight-V100`. Thus Spotlight daemon restored but volume indexing
+  still blocked. See
+  [docs/SPOTLIGHT_DISKARB_MDS_RESTORED_20261225.md](docs/SPOTLIGHT_DISKARB_MDS_RESTORED_20261225.md).
 
 ## What was needed for TCC
 
@@ -353,6 +362,7 @@ and the pre-fix TCC investigation (kept for the evidence chain) is in
 | [docs/SAY_ARCH_AND_AUDIO_REGISTRAR_20261225.md](docs/SAY_ARCH_AND_AUDIO_REGISTRAR_20261225.md) | round-60 say: confirmed arm64e, legacy voices still TTSAQ -50 (0 audio); AudioComponentRegistrar wrapper tried, removed |
 | [docs/KEYCHAIN_CREATE_AND_SEARCHLIST_20261225.md](docs/KEYCHAIN_CREATE_AND_SEARCHLIST_20261225.md) | round-61 Keychain: new keychain/search-list/-A all fail; no headless workaround |
 | [docs/SAY_AUDIO_REGISTRAR_AGENT_ATTEMPT_20261225.md](docs/SAY_AUDIO_REGISTRAR_AGENT_ATTEMPT_20261225.md) | round-62 say: AudioComponentRegistrar agent mode/original label still not visible; removed |
+| [docs/SPOTLIGHT_DISKARB_MDS_RESTORED_20261225.md](docs/SPOTLIGHT_DISKARB_MDS_RESTORED_20261225.md) | round-63 Spotlight: mds trap = missing DiskArb; diskarb+mds+mds_stores running, mdutil still -400 |
 
 ## Caveats
 
